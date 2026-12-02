@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "eingerichtet": "2026-12-02",
+  "modus": "online",
+  "system": "linux x64",
+  "sprache": "de",
+  "gemini": false,
+  "drive": {
+    "ordner": "faber-cut Rohclips",
+    "id": "18dGl7CKz7AmrjzlHFnRqc2Dxpkp0bLAI",
+    "link": "https://drive.google.com/drive/folders/18dGl7CKz7AmrjzlHFnRqc2Dxpkp0bLAI?usp=sharing"
+  },
+  "speichern": "fragen"
+}
