@@ -74,7 +74,11 @@ const npmCi = npm
   : run("npm", ["ci", "--no-audit", "--no-fund"], { shell: true });
 if (!npmCi) fail("npm konnte die Pakete nicht installieren (Internet? Siehe Meldung oben).");
 ok("Node-Pakete (Remotion)");
-if (!run(process.execPath, ["node_modules/@remotion/cli/remotion-cli.js", "browser", "ensure"], { stdio: "ignore" }))
+if (!run(process.execPath, ["node_modules/@remotion/cli/remotion-cli.js", "browser", "ensure"], {
+    stdio: "ignore",
+    // hinter einem Proxy (Cloud-Sitzung) lädt Node den Browser nur mit NODE_USE_ENV_PROXY
+    env: process.env.HTTPS_PROXY || process.env.https_proxy ? { ...process.env, NODE_USE_ENV_PROXY: "1" } : process.env,
+  }))
   fail("Remotion konnte seinen Browser (Chrome Headless Shell) nicht laden (Internet? Siehe npm run doktor).");
 ok("Browser für Remotion");
 
