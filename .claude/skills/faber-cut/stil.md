@@ -1,64 +1,60 @@
 # Mein Schnittstil
 
-Das hier ist der Stil, mit dem ich meine Videos für Marketing Faber schneiden lasse. **Er gehört mir, nicht dir.**
-Fang damit an, und dann ändere alles, was nicht zu dir passt: sag es Claude im Chat ("Untertitel kleiner", "kein
-Splitscreen", "mehr Zooms"), dann setzt es das um und trägt die neue Regel hier ein. Nach ein paar Videos ist das
-dein Schnittstil.
+angelegt beim Onboarding am 2026-12-02
+
+Das ist mein Stil. Was mir nach einem Video nicht gefällt, sage ich Claude im Chat ("Untertitel kleiner", "mehr
+Zooms"), dann setzt es das um und trägt die neue Regel hier ein.
 
 Die Zahlen dazu (Farben, Schrift, Maße, Lautstärke der Effekte) stehen in `src/lib/stil.ts`.
 
 ## Format
 
 - 1080x1920, 30 fps, hochkant, für Instagram Reels und TikTok.
-- Talking Head am Tisch, Handy hochkant. Ein Grade für alles, keine Gesichts-Verfolgung, keine Zooms pro Schnitt.
-- Kein fertiges Musikbett: ich lege die Musik selbst in der App drunter. Das Video kommt mit Stimme und Soundeffekten.
+- Sprache der Videos: Deutsch.
+- Länge: so lang wie nötig, keine feste Vorgabe. Kontext geht vor Kürze.
+- Talking Head, Handy hochkant. Ein Grade für alles, keine Gesichts-Verfolgung.
+- Keine Musik: die lege ich selbst in Instagram oder TikTok drunter. Das Video kommt mit Stimme und Soundeffekten.
 
 ## Hook (die ersten 1-2 Sekunden)
 
-- Der Hook-Titel steht **ab dem ersten Frame fest** oben (kleine Zeile "MARKETING FABER · TAG n", darunter der Hook,
-  der Kern in Gelb), nicht eingeblendet.
-- Wenn ich das Handy hinstelle, ist das ein visueller Hook und bleibt drin, aber nur das letzte Stück: die Kamera
-  landet auf mir, dann geht es sofort los ("0,5 s weg, dass es wirklich hingestellt ist und los").
-- Beweis im Hook, wenn es einen gibt (z. B. das Video von gestern in einem Handy daneben).
+- Der Hook-Satz steht **ab dem ersten Frame fest** oben, ohne Serienzeile darüber, nicht eingeblendet.
+- Kein Leerlauf am Anfang: sobald die Kamera steht, geht es los.
 
 ## Untertitel
 
-- Jedes Video hat Untertitel, Wort für Wort, 2-3 Wörter pro Seite, das gesprochene Wort gelb.
-- Geist, fett, Satzschreibung (keine Großbuchstaben), dünne dunkle Kontur und weicher Schatten. Keine dicke
-  Comic-Kontur ("sieht kindlich aus").
+- Jedes Video hat Untertitel, Wort für Wort, 2-3 Wörter pro Seite.
+- Keine Akzentfarbe: Schrift weiß, auch das gesprochene Wort.
+- Geist, fett, Satzschreibung (keine Großbuchstaben), dünne dunkle Kontur und weicher Schatten.
 - Vollbild: y 1340. Splitscreen: auf der Naht (y 872), etwas kleiner.
 
 ## Grafiken
 
-- Neutral und sauber: weiße Karten mit dunkler Schrift, ein Signalgelb, Geist und Geist Mono. Keine glühende
-  KI-Optik.
+- **Wenige Grafiken:** nur bei den wichtigsten Wörtern (Kernaussage, Zahl, Tool-Name), sonst ruhiges Bild mit
+  Untertiteln.
+- Neutral und sauber: weiße Karten mit dunkler Schrift, keine Akzentfarbe, keine glühende KI-Optik.
 - Jede Grafik kommt **auf ihr Wort** (2 Frames vor dem Laut) und geht wieder, wenn sie fertig ist.
-- Alle 1,5-2 s ändert sich etwas, aber nur Dinge, die die Zeile tragen.
-- Tool-Videos: Splitscreen, oben Grafiken (Schritt-Leiste, Terminal, Dokument), ich unten. Meine Meinung und der
-  Aufruf: Vollbild.
-- Claude Code wird als Terminal gezeigt, getippter Text läuft mit meiner Stimme.
-- Punch-in-Zooms (bis 1,1) auf betonte Wörter, nur im Vollbild.
+- Leichte Punch-in-Zooms (bis 1,1) auf betonte Wörter, nur im Vollbild.
 - Text in Grafiken mindestens 42 px.
 
 ## Schnitt und Ton
 
-- Füllwörter immer raus, Pausen ab 0,3 s raus, aber keine Mini-Jump-Cuts.
+- Tempo zügig: Füllwörter immer raus, Pausen ab 0,3 s raus, aber keine Mini-Jump-Cuts.
 - Kontext vor Tempo: der Grund hinter einer Aussage und jeder Teil des Aufrufs bleiben.
 - J-Cuts an Satzanfängen: der nächste Satz ist 0,1 s zu hören, bevor er zu sehen ist.
-- Soundeffekte (Pop, Whoosh, Stempel) unter der Stimme, ≥ 6 dB Abstand, aber hörbar (Lautstärke 0,16, die lautesten
-  ~7 dB unter der Stimme). -14 LUFS.
+- Leise Soundeffekte (Pop, Whoosh) unter der Stimme, ≥ 6 dB Abstand, aber hörbar (Lautstärke 0,16). -14 LUFS.
 
 ## Aufruf und Ende
 
-- Der Follow-Aufruf kommt ans Ende, nicht in die Mitte ("nimm den CTA aus dem Flow raus und am Ende hin").
-- Das Ende hält mich im Bild unter der letzten Grafik (~0,6 s nach dem letzten Wort), dann ist Schluss. Kein leeres
-  Bild mit Grafik.
+- Der Aufruf (z. B. Folgen) kommt ans Ende, nicht in die Mitte.
+- Das Ende hält mich im Bild (~0,6 s nach dem letzten Wort), dann ist Schluss. Kein leeres Bild mit Grafik.
 
 ## Arbeitsweise
 
 - Erst drei Varianten als Text, ich wähle, dann wird geschnitten.
-- Vorschau zuerst (halbe Größe), Gemini zweimal, dann ich. Vollversion erst nach meinem OK.
+- Vorschau zuerst (halbe Größe), Claude prüft mit eigenen Messungen (ohne Gemini), dann ich. Vollversion erst nach
+  meinem OK.
 - Regieanweisungen spreche ich im Take ("Claude, füg hier … ein"): die werden umgesetzt und rausgeschnitten.
+- Speichern ins GitHub-Repo nur nach Rückfrage.
 
 ## Meine Notizen (neue Regeln kommen hier dazu)
 
