@@ -190,6 +190,20 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean;
       {/* Titelkarte wie im Beispielvideo: Bild abgedunkelt, ENTWEDER / ODER in Großbuchstaben untereinander */}
       {title > 0 && (
         <AbsoluteFill style={{ backgroundColor: `rgb(14 14 16 / ${0.72 * title})` }}>
+          {/* RadioLiveTheater-Logo oben rechts, in der sicheren Fläche (x bis 950, ab y 250) */}
+          <Img
+            src={staticFile("projekte/entweder/logo/logo.png")}
+            style={{
+              position: "absolute",
+              left: 950 - 270,
+              top: 270,
+              width: 270,
+              opacity: title,
+              transform: `scale(${popS(fr, TITLE_A)})`,
+              transformOrigin: "100% 0%",
+              filter: "drop-shadow(0 0 3px rgb(255 255 255 / 0.9)) drop-shadow(0 6px 16px rgb(0 0 0 / 0.5))",
+            }}
+          />
           <div
             style={{
               ...onVideo,
