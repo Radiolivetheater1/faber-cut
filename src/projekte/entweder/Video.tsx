@@ -24,10 +24,11 @@ export const meta = { id: "Entweder", durationInFrames: C.DURATION + (ENDE_BILD 
 
 type Q = { wa: string; wb: string; la: string; lb: string; ia: string; ib: string; ans: [string, 0 | 1][] };
 const QS: Q[] = [
+  // Hook: dieselbe Frage wie später, vorgezogen
+  { wa: "Winnetou", wb: "Old", la: "Winnetou", lb: "Old Shatterhand", ia: "winnetou", ib: "shatterhand", ans: [["Winnetou", 0]] },
   { wa: "Saloon", wb: "Lagerfeuer", la: "Saloon", lb: "Lagerfeuer", ia: "saloon", ib: "lagerfeuer", ans: [["Lagerfeuer", 1]] },
   { wa: "Pferd", wb: "Eisenbahn", la: "Pferd", lb: "Eisenbahn", ia: "pferd", ib: "eisenbahn", ans: [["Pferd", 0]] },
   { wa: "Pferd", wb: "Kutsche", la: "Pferd", lb: "Kutsche", ia: "pferd", ib: "kutsche", ans: [["Pferd", 0]] },
-  { wa: "Abenteuer", wb: "Sicherheit", la: "Abenteuer", lb: "Sicherheit", ia: "abenteuer", ib: "sicherheit", ans: [["Abenteuer", 0]] },
   { wa: "Winnetou", wb: "Old", la: "Winnetou", lb: "Old Shatterhand", ia: "winnetou", ib: "shatterhand", ans: [["Winnetou", 0]] },
   { wa: "Kino", wb: "Bühne", la: "Kino", lb: "Bühne", ia: "kino", ib: "buehne", ans: [["Kino", 0]] },
   { wa: "Duell", wb: "Showdown", la: "Duell bei Sonnenaufgang", lb: "Showdown bei Sonnenuntergang", ia: "aufgang", ib: "untergang", ans: [["Duell", 0]] },
@@ -37,7 +38,6 @@ const QS: Q[] = [
   { wa: "Lasso", wb: "Faust", la: "Lasso", lb: "Faust", ia: "lasso", ib: "faust", ans: [["Lasso", 0]] },
   { wa: "Rache", wb: "Gerechtigkeit", la: "Rache", lb: "Gerechtigkeit", ia: "rache", ib: "gerechtigkeit", ans: [["Gerechtigkeit", 1]] },
   { wa: "Verstand", wb: "Bauchgefühl", la: "Verstand", lb: "Bauchgefühl", ia: "verstand", ib: "bauchgefuehl", ans: [["Verstand", 0], ["Bauchgefühl", 1]] },
-  { wa: "Plan", wb: "improvisieren", la: "Plan", lb: "Improvisieren", ia: "plan", ib: "improvisieren", ans: [["Improvisieren", 1]] },
   { wa: "Gold", wb: "Ruhm", la: "Gold", lb: "Ruhm", ia: "gold", ib: "ruhm", ans: [["Ruhm", 1]] },
   { wa: "Mut", wb: "Köpfchen", la: "Mut", lb: "Köpfchen", ia: "mut", ib: "koepfchen", ans: [["Mut", 0]] },
   { wa: "Yeehaw", wb: "Peng", la: "Yeehaw", lb: "Peng Peng", ia: "yeehaw", ib: "peng", ans: [["Yeehaw", 0]] },
@@ -59,8 +59,13 @@ const T = (() => {
     return { a, b, ans };
   });
 })();
-const until = (i: number) => (i + 1 < T.length ? T[i + 1].a : ENDE_BILD ? ENDE_AT : meta.durationInFrames);
-const HOOK_END = T[0].a;
+/* Titelkarte: ab dem Schnitt, mit dem "Entweder oder mit Jean-Marc Birkholz" beginnt, bis zur ersten Frage danach */
+const TITLE_A = (() => {
+  const w = C.W("Entweder");
+  return C.KEEPS.find((k) => w >= k.at && w < k.at + k.len)?.at ?? w - 6;
+})();
+const TITLE_B = T[1].a;
+const until = (i: number) => (i === 0 ? TITLE_A : i + 1 < T.length ? T[i + 1].a : ENDE_BILD ? ENDE_AT : meta.durationInFrames);
 const PUNCH = autoPunch(C);
 
 const CW = 430; // Kartenbreite
@@ -160,7 +165,7 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean 
   const i = T.findIndex((t, k) => fr >= t.a && fr < until(k));
   const q = i >= 0 ? QS[i] : null;
   const t = i >= 0 ? T[i] : null;
-  const hookOut = interpolate(fr, [HOOK_END - 4, HOOK_END], [1, 0], clamp);
+  const title = fr >= TITLE_A && fr < TITLE_B ? interpolate(fr, [TITLE_B - 4, TITLE_B], [1, 0], clamp) : 0;
   const endIn = ENDE_BILD ? interpolate(fr, [ENDE_AT, ENDE_AT + 6], [0, 1], clamp) : 0;
   return (
     <AbsoluteFill style={{ backgroundColor: STIL.ink }}>
@@ -168,12 +173,29 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean 
         <Takes C={C} voice={voice} />
       </SplitPerson>
 
-      {/* Hook ab dem ersten Frame */}
-      {fr < HOOK_END && (
-        <div style={{ ...onVideo, position: "absolute", left: 60, top: 990, width: 890, textAlign: "center", opacity: hookOut }}>
-          <div style={{ fontWeight: 900, fontSize: 118, letterSpacing: "-0.03em", lineHeight: 1 }}>Entweder oder</div>
-          <div style={{ fontWeight: 700, fontSize: 60, marginTop: 18 }}>mit Jean-Marc Birkholz</div>
-        </div>
+      {/* Titelkarte wie im Beispielvideo: Bild abgedunkelt, ENTWEDER / ODER in Großbuchstaben untereinander */}
+      {title > 0 && (
+        <AbsoluteFill style={{ backgroundColor: `rgb(14 14 16 / ${0.72 * title})` }}>
+          <div
+            style={{
+              ...onVideo,
+              WebkitTextStroke: "0px transparent",
+              position: "absolute",
+              left: 60,
+              top: 640,
+              width: 890,
+              textAlign: "center",
+              opacity: title,
+              transform: `scale(${popS(fr, TITLE_A)})`,
+              textTransform: "uppercase",
+            }}
+          >
+            <div style={{ fontWeight: 900, fontSize: 170, letterSpacing: "-0.02em", lineHeight: 0.95 }}>Entweder</div>
+            <div style={{ fontWeight: 900, fontSize: 170, letterSpacing: "-0.02em", lineHeight: 0.95 }}>oder</div>
+            <div style={{ fontWeight: 800, fontSize: 62, lineHeight: 1.1, marginTop: 44 }}>mit Jean-Marc</div>
+            <div style={{ fontWeight: 800, fontSize: 62, lineHeight: 1.1 }}>Birkholz</div>
+          </div>
+        </AbsoluteFill>
       )}
 
       {q && t && (
@@ -207,7 +229,7 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean 
         </>
       )}
 
-      <Captions C={C} fr={fr} off={[[0, HOOK_END]]} />
+      <Captions C={C} fr={fr} off={[[TITLE_A, TITLE_B]]} />
 
       {ENDE_BILD && fr >= ENDE_AT && (
         <AbsoluteFill style={{ opacity: endIn, transform: `scale(${1.04 - 0.04 * endIn})` }}>
@@ -223,6 +245,7 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean 
           {T.map((x, k) => (
             <Sfx key={`s${k}`} file="tick.mp3" at={x.ans[x.ans.length - 1].at} />
           ))}
+          <Sfx file="whoosh.mp3" at={TITLE_A - 2} />
           {ENDE_BILD && <Sfx file="whoosh.mp3" at={ENDE_AT - 2} />}
         </>
       )}

@@ -9,6 +9,11 @@
  },
  "saetze": [
   {
+   "take": "t2",
+   "ab": 16.2,
+   "text": "Windetour oder Old Shatterhand? Windetour."
+  },
+  {
    "take": "t1",
    "ab": 0.3,
    "text": "Entweder oder mit Jean-Marc Birkholz."
@@ -27,11 +32,6 @@
    "take": "t1",
    "ab": 9.3,
    "text": "Pferd oder Kutsche? Pferd."
-  },
-  {
-   "take": "t1",
-   "ab": 13.0,
-   "text": "Abenteuer oder Sicherheit? Abenteuer."
   },
   {
    "take": "t1",
@@ -80,11 +80,6 @@
   },
   {
    "take": "t1",
-   "ab": 56.3,
-   "text": "Plan oder improvisieren? Improvisieren."
-  },
-  {
-   "take": "t1",
    "ab": 59.9,
    "text": "Gold oder Ruhm?"
   },
@@ -108,6 +103,18 @@
   "bis": 71.2
  },
  "korrekturen": [
+  [
+   "t2",
+   16.36,
+   "Windetour",
+   "Winnetou"
+  ],
+  [
+   "t2",
+   18.88,
+   "Windetour.",
+   "Winnetou."
+  ],
   [
    "t1",
    16.36,

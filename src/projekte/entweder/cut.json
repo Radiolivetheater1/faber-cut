@@ -4,6 +4,20 @@
  "sprache": "de",
  "keeps": [
   {
+   "src": "entweder/t2",
+   "from": 16.225,
+   "to": 17.805,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t2",
+   "from": 18.565,
+   "to": 19.545,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
    "src": "entweder/t1",
    "from": 0.425,
    "to": 2.765,
@@ -35,13 +49,6 @@
    "src": "entweder/t1",
    "from": 11.255,
    "to": 12.065,
-   "nach": 0.09,
-   "vor": 0.09
-  },
-  {
-   "src": "entweder/t1",
-   "from": 13.015,
-   "to": 15.995,
    "nach": 0.09,
    "vor": 0.09
   },
@@ -145,20 +152,6 @@
   },
   {
    "src": "entweder/t1",
-   "from": 56.295,
-   "to": 58.105,
-   "nach": 0.09,
-   "vor": 0.09
-  },
-  {
-   "src": "entweder/t1",
-   "from": 58.515,
-   "to": 59.605,
-   "nach": 0.09,
-   "vor": 0.09
-  },
-  {
-   "src": "entweder/t1",
    "from": 59.965,
    "to": 61.275,
    "nach": 0.09,
@@ -187,6 +180,36 @@
   }
  ],
  "words": [
+  {
+   "text": "Winnetou",
+   "src": "entweder/t2",
+   "start": 16.36,
+   "end": 16.76
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t2",
+   "start": 16.82,
+   "end": 16.94
+  },
+  {
+   "text": "Old",
+   "src": "entweder/t2",
+   "start": 16.98,
+   "end": 17.08
+  },
+  {
+   "text": "Shatterhand?",
+   "src": "entweder/t2",
+   "start": 17.1,
+   "end": 17.58
+  },
+  {
+   "text": "Winnetou.",
+   "src": "entweder/t2",
+   "start": 18.88,
+   "end": 19.32
+  },
   {
    "text": "Entweder",
    "src": "entweder/t1",
@@ -288,30 +311,6 @@
    "src": "entweder/t1",
    "start": 11.51,
    "end": 11.85
-  },
-  {
-   "text": "Abenteuer",
-   "src": "entweder/t1",
-   "start": 13.2,
-   "end": 13.74
-  },
-  {
-   "text": "oder",
-   "src": "entweder/t1",
-   "start": 13.82,
-   "end": 13.96
-  },
-  {
-   "text": "Sicherheit?",
-   "src": "entweder/t1",
-   "start": 14.04,
-   "end": 14.52
-  },
-  {
-   "text": "Abenteuer.",
-   "src": "entweder/t1",
-   "start": 15.18,
-   "end": 15.74
   },
   {
    "text": "Winnetou",
@@ -590,30 +589,6 @@
    "end": 55.57
   },
   {
-   "text": "Plan",
-   "src": "entweder/t1",
-   "start": 56.42,
-   "end": 56.78
-  },
-  {
-   "text": "oder",
-   "src": "entweder/t1",
-   "start": 56.88,
-   "end": 57.02
-  },
-  {
-   "text": "improvisieren?",
-   "src": "entweder/t1",
-   "start": 57.1,
-   "end": 57.84
-  },
-  {
-   "text": "Improvisieren.",
-   "src": "entweder/t1",
-   "start": 58.77,
-   "end": 59.39
-  },
-  {
    "text": "Gold",
    "src": "entweder/t1",
    "start": 60.07,
@@ -693,6 +668,9 @@
   }
  ],
  "pages": [
+  1,
+  3,
+  1,
   3,
   2,
   1,
@@ -702,23 +680,6 @@
   1,
   3,
   1,
-  1,
-  2,
-  1,
-  1,
-  3,
-  1,
-  3,
-  1,
-  1,
-  2,
-  2,
-  2,
-  1,
-  2,
-  3,
-  1,
-  3,
   1,
   3,
   1,
@@ -726,12 +687,23 @@
   1,
   1,
   2,
+  2,
+  2,
+  1,
+  2,
+  3,
+  1,
+  3,
+  1,
+  3,
+  1,
+  3,
   1,
   1,
   2,
   1,
-  2,
   1,
+  2,
   1,
   2,
   1,
