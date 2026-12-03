@@ -15,8 +15,8 @@ import cut from "./cut.json";
 
 const C = createCut(cut);
 
-/** Endkarte (Plakat) nach dem letzten Wort; false, solange das Bild noch fehlt */
-const ENDE_BILD: string | null = null;
+/** Endkarte (Plakat) nach dem letzten Wort; null, solange das Bild fehlt */
+const ENDE_BILD: string | null = "projekte/entweder/bilder/ende.png";
 const ENDE_LEN = 105; // 3,5 s
 const ENDE_AT = C.DURATION;
 
