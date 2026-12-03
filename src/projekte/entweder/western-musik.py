@@ -1,4 +1,4 @@
-"""Eigener Western-Duell-Sound (Stil Italo-Western, eigene Töne): Glocke, tiefe Twang-Gitarre mit Tremolo,
+"""Eigener Western-Duell-Sound, auf Wunsch nur noch das Pfeifen im Canyon-Hall. Ursprünglich (Stil Italo-Western, eigene Töne): Glocke, tiefe Twang-Gitarre mit Tremolo,
 dunkler Klangteppich, einsames Pfeifen, großer Canyon-Hall. Gemafrei, weil neu komponiert."""
 import sys, wave
 import numpy as np
@@ -61,17 +61,17 @@ def pad(f, dur):
     return highpass(x * env, 160)
 
 # Klangteppich (A-Moll, tief) schwillt an
-add(pad(hz("A2"), DUR + 0.6), 0.0, 0.05, pan=0.0)
+# (raus: zu synthetisch) add(pad(hz("A2"), DUR + 0.6), 0.0, 0.05, pan=0.0)
 # Glocke auf die Eins
-add(bell(hz("A4"), 3.0), 0.0, 0.22, pan=0.25)
+# (raus: zu synthetisch) add(bell(hz("A4"), 3.0), 0.0, 0.22, pan=0.25)
 # Twang-Gitarre: tiefes A, dann E mit Bending
-add(twang(hz("A2"), 1.6), 0.02, 0.30, pan=-0.35)
-add(twang(hz("E3"), 2.2, bend=0.03), 1.55, 0.28, pan=-0.35)
+# (raus: zu synthetisch) add(twang(hz("A2"), 1.6), 0.02, 0.30, pan=-0.35)
+# (raus: zu synthetisch) add(twang(hz("E3"), 2.2, bend=0.03), 1.55, 0.28, pan=-0.35)
 # Einsames Pfeifen, eigenes Motiv: lang - kurz - lang, dann der Ton fällt
-add(whistle(hz("E5"), 0.95, slide_from=hz("D5")), 0.45, 0.20, pan=0.2)
-add(whistle(hz("A5"), 0.28), 1.42, 0.20, pan=0.2)
-add(whistle(hz("G5"), 0.30), 1.70, 0.20, pan=0.2)
-add(whistle(hz("E5"), 1.25, slide_from=hz("F5")), 2.0, 0.20, pan=0.2)
+add(whistle(hz("E5"), 0.95, slide_from=hz("D5")), 0.12, 0.20, pan=0.2)
+add(whistle(hz("A5"), 0.28), 1.09, 0.20, pan=0.2)
+add(whistle(hz("G5"), 0.30), 1.37, 0.20, pan=0.2)
+add(whistle(hz("E5"), 1.25, slide_from=hz("F5")), 1.67, 0.20, pan=0.2)
 
 # Canyon-Hall: Faltung mit 2,6 s abklingendem Rauschen, Echo bei 0,38 s
 L = int(SR * 2.6); tt = np.arange(L) / SR
