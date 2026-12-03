@@ -21,6 +21,7 @@ const ENDE_BILD: string | null = "projekte/entweder/bilder/ende.png";
 const ENDE_LEN = 105; // 3,5 s
 const ENDE_AT = C.DURATION;
 const MUSIK_VOL = 0.22;
+const RUHIG_VOL = 0.3;
 
 export const meta = { id: "Entweder", durationInFrames: C.DURATION + (ENDE_BILD ? ENDE_LEN : 0), fps: C.FPS };
 
@@ -170,11 +171,12 @@ const sideState = (fr: number, ans: { at: number; side: number }[], side: number
 };
 
 /** emoji: zweite Fassung mit Emojis (Noto Emoji, Apache 2.0) statt Fotos; als Komposition "EntwederEmoji" */
-export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean; emoji?: boolean }> = ({
+export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean; emoji?: boolean; musik?: "western" | "ruhig" }> = ({
   voice = true,
   sfx = true,
   raster = false,
   emoji = false,
+  musik = "western",
 }) => {
   const fr = useCurrentFrame();
   const CY = emoji ? CY_EMOJI : CY_FOTO;
@@ -280,10 +282,14 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean;
           <Sfx file="whoosh.mp3" at={TITLE_A - 2} volume={STIL.sfx * 0.55} />
         </>
       )}
-      {/* Westernmusik unter dem Plakat (eigene Komposition, gemafrei: public/musik/western-entweder.wav), kein O-Ton */}
+      {/* Musik unter dem Plakat, kein O-Ton. western: eigenes Pfeifen (public/musik/western-entweder.wav);
+          ruhig: Chopin, Nocturne G-Dur op. 37 Nr. 2, Olga Gurevich / Musopen, CC0 (public/musik/ruhig-entweder.wav) */}
       {sfx && ENDE_BILD && (
-        <Sequence from={ENDE_AT} durationInFrames={ENDE_LEN} layout="none" name="Westernmusik Plakat">
-          <Audio src={staticFile("musik/western-entweder.wav")} volume={MUSIK_VOL} />
+        <Sequence from={ENDE_AT} durationInFrames={ENDE_LEN} layout="none" name="Musik Plakat">
+          <Audio
+            src={staticFile(musik === "ruhig" ? "musik/ruhig-entweder.wav" : "musik/western-entweder.wav")}
+            volume={musik === "ruhig" ? RUHIG_VOL : MUSIK_VOL}
+          />
         </Sequence>
       )}
       {raster && <Raster />}

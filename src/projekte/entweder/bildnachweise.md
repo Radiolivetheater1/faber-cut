@@ -28,3 +28,10 @@ Fotos für die Options-Grafiken, alle gemeinfrei (Public Domain / CC0): keine Na
 - **koepfchen**: Chess pieces, Tom van Allen, cc0, https://www.flickr.com/photos/107939924@N07/24497430846
 - **yeehaw**: CALGARY STAMPEDE: The STUPIDEST SPORT ON EARTH, appaIoosa, pdm, https://www.flickr.com/photos/73769018@N00/24245505
 - **peng**: Rapid Target Acquisition Familiarization Training 170427-A-EL047-0006, Program Executive Office Soldier, pdm, https://www.flickr.com/photos/40633065@N07/34426940555
+
+## Musik
+
+- Plakat, Fassung "EntwederEmojiRuhig": Frédéric Chopin, Nocturne G-Dur op. 37 Nr. 2, gespielt von Olga Gurevich
+  für Musopen, CC0 1.0 (https://archive.org/details/parso-1c53a71e4ef6f47591ab605d801bc3780b27824a). Die ersten 3,6 s,
+  am Ende ausgeblendet.
+- Plakat, Fassung "EntwederEmoji": eigenes Pfeifen, mit `western-musik.py` erzeugt.
