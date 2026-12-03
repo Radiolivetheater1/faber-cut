@@ -1,5 +1,5 @@
 /**
- * Entweder oder mit Jean-Marc Birkholz. Pro Frage zwei Fotokarten vor der Brust (Option A auf ihrem Wort, Option B auf
+ * Entweder oder mit Jean-Marc Birkholz. Hook (Gold oder Ruhm), Titelkarte, dann pro Frage zwei Fotokarten vor der Brust (Option A auf ihrem Wort, Option B auf
  * ihrem Wort), auf seiner Antwort bekommt die gewählte Karte einen Haken, die andere wird blass. Am Ende das Plakat.
  * Fotos: public/projekte/entweder/bilder/, Nachweise in bildnachweise.md.
  */
@@ -25,7 +25,7 @@ export const meta = { id: "Entweder", durationInFrames: C.DURATION + (ENDE_BILD 
 type Q = { wa: string; wb: string; la: string; lb: string; ia: string; ib: string; ans: [string, 0 | 1][] };
 const QS: Q[] = [
   // Hook: dieselbe Frage wie später, vorgezogen
-  { wa: "Winnetou", wb: "Old", la: "Winnetou", lb: "Old Shatterhand", ia: "winnetou", ib: "shatterhand", ans: [["Winnetou", 0]] },
+  { wa: "Gold", wb: "Ruhm", la: "Gold", lb: "Ruhm", ia: "gold", ib: "ruhm", ans: [["Ruhm", 1]] },
   { wa: "Saloon", wb: "Lagerfeuer", la: "Saloon", lb: "Lagerfeuer", ia: "saloon", ib: "lagerfeuer", ans: [["Lagerfeuer", 1]] },
   { wa: "Pferd", wb: "Eisenbahn", la: "Pferd", lb: "Eisenbahn", ia: "pferd", ib: "eisenbahn", ans: [["Pferd", 0]] },
   { wa: "Pferd", wb: "Kutsche", la: "Pferd", lb: "Kutsche", ia: "pferd", ib: "kutsche", ans: [["Pferd", 0]] },
@@ -73,8 +73,9 @@ const CY = 950; // Oberkante der Karten (Brustzone, unter dem Kopf)
 const IH = 250; // Bildhöhe
 const LH = 92; // Beschriftung
 
-const OptionCard: React.FC<{ fr: number; x: number; at: number; label: string; img: string; state: number; until: number }> = ({
+const OptionCard: React.FC<{ fr: number; x: number; at: number; label: string; img: string; state: number; until: number; emoji?: boolean }> = ({
   fr,
+  emoji = false,
   x,
   at,
   label,
@@ -107,7 +108,13 @@ const OptionCard: React.FC<{ fr: number; x: number; at: number; label: string; i
         color: STIL.ink,
       }}
     >
-      <Img src={staticFile(`projekte/entweder/bilder/${img}.jpg`)} style={{ width: CW, height: IH, objectFit: "cover", display: "block" }} />
+      {emoji ? (
+        <div style={{ width: CW, height: IH, background: STIL.paper, display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <Img src={staticFile(`projekte/entweder/emoji/${img}.png`)} style={{ width: 200, height: 200 }} />
+        </div>
+      ) : (
+        <Img src={staticFile(`projekte/entweder/bilder/${img}.jpg`)} style={{ width: CW, height: IH, objectFit: "cover", display: "block" }} />
+      )}
       <div
         style={{
           height: LH,
@@ -160,7 +167,13 @@ const sideState = (fr: number, ans: { at: number; side: number }[], side: number
   return interpolate(fr, [cur.at, cur.at + 3], [from, target], clamp);
 };
 
-export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean }> = ({ voice = true, sfx = true, raster = false }) => {
+/** emoji: zweite Fassung mit Emojis (Noto Emoji, Apache 2.0) statt Fotos; als Komposition "EntwederEmoji" */
+export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean; emoji?: boolean }> = ({
+  voice = true,
+  sfx = true,
+  raster = false,
+  emoji = false,
+}) => {
   const fr = useCurrentFrame();
   const i = T.findIndex((t, k) => fr >= t.a && fr < until(k));
   const q = i >= 0 ? QS[i] : null;
@@ -200,8 +213,8 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean 
 
       {q && t && (
         <>
-          <OptionCard key={`a${i}`} fr={fr} x={60} at={t.a} label={q.la} img={q.ia} state={sideState(fr, t.ans, 0)} until={until(i)} />
-          <OptionCard key={`b${i}`} fr={fr} x={520} at={t.b} label={q.lb} img={q.ib} state={sideState(fr, t.ans, 1)} until={until(i)} />
+          <OptionCard key={`a${i}`} fr={fr} x={60} at={t.a} label={q.la} img={q.ia} state={sideState(fr, t.ans, 0)} until={until(i)} emoji={emoji} />
+          <OptionCard key={`b${i}`} fr={fr} x={520} at={t.b} label={q.lb} img={q.ib} state={sideState(fr, t.ans, 1)} until={until(i)} emoji={emoji} />
           {fr >= t.b && (
             <div
               style={{
