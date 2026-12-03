@@ -50,28 +50,18 @@
   },
   {
    "take": "t1",
-   "ab": 26.8,
-   "text": "Duell bei Sonnenaufgang oder Showdown bei Sonnenuntergang? Duell bei Sonnenaufgang."
-  },
-  {
-   "take": "t1",
    "ab": 33.5,
    "text": "Revolver oder Lasso? Lasso."
   },
   {
    "take": "t1",
-   "ab": 37.1,
-   "text": "Lasso oder Gewehr? Lasso."
+   "ab": 43.5,
+   "text": "Lasso oder Faust? Lasso."
   },
   {
    "take": "t1",
    "ab": 40.5,
    "text": "Lasso oder Messer? Lasso."
-  },
-  {
-   "take": "t1",
-   "ab": 43.5,
-   "text": "Lasso oder Faust? Lasso."
   },
   {
    "take": "t1",
@@ -81,7 +71,12 @@
   {
    "take": "t1",
    "ab": 50.3,
-   "text": "Verstand oder Bauchgefühl? Verstand oder? Bauchgefühl. Bauchgefühl."
+   "text": "Verstand oder Bauchgefühl?"
+  },
+  {
+   "take": "t1",
+   "ab": 54.8,
+   "text": "Bauchgefühl."
   },
   {
    "take": "t1",
@@ -105,7 +100,7 @@
   }
  ],
  "ende": {
-  "bis": 71.2
+  "bis": 71.02
  },
  "korrekturen": [
   [
@@ -119,12 +114,6 @@
    18.88,
    "Windetour.",
    "Winnetou."
-  ],
-  [
-   "t1",
-   53.31,
-   "oder?",
-   "oder …"
   ]
  ]
 }

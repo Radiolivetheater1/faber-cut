@@ -31,13 +31,11 @@ const QS: Q[] = [
   { wa: "Pferd", wb: "Kutsche", la: "Pferd", lb: "Kutsche", ia: "pferd", ib: "kutsche", ans: [["Pferd", 0]] },
   { wa: "Winnetou", wb: "Old", la: "Winnetou", lb: "Old Shatterhand", ia: "winnetou", ib: "shatterhand", ans: [["Winnetou", 0]] },
   { wa: "Kino", wb: "Bühne", la: "Kino", lb: "Bühne", ia: "kino", ib: "buehne", ans: [["Kino", 0]] },
-  { wa: "Duell", wb: "Showdown", la: "Duell bei Sonnenaufgang", lb: "Showdown bei Sonnenuntergang", ia: "aufgang", ib: "untergang", ans: [["Duell", 0]] },
   { wa: "Revolver", wb: "Lasso", la: "Revolver", lb: "Lasso", ia: "revolver", ib: "lasso", ans: [["Lasso", 1]] },
-  { wa: "Lasso", wb: "Gewehr", la: "Lasso", lb: "Gewehr", ia: "lasso", ib: "gewehr", ans: [["Lasso", 0]] },
-  { wa: "Lasso", wb: "Messer", la: "Lasso", lb: "Messer", ia: "lasso", ib: "messer", ans: [["Lasso", 0]] },
   { wa: "Lasso", wb: "Faust", la: "Lasso", lb: "Faust", ia: "lasso", ib: "faust", ans: [["Lasso", 0]] },
+  { wa: "Lasso", wb: "Messer", la: "Lasso", lb: "Messer", ia: "lasso", ib: "messer", ans: [["Lasso", 0]] },
   { wa: "Rache", wb: "Gerechtigkeit", la: "Rache", lb: "Gerechtigkeit", ia: "rache", ib: "gerechtigkeit", ans: [["Gerechtigkeit", 1]] },
-  { wa: "Verstand", wb: "Bauchgefühl", la: "Verstand", lb: "Bauchgefühl", ia: "verstand", ib: "bauchgefuehl", ans: [["Verstand", 0], ["Bauchgefühl", 1]] },
+  { wa: "Verstand", wb: "Bauchgefühl", la: "Verstand", lb: "Bauchgefühl", ia: "verstand", ib: "bauchgefuehl", ans: [["Bauchgefühl", 1]] },
   { wa: "Gold", wb: "Ruhm", la: "Gold", lb: "Ruhm", ia: "gold", ib: "ruhm", ans: [["Ruhm", 1]] },
   { wa: "Mut", wb: "Köpfchen", la: "Mut", lb: "Köpfchen", ia: "mut", ib: "koepfchen", ans: [["Mut", 0]] },
   { wa: "Yeehaw", wb: "Peng", la: "Yeehaw", lb: "Peng Peng", ia: "yeehaw", ib: "peng", ans: [["Yeehaw", 0]] },
@@ -69,7 +67,8 @@ const until = (i: number) => (i === 0 ? TITLE_A : i + 1 < T.length ? T[i + 1].a 
 const PUNCH = autoPunch(C);
 
 const CW = 430; // Kartenbreite
-const CY = 950; // Oberkante der Karten (Brustzone, unter dem Kopf)
+const CY_FOTO = 950; // Oberkante der Karten (Brustzone, unter dem Kopf)
+const CY_EMOJI = 1010; // Emoji-Fassung etwas tiefer, Untertitel dann darunter (alles über y 1500, der Zone von Instagram)
 const IH = 250; // Bildhöhe
 const LH = 92; // Beschriftung
 
@@ -84,6 +83,7 @@ const OptionCard: React.FC<{ fr: number; x: number; at: number; label: string; i
   until: u,
 }) => {
   if (fr < at || fr >= u) return null;
+  const CY = emoji ? CY_EMOJI : CY_FOTO;
   // state: 0 offen, 1 gewählt, -1 nicht gewählt (Übergang über 3 Frames, berechnet vom Aufrufer)
   const chosen = Math.max(0, state);
   const lost = Math.max(0, -state);
@@ -175,6 +175,7 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean;
   emoji = false,
 }) => {
   const fr = useCurrentFrame();
+  const CY = emoji ? CY_EMOJI : CY_FOTO;
   const i = T.findIndex((t, k) => fr >= t.a && fr < until(k));
   const q = i >= 0 ? QS[i] : null;
   const t = i >= 0 ? T[i] : null;
@@ -195,18 +196,20 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean;
               WebkitTextStroke: "0px transparent",
               position: "absolute",
               left: 60,
-              top: 640,
+              top: 1000,
               width: 890,
-              textAlign: "center",
+              textAlign: "left",
               opacity: title,
               transform: `scale(${popS(fr, TITLE_A)})`,
+              transformOrigin: "0% 50%",
               textTransform: "uppercase",
             }}
           >
             <div style={{ fontWeight: 900, fontSize: 170, letterSpacing: "-0.02em", lineHeight: 0.95 }}>Entweder</div>
             <div style={{ fontWeight: 900, fontSize: 170, letterSpacing: "-0.02em", lineHeight: 0.95 }}>oder</div>
-            <div style={{ fontWeight: 800, fontSize: 62, lineHeight: 1.1, marginTop: 44 }}>mit Jean-Marc</div>
-            <div style={{ fontWeight: 800, fontSize: 62, lineHeight: 1.1 }}>Birkholz</div>
+            <div style={{ fontWeight: 800, fontSize: Math.min(62, fitSize("MIT JEAN-MARC BIRKHOLZ", 880, 62, 800, 0)), lineHeight: 1.1, marginTop: 36, whiteSpace: "nowrap" }}>
+              mit Jean-Marc Birkholz
+            </div>
           </div>
         </AbsoluteFill>
       )}
@@ -242,7 +245,7 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean;
         </>
       )}
 
-      <Captions C={C} fr={fr} off={[[TITLE_A, TITLE_B]]} />
+      <Captions C={C} fr={fr} top={emoji ? 1390 : STIL.captionY} off={[[TITLE_A, TITLE_B]]} />
 
       {ENDE_BILD && fr >= ENDE_AT && (
         <AbsoluteFill style={{ opacity: endIn, transform: `scale(${1.04 - 0.04 * endIn})` }}>

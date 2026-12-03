@@ -75,13 +75,6 @@
   },
   {
    "src": "entweder/t1",
-   "from": 26.985,
-   "to": 32.495,
-   "nach": 0.09,
-   "vor": 0.09
-  },
-  {
-   "src": "entweder/t1",
    "from": 33.505,
    "to": 36.765,
    "nach": 0.09,
@@ -89,15 +82,15 @@
   },
   {
    "src": "entweder/t1",
-   "from": 37.075,
-   "to": 38.505,
+   "from": 43.465,
+   "to": 45.115,
    "nach": 0.09,
    "vor": 0.09
   },
   {
    "src": "entweder/t1",
-   "from": 39.335,
-   "to": 40.285,
+   "from": 45.475,
+   "to": 46.395,
    "nach": 0.09,
    "vor": 0.09
   },
@@ -117,20 +110,6 @@
   },
   {
    "src": "entweder/t1",
-   "from": 43.465,
-   "to": 45.115,
-   "nach": 0.09,
-   "vor": 0.09
-  },
-  {
-   "src": "entweder/t1",
-   "from": 45.475,
-   "to": 46.395,
-   "nach": 0.09,
-   "vor": 0.09
-  },
-  {
-   "src": "entweder/t1",
    "from": 46.945,
    "to": 49.975,
    "nach": 0.09,
@@ -139,14 +118,14 @@
   {
    "src": "entweder/t1",
    "from": 50.335,
-   "to": 52.185,
+   "to": 52.115,
    "nach": 0.09,
    "vor": 0.09
   },
   {
    "src": "entweder/t1",
-   "from": 52.635,
-   "to": 55.875,
+   "from": 54.805,
+   "to": 55.795,
    "nach": 0.09,
    "vor": 0.09
   },
@@ -174,7 +153,7 @@
   {
    "src": "entweder/t1",
    "from": 68.205,
-   "to": 71.2,
+   "to": 71.02,
    "nach": 0.0,
    "vor": 0.09
   }
@@ -361,66 +340,6 @@
    "end": 23.16
   },
   {
-   "text": "Duell",
-   "src": "entweder/t1",
-   "start": 27.0,
-   "end": 27.3
-  },
-  {
-   "text": "bei",
-   "src": "entweder/t1",
-   "start": 27.38,
-   "end": 27.48
-  },
-  {
-   "text": "Sonnenaufgang",
-   "src": "entweder/t1",
-   "start": 27.62,
-   "end": 28.34
-  },
-  {
-   "text": "oder",
-   "src": "entweder/t1",
-   "start": 28.44,
-   "end": 28.58
-  },
-  {
-   "text": "Showdown",
-   "src": "entweder/t1",
-   "start": 28.74,
-   "end": 29.28
-  },
-  {
-   "text": "bei",
-   "src": "entweder/t1",
-   "start": 29.38,
-   "end": 29.48
-  },
-  {
-   "text": "Sonnenuntergang?",
-   "src": "entweder/t1",
-   "start": 29.6,
-   "end": 30.4
-  },
-  {
-   "text": "Duell",
-   "src": "entweder/t1",
-   "start": 30.78,
-   "end": 31.1
-  },
-  {
-   "text": "bei",
-   "src": "entweder/t1",
-   "start": 31.18,
-   "end": 31.28
-  },
-  {
-   "text": "Sonnenaufgang.",
-   "src": "entweder/t1",
-   "start": 31.4,
-   "end": 32.22
-  },
-  {
    "text": "Revolver",
    "src": "entweder/t1",
    "start": 33.72,
@@ -447,26 +366,26 @@
   {
    "text": "Lasso",
    "src": "entweder/t1",
-   "start": 37.26,
-   "end": 37.54
+   "start": 43.69,
+   "end": 43.95
   },
   {
    "text": "oder",
    "src": "entweder/t1",
-   "start": 37.64,
-   "end": 37.78
+   "start": 44.03,
+   "end": 44.19
   },
   {
-   "text": "Gewehr?",
+   "text": "Faust?",
    "src": "entweder/t1",
-   "start": 37.84,
-   "end": 38.22
+   "start": 44.29,
+   "end": 44.67
   },
   {
    "text": "Lasso.",
    "src": "entweder/t1",
-   "start": 39.71,
-   "end": 40.03
+   "start": 45.85,
+   "end": 46.15
   },
   {
    "text": "Lasso",
@@ -491,30 +410,6 @@
    "src": "entweder/t1",
    "start": 42.67,
    "end": 42.99
-  },
-  {
-   "text": "Lasso",
-   "src": "entweder/t1",
-   "start": 43.69,
-   "end": 43.95
-  },
-  {
-   "text": "oder",
-   "src": "entweder/t1",
-   "start": 44.03,
-   "end": 44.19
-  },
-  {
-   "text": "Faust?",
-   "src": "entweder/t1",
-   "start": 44.29,
-   "end": 44.67
-  },
-  {
-   "text": "Lasso.",
-   "src": "entweder/t1",
-   "start": 45.85,
-   "end": 46.15
   },
   {
    "text": "Rache",
@@ -557,24 +452,6 @@
    "src": "entweder/t1",
    "start": 51.23,
    "end": 51.85
-  },
-  {
-   "text": "Verstand",
-   "src": "entweder/t1",
-   "start": 52.89,
-   "end": 53.23
-  },
-  {
-   "text": "oder …",
-   "src": "entweder/t1",
-   "start": 53.31,
-   "end": 53.45
-  },
-  {
-   "text": "Bauchgefühl.",
-   "src": "entweder/t1",
-   "start": 53.81,
-   "end": 54.45
   },
   {
    "text": "Bauchgefühl.",
@@ -678,14 +555,6 @@
   1,
   3,
   1,
-  1,
-  2,
-  2,
-  2,
-  1,
-  2,
-  3,
-  1,
   3,
   1,
   3,
@@ -695,8 +564,6 @@
   1,
   2,
   1,
-  1,
-  2,
   1,
   2,
   1,
