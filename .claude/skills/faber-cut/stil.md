@@ -59,3 +59,11 @@ Die Zahlen dazu (Farben, Schrift, Maße, Lautstärke der Effekte) stehen in `src
 ## Meine Notizen (neue Regeln kommen hier dazu)
 
 <!-- Claude: trag hier jede Geschmacksregel ein, die der Nutzer beim Schnitt sagt, mit seinem Satz und Datum. -->
+- 2026-12-03 (Entweder oder): "Gib mir am Anfang eine spannende Hook aus dem Video": vorne eine starke Frage mit
+  Antwort aus dem Video als Kalt-Einstieg, danach die Titelkarte.
+- 2026-12-03: Titelkarte wie im Zauberpark-Beispiel: Bild abgedunkelt, Titel in Großbuchstaben, jedes Wort eine Zeile,
+  "linksbündig und nicht auf dem Gesicht", unter dem Kopf, aber über der Zone von Instagram; Name in einer Zeile.
+- 2026-12-03: Unser RadioLiveTheater-Logo (logo1.eps im Drive) oben rechts auf die Titelkarte, in der sicheren Fläche.
+- 2026-12-03: Fotos nur gemeinfrei (Public Domain/CC0), "klar erkennbar" und so zugeschnitten, dass das Ganze zu sehen
+  ist (Gegenstände komplett, Personen mit Kopf). Bei Quiz-Videos gefiel die Emoji-Fassung besser als Fotos.
+- 2026-12-03: Nachfragen und angefangene Wörter nach der letzten Antwort rausschneiden: "lass ihn direkt antworten".
