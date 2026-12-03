@@ -1,79 +1,90 @@
-"""Kurzes, eigenes Western-Stück (Gitarre per Karplus-Strong, Galopp-Bass, Holzblock, Pfeifen). Gemafrei: neu komponiert."""
+"""Eigener Western-Duell-Sound (Stil Italo-Western, eigene Töne): Glocke, tiefe Twang-Gitarre mit Tremolo,
+dunkler Klangteppich, einsames Pfeifen, großer Canyon-Hall. Gemafrei, weil neu komponiert."""
 import sys, wave
 import numpy as np
 SR = 48000
 DUR = float(sys.argv[2]) if len(sys.argv) > 2 else 3.6
-N = int(SR * DUR)
-rng = np.random.default_rng(7)
-mix = np.zeros((N, 2))
+TAIL = 1.5
+N = int(SR * (DUR + TAIL))
+rng = np.random.default_rng(11)
+dry = np.zeros((N, 2))
+t_all = np.arange(N) / SR
 
-def hz(note):  # "E2" etc.
+def hz(note):
     names = {"C": -9, "D": -7, "E": -5, "F": -4, "G": -2, "A": 0, "B": 2}
-    n, acc, octv = note[0], note[1:-1], int(note[-1])
-    s = names[n] + (1 if acc == "#" else -1 if acc == "b" else 0)
-    return 440 * 2 ** ((s + 12 * (octv - 4)) / 12)
+    n, acc, o = note[0], note[1:-1], int(note[-1])
+    return 440 * 2 ** ((names[n] + (1 if acc == "#" else -1 if acc == "b" else 0) + 12 * (o - 4)) / 12)
 
-def pluck(f, dur, bright=0.5, decay=0.996):
-    L = int(SR / f)
-    buf = rng.uniform(-1, 1, L)
-    buf = np.convolve(buf, np.ones(3) / 3, "same") * (0.6 + bright)
-    out = np.empty(int(SR * dur))
-    for i in range(len(out)):
-        v = buf[i % L]
-        out[i] = v
-        buf[i % L] = decay * 0.5 * (v + buf[(i + 1) % L])
-    # Twang: leichte Obertonbetonung
-    return np.tanh(out * 1.6) * 0.7
+def add(sig, t, gain, pan=0.0):
+    i = int(t * SR); sig = sig[: N - i]
+    dry[i:i + len(sig), 0] += sig * gain * np.cos((pan + 1) * np.pi / 4)
+    dry[i:i + len(sig), 1] += sig * gain * np.sin((pan + 1) * np.pi / 4)
 
-def add(sig, t, gain=1.0, pan=0.0):
-    i = int(t * SR)
-    if i >= N: return
-    sig = sig[: N - i]
-    l, r = np.cos((pan + 1) * np.pi / 4), np.sin((pan + 1) * np.pi / 4)
-    mix[i:i + len(sig), 0] += sig * gain * l
-    mix[i:i + len(sig), 1] += sig * gain * r
+def lowpass(x, fc):
+    X = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1 / SR)
+    return np.fft.irfft(X / np.sqrt(1 + (f / fc) ** 4), len(x))
 
-def woodblock(f):
-    t = np.arange(int(SR * 0.06)) / SR
-    return np.sin(2 * np.pi * f * t) * np.exp(-t * 70) + 0.3 * rng.uniform(-1, 1, len(t)) * np.exp(-t * 200)
-
-def whistle(f, dur, vib=5.5):
+def twang(f, dur, bend=0.0):
+    """E-Gitarre mit Federhall-Charakter: obertonreich, Tremolo, leichtes Bending nach unten am Ende"""
     t = np.arange(int(SR * dur)) / SR
-    env = np.minimum(1, t / 0.04) * np.minimum(1, (dur - t) / 0.08)
-    ph = 2 * np.pi * np.cumsum(f * (1 + 0.012 * np.sin(2 * np.pi * vib * t) * np.minimum(1, t / 0.15))) / SR
-    breath = rng.normal(0, 0.03, len(t))
-    return (np.sin(ph) + 0.05 * np.sin(2 * ph) + breath) * env
+    fr = f * (1 - bend * np.clip((t - dur * 0.55) / (dur * 0.45), 0, 1))
+    ph = 2 * np.pi * np.cumsum(fr) / SR
+    x = sum(np.sin(k * ph) * (0.9 ** k) / k ** 0.6 for k in range(1, 14))
+    x = np.tanh(2.2 * x)  # leicht angezerrt
+    env = np.exp(-t * 1.1) * np.minimum(1, t / 0.004)
+    trem = 1 - 0.45 * (0.5 + 0.5 * np.sin(2 * np.pi * 6.5 * t))
+    return lowpass(x * env * trem, 3200)
 
-beat = 0.2  # Galopp: lang-kurz-kurz in Achteln
-# 1. Auftakt: geschlagener E-Moll-Akkord
-for k, n in enumerate(["E2", "B2", "E3", "G3", "B3", "E4"]):
-    add(pluck(hz(n), DUR, bright=0.7, decay=0.9975), 0.0 + k * 0.012, 0.32, pan=-0.2 + k * 0.08)
-# 2. Galopp-Bass und Holzblock
-t = 0.6
-while t < DUR - 0.9:
-    for off, g in ((0, 1.0), (beat * 0.66, 0.6), (beat, 0.8)):
-        add(pluck(hz("E2"), 0.35, bright=0.2, decay=0.99), t + off, 0.5 * g, pan=-0.3)
-        add(woodblock(900 if off == 0 else 1250), t + off, 0.18 * g, pan=0.35)
-    t += beat * 2
-# 3. Melodie (gepfiffen), eigenes Motiv
-mel = [("B4", 0.6, 0.25), ("E5", 0.85, 0.25), ("G5", 1.1, 0.2), ("F#5", 1.3, 0.2), ("E5", 1.5, 0.45), ("D5", 1.95, 0.2), ("B4", 2.15, 0.5)]
-for n, s, d in mel:
-    add(whistle(hz(n), d), s, 0.22, pan=0.1)
-# 4. Schluss: Akkord mit Tremolo
-for rep in range(5):
-    for k, n in enumerate(["E3", "B3", "E4", "G4"]):
-        add(pluck(hz(n), 0.5, bright=0.5, decay=0.995), 2.6 + rep * 0.07 + k * 0.004, 0.16 * (1 - rep * 0.12), pan=0.15)
-add(pluck(hz("E2"), 1.2, bright=0.3, decay=0.997), 2.6, 0.45, pan=-0.2)
-# Hall (einfach, ein paar Echos) und Ausblendung
-wet = np.zeros_like(mix)
-for d, g in ((0.031, 0.35), (0.047, 0.3), (0.073, 0.25), (0.11, 0.2), (0.17, 0.12)):
-    i = int(d * SR); wet[i:] += mix[:-i] * g
-mix = mix + 0.5 * wet[:, ::-1]
-tt = np.arange(N) / SR
-mix *= np.minimum(1, (DUR - tt) / 0.7)[:, None]
-mix *= np.minimum(1, tt / 0.005)[:, None]
+def whistle(f, dur, slide_from=None):
+    t = np.arange(int(SR * dur)) / SR
+    base = np.full_like(t, f)
+    if slide_from:
+        base = f + (slide_from - f) * np.exp(-t / 0.06)
+    vib = 1 + 0.018 * np.sin(2 * np.pi * 5.2 * t) * np.clip((t - 0.25) / 0.3, 0, 1)
+    ph = 2 * np.pi * np.cumsum(base * vib) / SR
+    env = np.minimum(1, t / 0.05) * np.minimum(1, (dur - t) / 0.12)
+    return (np.sin(ph) + 0.04 * np.sin(2 * ph)) * env + lowpass(rng.normal(0, 0.05, len(t)), 6000) * env
+
+def bell(f, dur):
+    t = np.arange(int(SR * dur)) / SR
+    parts = [(1, 1, 1.0), (2.76, 0.5, 1.6), (5.4, 0.25, 2.5), (8.93, 0.12, 3.5), (0.5, 0.35, 0.8)]
+    return sum(a * np.sin(2 * np.pi * f * r * t) * np.exp(-t * d) for r, a, d in parts) * np.minimum(1, t / 0.002)
+
+def pad(f, dur):
+    t = np.arange(int(SR * dur)) / SR
+    x = sum(np.sin(2 * np.pi * f * m * t + rng.uniform(0, 6)) * a for m, a in ((1, 1), (1.5, 0.5), (2, 0.35), (1.003, 0.6)))
+    env = np.clip(t / 1.2, 0, 1) * np.clip((dur - t) / 0.8, 0, 1)
+    return x * env
+
+# Klangteppich (A-Moll, tief) schwillt an
+add(pad(hz("A1"), DUR + 0.6), 0.0, 0.10, pan=0.0)
+# Glocke auf die Eins
+add(bell(hz("A4"), 3.0), 0.0, 0.22, pan=0.25)
+# Twang-Gitarre: tiefes A, dann E mit Bending
+add(twang(hz("A2"), 1.6), 0.02, 0.38, pan=-0.35)
+add(twang(hz("E2"), 2.2, bend=0.03), 1.55, 0.36, pan=-0.35)
+# Einsames Pfeifen, eigenes Motiv: lang - kurz - lang, dann der Ton fällt
+add(whistle(hz("E5"), 0.95, slide_from=hz("D5")), 0.45, 0.20, pan=0.2)
+add(whistle(hz("A5"), 0.28), 1.42, 0.20, pan=0.2)
+add(whistle(hz("G5"), 0.30), 1.70, 0.20, pan=0.2)
+add(whistle(hz("E5"), 1.25, slide_from=hz("F5")), 2.0, 0.20, pan=0.2)
+
+# Canyon-Hall: Faltung mit 2,6 s abklingendem Rauschen, Echo bei 0,38 s
+L = int(SR * 2.6); tt = np.arange(L) / SR
+ir = rng.normal(0, 1, (L, 2)) * np.exp(-tt * 2.6)[:, None]
+ir[int(0.38 * SR)] += 0.35
+ir[int(0.77 * SR)] += 0.15
+wet = np.zeros_like(dry)
+for c in range(2):
+    n = 1 << int(np.ceil(np.log2(N + L)))
+    wet[:, c] = np.fft.irfft(np.fft.rfft(dry[:, c], n) * np.fft.rfft(ir[:, c], n), n)[:N]
+wet /= np.max(np.abs(wet)) + 1e-9
+mix = dry / (np.max(np.abs(dry)) + 1e-9) + 0.55 * wet
+mix *= np.minimum(1, (DUR + TAIL - t_all) / (TAIL + 0.3))[:, None]
+mix = mix[: int(SR * DUR)]
+mix *= np.minimum(1, (DUR - t_all[: len(mix)]) / 0.6)[:, None]
 mix = mix / np.max(np.abs(mix)) * 0.7
 with wave.open(sys.argv[1], "wb") as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
     w.writeframes((mix * 32767).astype("<i2").tobytes())
-print("ok", DUR)
+print("ok")
