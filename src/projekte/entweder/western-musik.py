@@ -72,6 +72,12 @@ add(whistle(hz("E5"), 0.95, slide_from=hz("D5")), 0.12, 0.20, pan=0.2)
 add(whistle(hz("A5"), 0.28), 1.09, 0.20, pan=0.2)
 add(whistle(hz("G5"), 0.30), 1.37, 0.20, pan=0.2)
 add(whistle(hz("E5"), 1.25, slide_from=hz("F5")), 1.67, 0.20, pan=0.2)
+# Antwort-Phrase (für das längere Plakat, 6 s)
+if DUR > 4.5:
+    add(whistle(hz("B4"), 0.85, slide_from=hz("A4")), 3.15, 0.18, pan=0.2)
+    add(whistle(hz("D5"), 0.26), 4.05, 0.18, pan=0.2)
+    add(whistle(hz("C5"), 0.26), 4.31, 0.18, pan=0.2)
+    add(whistle(hz("A4"), 1.05, slide_from=hz("B4")), 4.57, 0.18, pan=0.2)
 
 # Canyon-Hall: Faltung mit 2,6 s abklingendem Rauschen, Echo bei 0,38 s
 L = int(SR * 2.6); tt = np.arange(L) / SR
