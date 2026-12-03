@@ -6,7 +6,7 @@
 import type React from "react";
 import { Audio } from "@remotion/media";
 import { AbsoluteFill, Img, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
-import { Captions, clamp, onVideo, popS, punchAt, Sfx, SplitPerson, Takes, takeFile } from "../../lib/bausteine";
+import { Captions, clamp, onVideo, popS, punchAt, Sfx, SplitPerson, Takes } from "../../lib/bausteine";
 import { autoPunch } from "../../lib/kit";
 import { fitSize } from "../../lib/messen";
 import { Raster } from "../../lib/raster";
@@ -20,6 +20,7 @@ const C = createCut(cut);
 const ENDE_BILD: string | null = "projekte/entweder/bilder/ende.png";
 const ENDE_LEN = 105; // 3,5 s
 const ENDE_AT = C.DURATION;
+const MUSIK_VOL = 0.3;
 
 export const meta = { id: "Entweder", durationInFrames: C.DURATION + (ENDE_BILD ? ENDE_LEN : 0), fps: C.FPS };
 
@@ -277,17 +278,12 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean;
             <Sfx key={`s${k}`} file="tick.mp3" at={x.ans[x.ans.length - 1].at} />
           ))}
           <Sfx file="whoosh.mp3" at={TITLE_A - 2} volume={STIL.sfx * 0.55} />
-          {ENDE_BILD && <Sfx file="whoosh.mp3" at={ENDE_AT - 2} volume={STIL.sfx * 0.45} />}
         </>
       )}
-      {/* Raumklang unter dem Plakat (eine stille Stelle aus dem Take, leise und ausgeblendet): kein Tonloch */}
-      {voice && ENDE_BILD && (
-        <Sequence from={ENDE_AT - 4} durationInFrames={ENDE_LEN + 4} layout="none" name="Raumklang Plakat">
-          <Audio
-            src={takeFile("entweder/t1")}
-            trimBefore={C.f(23.6)}
-            volume={(x) => 0.35 * Math.min(1, x / 4) * Math.min(1, (ENDE_LEN + 4 - x) / 40)}
-          />
+      {/* Westernmusik unter dem Plakat (eigene Komposition, gemafrei: public/musik/western-entweder.wav), kein O-Ton */}
+      {sfx && ENDE_BILD && (
+        <Sequence from={ENDE_AT} durationInFrames={ENDE_LEN} layout="none" name="Westernmusik Plakat">
+          <Audio src={staticFile("musik/western-entweder.wav")} volume={MUSIK_VOL} />
         </Sequence>
       )}
       {raster && <Raster />}
