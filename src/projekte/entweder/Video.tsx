@@ -192,7 +192,7 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean;
         <AbsoluteFill style={{ backgroundColor: `rgb(14 14 16 / ${0.72 * title})` }}>
           {/* RadioLiveTheater-Logo oben rechts, in der sicheren Fläche (x bis 950, ab y 250) */}
           <Img
-            src={staticFile("projekte/entweder/logo/logo.png")}
+            src={staticFile("projekte/entweder/logo/logo1.png")}
             style={{
               position: "absolute",
               left: 950 - 270,
