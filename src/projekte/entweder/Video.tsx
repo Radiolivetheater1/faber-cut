@@ -20,7 +20,7 @@ const C = createCut(cut);
 const ENDE_BILD: string | null = "projekte/entweder/bilder/ende.png";
 const ENDE_LEN = 180; // 6 s Plakat mit Musik
 const ENDE_AT = C.DURATION;
-const MUSIK_VOL = 0.22;
+const MUSIK_VOL = 0.085;
 
 export const meta = { id: "Entweder", durationInFrames: C.DURATION + (ENDE_BILD ? ENDE_LEN : 0), fps: C.FPS };
 
@@ -282,7 +282,7 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean;
       )}
       {/* Pfeifen unter dem Plakat (eigene Komposition, gemafrei: public/musik/western-entweder.wav), kein O-Ton */}
       {sfx && ENDE_BILD && (
-        <Sequence from={ENDE_AT} durationInFrames={ENDE_LEN} layout="none" name="Musik Plakat">
+        <Sequence from={ENDE_AT - 1} durationInFrames={ENDE_LEN + 1} layout="none" name="Musik Plakat">
           <Audio
             src={staticFile("musik/western-entweder.wav")}
             volume={MUSIK_VOL}

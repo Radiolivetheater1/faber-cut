@@ -68,7 +68,7 @@ def pad(f, dur):
 # (raus: zu synthetisch) add(twang(hz("A2"), 1.6), 0.02, 0.30, pan=-0.35)
 # (raus: zu synthetisch) add(twang(hz("E3"), 2.2, bend=0.03), 1.55, 0.28, pan=-0.35)
 # Einsames Pfeifen, eigenes Motiv: lang - kurz - lang, dann der Ton fällt
-add(whistle(hz("E5"), 0.95, slide_from=hz("D5")), 0.12, 0.20, pan=0.2)
+add(whistle(hz("E5"), 0.95, slide_from=hz("D5")), 0.0, 0.20, pan=0.2)
 add(whistle(hz("A5"), 0.28), 1.09, 0.20, pan=0.2)
 add(whistle(hz("G5"), 0.30), 1.37, 0.20, pan=0.2)
 add(whistle(hz("E5"), 1.25, slide_from=hz("F5")), 1.67, 0.20, pan=0.2)
