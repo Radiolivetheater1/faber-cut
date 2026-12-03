@@ -22,6 +22,7 @@ const ENDE_LEN = 105; // 3,5 s
 const ENDE_AT = C.DURATION;
 const MUSIK_VOL = 0.22;
 const RUHIG_VOL = 0.6;
+const SPANNUNG_VOL = 0.2;
 
 export const meta = { id: "Entweder", durationInFrames: C.DURATION + (ENDE_BILD ? ENDE_LEN : 0), fps: C.FPS };
 
@@ -171,7 +172,7 @@ const sideState = (fr: number, ans: { at: number; side: number }[], side: number
 };
 
 /** emoji: zweite Fassung mit Emojis (Noto Emoji, Apache 2.0) statt Fotos; als Komposition "EntwederEmoji" */
-export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean; emoji?: boolean; musik?: "western" | "ruhig" }> = ({
+export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean; emoji?: boolean; musik?: "western" | "ruhig" | "spannung" }> = ({
   voice = true,
   sfx = true,
   raster = false,
@@ -283,12 +284,13 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean;
         </>
       )}
       {/* Musik unter dem Plakat, kein O-Ton. western: eigenes Pfeifen (public/musik/western-entweder.wav);
-          ruhig: Chopin, Nocturne G-Dur op. 37 Nr. 2, Olga Gurevich / Musopen, CC0 (public/musik/ruhig-entweder.wav) */}
+          ruhig: Chopin, Nocturne G-Dur op. 37 Nr. 2, Olga Gurevich / Musopen, CC0 (public/musik/ruhig-entweder.wav);
+          spannung: Grieg, In der Halle des Bergkönigs, Schluss, Musopen, gemeinfrei (public/musik/spannung-entweder.wav) */}
       {sfx && ENDE_BILD && (
         <Sequence from={ENDE_AT} durationInFrames={ENDE_LEN} layout="none" name="Musik Plakat">
           <Audio
-            src={staticFile(musik === "ruhig" ? "musik/ruhig-entweder.wav" : "musik/western-entweder.wav")}
-            volume={musik === "ruhig" ? RUHIG_VOL : MUSIK_VOL}
+            src={staticFile(`musik/${musik}-entweder.wav`)}
+            volume={musik === "ruhig" ? RUHIG_VOL : musik === "spannung" ? SPANNUNG_VOL : MUSIK_VOL}
           />
         </Sequence>
       )}
