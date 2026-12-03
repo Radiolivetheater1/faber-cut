@@ -38,7 +38,7 @@ def ff(*args):
 
 def probe(entry):
     return subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", f"stream={entry}",
-                           "-of", "csv=p=0", o.rohclip], capture_output=True, text=True, check=True).stdout.strip()
+                           "-of", "csv=p=0", o.rohclip], capture_output=True, text=True, check=True).stdout.strip().split(",")[0]  # iPhone: Rotations-Daten hängen ein Komma an
 
 
 def deep_filter():

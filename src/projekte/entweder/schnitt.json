@@ -1,0 +1,130 @@
+{
+ "projekt": "entweder",
+ "sprache": "de",
+ "fps": 30,
+ "pausen": {
+  "min_gap": 0.3,
+  "pre": 0.25,
+  "post": 0.28
+ },
+ "saetze": [
+  {
+   "take": "t1",
+   "ab": 0.3,
+   "text": "Entweder oder mit Jean-Marc Birkholz."
+  },
+  {
+   "take": "t1",
+   "ab": 2.8,
+   "text": "Saloon oder Lagerfeuer? Lagerfeuer."
+  },
+  {
+   "take": "t1",
+   "ab": 6.1,
+   "text": "Pferd oder Eisenbahn? Pferd."
+  },
+  {
+   "take": "t1",
+   "ab": 9.3,
+   "text": "Pferd oder Kutsche? Pferd."
+  },
+  {
+   "take": "t1",
+   "ab": 13.0,
+   "text": "Abenteuer oder Sicherheit? Abenteuer."
+  },
+  {
+   "take": "t1",
+   "ab": 16.2,
+   "text": "Windetour oder Old Shatterhand? Windetour."
+  },
+  {
+   "take": "t1",
+   "ab": 20.9,
+   "text": "Kino oder Bühne? Kino."
+  },
+  {
+   "take": "t1",
+   "ab": 26.8,
+   "text": "Duell bei Sonnenaufgang oder Showdown bei Sonnenuntergang? Duell bei Sonnenaufgang."
+  },
+  {
+   "take": "t1",
+   "ab": 33.5,
+   "text": "Revolver oder Lasso? Lasso."
+  },
+  {
+   "take": "t1",
+   "ab": 37.1,
+   "text": "Lasso oder Gewehr? Lasso."
+  },
+  {
+   "take": "t1",
+   "ab": 40.5,
+   "text": "Lasso oder Messer? Lasso."
+  },
+  {
+   "take": "t1",
+   "ab": 43.5,
+   "text": "Lasso oder Faust? Lasso."
+  },
+  {
+   "take": "t1",
+   "ab": 47.0,
+   "text": "Rache oder Gerechtigkeit? Gerechtigkeit."
+  },
+  {
+   "take": "t1",
+   "ab": 50.3,
+   "text": "Verstand oder Bauchgefühl? Verstand oder? Bauchgefühl. Bauchgefühl."
+  },
+  {
+   "take": "t1",
+   "ab": 56.3,
+   "text": "Plan oder improvisieren? Improvisieren."
+  },
+  {
+   "take": "t1",
+   "ab": 59.9,
+   "text": "Gold oder Ruhm?"
+  },
+  {
+   "take": "t1",
+   "ab": 63.9,
+   "text": "Ruhm."
+  },
+  {
+   "take": "t1",
+   "ab": 65.2,
+   "text": "Mut oder Köpfchen? Mut!"
+  },
+  {
+   "take": "t1",
+   "ab": 68.3,
+   "text": "Yeehaw oder Peng Peng? Yeehaw!"
+  }
+ ],
+ "ende": {
+  "bis": 71.2
+ },
+ "korrekturen": [
+  [
+   "t1",
+   16.36,
+   "Windetour",
+   "Winnetou"
+  ],
+  [
+   "t1",
+   18.88,
+   "Windetour.",
+   "Winnetou."
+  ],
+  [
+   "t1",
+   53.31,
+   "oder?",
+   "oder …"
+  ]
+ ]
+}

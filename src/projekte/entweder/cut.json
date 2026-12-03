@@ -1,0 +1,746 @@
+{
+ "projekt": "entweder",
+ "fps": 30,
+ "sprache": "de",
+ "keeps": [
+  {
+   "src": "entweder/t1",
+   "from": 0.425,
+   "to": 2.765,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 2.885,
+   "to": 5.875,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 6.135,
+   "to": 8.925,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 9.235,
+   "to": 10.805,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 11.255,
+   "to": 12.065,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 13.015,
+   "to": 15.995,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 16.225,
+   "to": 17.805,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 18.565,
+   "to": 19.545,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 20.865,
+   "to": 23.415,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 26.985,
+   "to": 32.495,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 33.505,
+   "to": 36.765,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 37.075,
+   "to": 38.505,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 39.335,
+   "to": 40.285,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 40.555,
+   "to": 41.925,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 42.385,
+   "to": 43.235,
+   "nach": 0.0,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 43.465,
+   "to": 45.115,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 45.475,
+   "to": 46.395,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 46.945,
+   "to": 49.975,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 50.335,
+   "to": 52.185,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 52.635,
+   "to": 55.875,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 56.295,
+   "to": 58.105,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 58.515,
+   "to": 59.605,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 59.965,
+   "to": 61.275,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 64.015,
+   "to": 64.605,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 65.305,
+   "to": 67.825,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "entweder/t1",
+   "from": 68.205,
+   "to": 71.2,
+   "nach": 0.0,
+   "vor": 0.09
+  }
+ ],
+ "words": [
+  {
+   "text": "Entweder",
+   "src": "entweder/t1",
+   "start": 0.54,
+   "end": 0.92
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 0.98,
+   "end": 1.14
+  },
+  {
+   "text": "mit",
+   "src": "entweder/t1",
+   "start": 1.2,
+   "end": 1.3
+  },
+  {
+   "text": "Jean-Marc",
+   "src": "entweder/t1",
+   "start": 1.4,
+   "end": 1.9
+  },
+  {
+   "text": "Birkholz.",
+   "src": "entweder/t1",
+   "start": 1.98,
+   "end": 2.5
+  },
+  {
+   "text": "Saloon",
+   "src": "entweder/t1",
+   "start": 2.98,
+   "end": 3.42
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 3.56,
+   "end": 3.7
+  },
+  {
+   "text": "Lagerfeuer?",
+   "src": "entweder/t1",
+   "start": 3.8,
+   "end": 4.4
+  },
+  {
+   "text": "Lagerfeuer.",
+   "src": "entweder/t1",
+   "start": 5.1,
+   "end": 5.56
+  },
+  {
+   "text": "Pferd",
+   "src": "entweder/t1",
+   "start": 6.28,
+   "end": 6.64
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 6.82,
+   "end": 6.96
+  },
+  {
+   "text": "Eisenbahn?",
+   "src": "entweder/t1",
+   "start": 7.08,
+   "end": 7.62
+  },
+  {
+   "text": "Pferd.",
+   "src": "entweder/t1",
+   "start": 8.42,
+   "end": 8.7
+  },
+  {
+   "text": "Pferd",
+   "src": "entweder/t1",
+   "start": 9.46,
+   "end": 9.78
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 9.86,
+   "end": 10.0
+  },
+  {
+   "text": "Kutsche?",
+   "src": "entweder/t1",
+   "start": 10.12,
+   "end": 10.42
+  },
+  {
+   "text": "Pferd.",
+   "src": "entweder/t1",
+   "start": 11.51,
+   "end": 11.85
+  },
+  {
+   "text": "Abenteuer",
+   "src": "entweder/t1",
+   "start": 13.2,
+   "end": 13.74
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 13.82,
+   "end": 13.96
+  },
+  {
+   "text": "Sicherheit?",
+   "src": "entweder/t1",
+   "start": 14.04,
+   "end": 14.52
+  },
+  {
+   "text": "Abenteuer.",
+   "src": "entweder/t1",
+   "start": 15.18,
+   "end": 15.74
+  },
+  {
+   "text": "Winnetou",
+   "src": "entweder/t1",
+   "start": 16.36,
+   "end": 16.76
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 16.82,
+   "end": 16.94
+  },
+  {
+   "text": "Old",
+   "src": "entweder/t1",
+   "start": 16.98,
+   "end": 17.08
+  },
+  {
+   "text": "Shatterhand?",
+   "src": "entweder/t1",
+   "start": 17.1,
+   "end": 17.58
+  },
+  {
+   "text": "Winnetou.",
+   "src": "entweder/t1",
+   "start": 18.88,
+   "end": 19.32
+  },
+  {
+   "text": "Kino",
+   "src": "entweder/t1",
+   "start": 21.03,
+   "end": 21.31
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 21.45,
+   "end": 21.61
+  },
+  {
+   "text": "Bühne?",
+   "src": "entweder/t1",
+   "start": 21.71,
+   "end": 21.97
+  },
+  {
+   "text": "Kino.",
+   "src": "entweder/t1",
+   "start": 22.96,
+   "end": 23.16
+  },
+  {
+   "text": "Duell",
+   "src": "entweder/t1",
+   "start": 27.0,
+   "end": 27.3
+  },
+  {
+   "text": "bei",
+   "src": "entweder/t1",
+   "start": 27.38,
+   "end": 27.48
+  },
+  {
+   "text": "Sonnenaufgang",
+   "src": "entweder/t1",
+   "start": 27.62,
+   "end": 28.34
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 28.44,
+   "end": 28.58
+  },
+  {
+   "text": "Showdown",
+   "src": "entweder/t1",
+   "start": 28.74,
+   "end": 29.28
+  },
+  {
+   "text": "bei",
+   "src": "entweder/t1",
+   "start": 29.38,
+   "end": 29.48
+  },
+  {
+   "text": "Sonnenuntergang?",
+   "src": "entweder/t1",
+   "start": 29.6,
+   "end": 30.4
+  },
+  {
+   "text": "Duell",
+   "src": "entweder/t1",
+   "start": 30.78,
+   "end": 31.1
+  },
+  {
+   "text": "bei",
+   "src": "entweder/t1",
+   "start": 31.18,
+   "end": 31.28
+  },
+  {
+   "text": "Sonnenaufgang.",
+   "src": "entweder/t1",
+   "start": 31.4,
+   "end": 32.22
+  },
+  {
+   "text": "Revolver",
+   "src": "entweder/t1",
+   "start": 33.72,
+   "end": 34.3
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 34.38,
+   "end": 34.54
+  },
+  {
+   "text": "Lasso?",
+   "src": "entweder/t1",
+   "start": 34.62,
+   "end": 34.9
+  },
+  {
+   "text": "Lasso.",
+   "src": "entweder/t1",
+   "start": 36.28,
+   "end": 36.52
+  },
+  {
+   "text": "Lasso",
+   "src": "entweder/t1",
+   "start": 37.26,
+   "end": 37.54
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 37.64,
+   "end": 37.78
+  },
+  {
+   "text": "Gewehr?",
+   "src": "entweder/t1",
+   "start": 37.84,
+   "end": 38.22
+  },
+  {
+   "text": "Lasso.",
+   "src": "entweder/t1",
+   "start": 39.71,
+   "end": 40.03
+  },
+  {
+   "text": "Lasso",
+   "src": "entweder/t1",
+   "start": 40.67,
+   "end": 40.95
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 41.05,
+   "end": 41.21
+  },
+  {
+   "text": "Messer?",
+   "src": "entweder/t1",
+   "start": 41.33,
+   "end": 41.69
+  },
+  {
+   "text": "Lasso.",
+   "src": "entweder/t1",
+   "start": 42.67,
+   "end": 42.99
+  },
+  {
+   "text": "Lasso",
+   "src": "entweder/t1",
+   "start": 43.69,
+   "end": 43.95
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 44.03,
+   "end": 44.19
+  },
+  {
+   "text": "Faust?",
+   "src": "entweder/t1",
+   "start": 44.29,
+   "end": 44.67
+  },
+  {
+   "text": "Lasso.",
+   "src": "entweder/t1",
+   "start": 45.85,
+   "end": 46.15
+  },
+  {
+   "text": "Rache",
+   "src": "entweder/t1",
+   "start": 47.15,
+   "end": 47.47
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 47.75,
+   "end": 47.89
+  },
+  {
+   "text": "Gerechtigkeit?",
+   "src": "entweder/t1",
+   "start": 47.95,
+   "end": 48.61
+  },
+  {
+   "text": "Gerechtigkeit.",
+   "src": "entweder/t1",
+   "start": 48.71,
+   "end": 49.81
+  },
+  {
+   "text": "Verstand",
+   "src": "entweder/t1",
+   "start": 50.45,
+   "end": 50.91
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 50.99,
+   "end": 51.13
+  },
+  {
+   "text": "Bauchgefühl?",
+   "src": "entweder/t1",
+   "start": 51.23,
+   "end": 51.85
+  },
+  {
+   "text": "Verstand",
+   "src": "entweder/t1",
+   "start": 52.89,
+   "end": 53.23
+  },
+  {
+   "text": "oder …",
+   "src": "entweder/t1",
+   "start": 53.31,
+   "end": 53.45
+  },
+  {
+   "text": "Bauchgefühl.",
+   "src": "entweder/t1",
+   "start": 53.81,
+   "end": 54.45
+  },
+  {
+   "text": "Bauchgefühl.",
+   "src": "entweder/t1",
+   "start": 54.93,
+   "end": 55.57
+  },
+  {
+   "text": "Plan",
+   "src": "entweder/t1",
+   "start": 56.42,
+   "end": 56.78
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 56.88,
+   "end": 57.02
+  },
+  {
+   "text": "improvisieren?",
+   "src": "entweder/t1",
+   "start": 57.1,
+   "end": 57.84
+  },
+  {
+   "text": "Improvisieren.",
+   "src": "entweder/t1",
+   "start": 58.77,
+   "end": 59.39
+  },
+  {
+   "text": "Gold",
+   "src": "entweder/t1",
+   "start": 60.07,
+   "end": 60.31
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 60.59,
+   "end": 60.73
+  },
+  {
+   "text": "Ruhm?",
+   "src": "entweder/t1",
+   "start": 60.81,
+   "end": 61.03
+  },
+  {
+   "text": "Ruhm.",
+   "src": "entweder/t1",
+   "start": 64.11,
+   "end": 64.35
+  },
+  {
+   "text": "Mut",
+   "src": "entweder/t1",
+   "start": 65.39,
+   "end": 65.61
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 65.73,
+   "end": 65.87
+  },
+  {
+   "text": "Köpfchen?",
+   "src": "entweder/t1",
+   "start": 65.97,
+   "end": 66.41
+  },
+  {
+   "text": "Mut!",
+   "src": "entweder/t1",
+   "start": 67.43,
+   "end": 67.61
+  },
+  {
+   "text": "Yeehaw",
+   "src": "entweder/t1",
+   "start": 68.42,
+   "end": 68.82
+  },
+  {
+   "text": "oder",
+   "src": "entweder/t1",
+   "start": 68.86,
+   "end": 69.02
+  },
+  {
+   "text": "Peng",
+   "src": "entweder/t1",
+   "start": 69.12,
+   "end": 69.34
+  },
+  {
+   "text": "Peng?",
+   "src": "entweder/t1",
+   "start": 69.42,
+   "end": 69.66
+  },
+  {
+   "text": "Yeehaw!",
+   "src": "entweder/t1",
+   "start": 69.9,
+   "end": 70.98
+  }
+ ],
+ "pages": [
+  3,
+  2,
+  1,
+  2,
+  1,
+  3,
+  1,
+  3,
+  1,
+  1,
+  2,
+  1,
+  1,
+  3,
+  1,
+  3,
+  1,
+  1,
+  2,
+  2,
+  2,
+  1,
+  2,
+  3,
+  1,
+  3,
+  1,
+  3,
+  1,
+  3,
+  1,
+  1,
+  2,
+  1,
+  1,
+  2,
+  1,
+  2,
+  1,
+  1,
+  2,
+  1,
+  3,
+  1,
+  3,
+  1,
+  1,
+  3,
+  1
+ ]
+}
