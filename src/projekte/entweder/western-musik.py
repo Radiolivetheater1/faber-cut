@@ -24,6 +24,10 @@ def lowpass(x, fc):
     X = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1 / SR)
     return np.fft.irfft(X / np.sqrt(1 + (f / fc) ** 4), len(x))
 
+def highpass(x, fc):
+    X = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1 / SR)
+    return np.fft.irfft(X / np.sqrt(1 + (fc / np.maximum(f, 1)) ** 4), len(x))
+
 def twang(f, dur, bend=0.0):
     """E-Gitarre mit Federhall-Charakter: obertonreich, Tremolo, leichtes Bending nach unten am Ende"""
     t = np.arange(int(SR * dur)) / SR
@@ -33,7 +37,7 @@ def twang(f, dur, bend=0.0):
     x = np.tanh(2.2 * x)  # leicht angezerrt
     env = np.exp(-t * 1.1) * np.minimum(1, t / 0.004)
     trem = 1 - 0.45 * (0.5 + 0.5 * np.sin(2 * np.pi * 6.5 * t))
-    return lowpass(x * env * trem, 3200)
+    return highpass(lowpass(x * env * trem, 3600), 180)
 
 def whistle(f, dur, slide_from=None):
     t = np.arange(int(SR * dur)) / SR
@@ -54,15 +58,15 @@ def pad(f, dur):
     t = np.arange(int(SR * dur)) / SR
     x = sum(np.sin(2 * np.pi * f * m * t + rng.uniform(0, 6)) * a for m, a in ((1, 1), (1.5, 0.5), (2, 0.35), (1.003, 0.6)))
     env = np.clip(t / 1.2, 0, 1) * np.clip((dur - t) / 0.8, 0, 1)
-    return x * env
+    return highpass(x * env, 160)
 
 # Klangteppich (A-Moll, tief) schwillt an
-add(pad(hz("A1"), DUR + 0.6), 0.0, 0.10, pan=0.0)
+add(pad(hz("A2"), DUR + 0.6), 0.0, 0.05, pan=0.0)
 # Glocke auf die Eins
 add(bell(hz("A4"), 3.0), 0.0, 0.22, pan=0.25)
 # Twang-Gitarre: tiefes A, dann E mit Bending
-add(twang(hz("A2"), 1.6), 0.02, 0.38, pan=-0.35)
-add(twang(hz("E2"), 2.2, bend=0.03), 1.55, 0.36, pan=-0.35)
+add(twang(hz("A2"), 1.6), 0.02, 0.30, pan=-0.35)
+add(twang(hz("E3"), 2.2, bend=0.03), 1.55, 0.28, pan=-0.35)
 # Einsames Pfeifen, eigenes Motiv: lang - kurz - lang, dann der Ton fällt
 add(whistle(hz("E5"), 0.95, slide_from=hz("D5")), 0.45, 0.20, pan=0.2)
 add(whistle(hz("A5"), 0.28), 1.42, 0.20, pan=0.2)
@@ -72,6 +76,8 @@ add(whistle(hz("E5"), 1.25, slide_from=hz("F5")), 2.0, 0.20, pan=0.2)
 # Canyon-Hall: Faltung mit 2,6 s abklingendem Rauschen, Echo bei 0,38 s
 L = int(SR * 2.6); tt = np.arange(L) / SR
 ir = rng.normal(0, 1, (L, 2)) * np.exp(-tt * 2.6)[:, None]
+for c in range(2):
+    ir[:, c] = highpass(ir[:, c], 250)
 ir[int(0.38 * SR)] += 0.35
 ir[int(0.77 * SR)] += 0.15
 wet = np.zeros_like(dry)
