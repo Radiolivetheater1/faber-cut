@@ -1,0 +1,159 @@
+{
+ "projekt": "entweder-pls",
+ "sprache": "de",
+ "fps": 30,
+ "pausen": {
+  "min_gap": 0.25,
+  "pre": 0.12,
+  "post": 0.15
+ },
+ "saetze": [
+  {
+   "take": "t2",
+   "ab": 25.0,
+   "text": "Winnetou oder Old Shatterhand?"
+  },
+  {
+   "take": "t2",
+   "ab": 28.5,
+   "text": "Unzertrennlich."
+  },
+  {
+   "take": "t1",
+   "ab": 0.5,
+   "text": "Entweder oder mit Patrick L. Schmitz,"
+  },
+  {
+   "take": "t1",
+   "ab": 2.9,
+   "text": "Saloon oder Lagerfeuer. Geht auch beides."
+  },
+  {
+   "take": "t1",
+   "ab": 8.4,
+   "text": "Pferd oder Eisenbahn? Pferd."
+  },
+  {
+   "take": "t1",
+   "ab": 11.9,
+   "text": "Pferd oder Postkutsche? Pferd."
+  },
+  {
+   "take": "t1",
+   "ab": 15.4,
+   "text": "Pferd oder Planwagen? Pferd vor dem Planwagen."
+  },
+  {
+   "take": "t1",
+   "ab": 20.9,
+   "text": "Pferd vor dem Planwagen oder Laufen? Pferd vor dem Planwagen."
+  },
+  {
+   "take": "t1",
+   "ab": 25.0,
+   "text": "Winnetou oder Old Shatterhand? Unzertrennlich."
+  },
+  {
+   "take": "t1",
+   "ab": 30.3,
+   "text": "Abenteuer oder Sicherheit? Abenteuer"
+  },
+  {
+   "take": "t1",
+   "ab": 34.4,
+   "text": "Duell bei Sonnenaufgang oder Showdown bei Sonnenuntergang? Erst das eine, dann das andere."
+  },
+  {
+   "take": "t1",
+   "ab": 49.2,
+   "text": "Messer oder Faust? Faust"
+  },
+  {
+   "take": "t1",
+   "ab": 51.6,
+   "text": "Rache oder Gerechtigkeit? Gerechtigkeit"
+  },
+  {
+   "take": "t1",
+   "ab": 75.6,
+   "text": "Held oder Schurke? Held! Manchmal auch Schurke."
+  },
+  {
+   "take": "t1",
+   "ab": 54.2,
+   "text": "Verstand oder Bauchgefühl? Bauchgefühl"
+  },
+  {
+   "take": "t1",
+   "ab": 59.3,
+   "text": "Planen oder Improvisieren?"
+  },
+  {
+   "take": "t1",
+   "ab": 62.2,
+   "text": "Improvisieren"
+  },
+  {
+   "take": "t1",
+   "ab": 67.2,
+   "text": "Mut oder Köpfchen?"
+  },
+  {
+   "take": "t1",
+   "ab": 69.9,
+   "text": "Beides."
+  },
+  {
+   "take": "t1",
+   "ab": 71.1,
+   "text": "Yeehaw oder Peng Peng? Yeehaw Peng Peng!"
+  }
+ ],
+ "ende": {
+  "bis": 75.3
+ },
+ "korrekturen": [
+  [
+   "t1",
+   4.21,
+   "Lagerfeuer.",
+   "Lagerfeuer?"
+  ],
+  [
+   "t1",
+   32.55,
+   "Abenteuer",
+   "Abenteuer."
+  ],
+  [
+   "t1",
+   50.58,
+   "Faust",
+   "Faust."
+  ],
+  [
+   "t1",
+   53.12,
+   "Gerechtigkeit",
+   "Gerechtigkeit."
+  ],
+  [
+   "t1",
+   57.67,
+   "Bauchgefühl",
+   "Bauchgefühl."
+  ],
+  [
+   "t1",
+   62.44,
+   "Improvisieren",
+   "Improvisieren."
+  ],
+  [
+   "t1",
+   72.82,
+   "Yeehaw",
+   "Yeehaw,"
+  ]
+ ]
+}
