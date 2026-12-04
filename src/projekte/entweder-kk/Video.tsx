@@ -32,7 +32,7 @@ const QS: Q[] = [
   { wa: "Pferd", wb: "Eisenbahn", la: "Pferd", lb: "Eisenbahn", ia: "pferd", ib: "eisenbahn", ans: [["Eisenbahn", 1]] },
   { wa: "Winnetou", wb: "Old", la: "Winnetou", lb: "Old Shatterhand", ia: "winnetou", ib: "shatterhand", ans: [["Old", 1]] },
   { wa: "Abenteuer", wb: "Sicherheit", la: "Abenteuer", lb: "Sicherheit", ia: "abenteuer", ib: "sicherheit", ans: [["Abenteuer", 0]] },
-  { wa: "Duell", wb: "Showdown", la: "Duell bei Sonnenaufgang", lb: "Showdown bei Sonnenuntergang", ia: "aufgang", ib: "sonnenuntergang", ans: [["Showdown", 1]] },
+  { wa: "Duell", wb: "Showdown", la: "Duell bei Sonnenaufgang", lb: "Showdown bei Sonnenuntergang", ia: "sonnenuntergang", ib: "aufgang", ans: [["Showdown", 1]] },
   { wa: "Messer", wb: "Faust", la: "Messer", lb: "Faust", ia: "messer", ib: "faust", ans: [["Messer", 0]] },
   { wa: "Rache", wb: "Gerechtigkeit", la: "Rache", lb: "Gerechtigkeit", ia: "rache", ib: "gerechtigkeit", ans: [["Gerechtigkeit", 1]] },
   { wa: "Held", wb: "Schurke", la: "Held", lb: "Schurke", ia: "held", ib: "schurke", ans: [["Held", 0]] },
