@@ -50,21 +50,6 @@
   },
   {
    "take": "t1",
-   "ab": 28.3,
-   "text": "Revolver oder Lasso? Revolver."
-  },
-  {
-   "take": "t1",
-   "ab": 32.4,
-   "text": "Revolver oder Gewehr? Gewehr."
-  },
-  {
-   "take": "t1",
-   "ab": 35.2,
-   "text": "Gewehr oder Messer? Kann man gut verstecken, Messer."
-  },
-  {
-   "take": "t1",
    "ab": 40.8,
    "text": "Messer oder Faust? Ich eher Messer und Shatterhand eher Faust."
   },
@@ -87,11 +72,6 @@
    "take": "t1",
    "ab": 61.0,
    "text": "Plan oder Improvisieren? Improvisieren, das ist der beste Plan."
-  },
-  {
-   "take": "t1",
-   "ab": 65.8,
-   "text": "Gold oder Ruhm? Bisschen Gold ist schon ganz gut!"
   },
   {
    "take": "t1",

@@ -103,48 +103,6 @@
   },
   {
    "src": "entweder-kk/t1",
-   "from": 28.565,
-   "to": 29.955,
-   "nach": 0.09,
-   "vor": 0.09
-  },
-  {
-   "src": "entweder-kk/t1",
-   "from": 31.515,
-   "to": 32.385,
-   "nach": 0.09,
-   "vor": 0.09
-  },
-  {
-   "src": "entweder-kk/t1",
-   "from": 32.565,
-   "to": 33.965,
-   "nach": 0.09,
-   "vor": 0.09
-  },
-  {
-   "src": "entweder-kk/t1",
-   "from": 34.145,
-   "to": 35.075,
-   "nach": 0.05,
-   "vor": 0.09
-  },
-  {
-   "src": "entweder-kk/t1",
-   "from": 35.405,
-   "to": 36.655,
-   "nach": 0.09,
-   "vor": 0.09
-  },
-  {
-   "src": "entweder-kk/t1",
-   "from": 38.725,
-   "to": 40.465,
-   "nach": 0.09,
-   "vor": 0.09
-  },
-  {
-   "src": "entweder-kk/t1",
    "from": 40.965,
    "to": 41.955,
    "nach": 0.09,
@@ -217,20 +175,6 @@
    "src": "entweder-kk/t1",
    "from": 62.885,
    "to": 65.015,
-   "nach": 0.09,
-   "vor": 0.09
-  },
-  {
-   "src": "entweder-kk/t1",
-   "from": 66.035,
-   "to": 67.835,
-   "nach": 0.09,
-   "vor": 0.09
-  },
-  {
-   "src": "entweder-kk/t1",
-   "from": 68.495,
-   "to": 70.075,
    "nach": 0.09,
    "vor": 0.09
   },
@@ -565,102 +509,6 @@
    "end": 27.79
   },
   {
-   "text": "Revolver",
-   "src": "entweder-kk/t1",
-   "start": 28.63,
-   "end": 29.11
-  },
-  {
-   "text": "oder",
-   "src": "entweder-kk/t1",
-   "start": 29.21,
-   "end": 29.35
-  },
-  {
-   "text": "Lasso?",
-   "src": "entweder-kk/t1",
-   "start": 29.41,
-   "end": 29.69
-  },
-  {
-   "text": "Revolver.",
-   "src": "entweder-kk/t1",
-   "start": 31.69,
-   "end": 32.29
-  },
-  {
-   "text": "Revolver",
-   "src": "entweder-kk/t1",
-   "start": 32.69,
-   "end": 33.17
-  },
-  {
-   "text": "oder",
-   "src": "entweder-kk/t1",
-   "start": 33.25,
-   "end": 33.37
-  },
-  {
-   "text": "Gewehr?",
-   "src": "entweder-kk/t1",
-   "start": 33.41,
-   "end": 33.71
-  },
-  {
-   "text": "Gewehr.",
-   "src": "entweder-kk/t1",
-   "start": 34.27,
-   "end": 34.83
-  },
-  {
-   "text": "Gewehr",
-   "src": "entweder-kk/t1",
-   "start": 35.53,
-   "end": 35.85
-  },
-  {
-   "text": "oder",
-   "src": "entweder-kk/t1",
-   "start": 35.95,
-   "end": 36.07
-  },
-  {
-   "text": "Messer?",
-   "src": "entweder-kk/t1",
-   "start": 36.15,
-   "end": 36.45
-  },
-  {
-   "text": "Kann",
-   "src": "entweder-kk/t1",
-   "start": 38.85,
-   "end": 38.99
-  },
-  {
-   "text": "man",
-   "src": "entweder-kk/t1",
-   "start": 39.03,
-   "end": 39.13
-  },
-  {
-   "text": "gut",
-   "src": "entweder-kk/t1",
-   "start": 39.27,
-   "end": 39.45
-  },
-  {
-   "text": "verstecken,",
-   "src": "entweder-kk/t1",
-   "start": 39.51,
-   "end": 39.95
-  },
-  {
-   "text": "Messer.",
-   "src": "entweder-kk/t1",
-   "start": 40.03,
-   "end": 40.37
-  },
-  {
    "text": "Messer",
    "src": "entweder-kk/t1",
    "start": 41.09,
@@ -883,60 +731,6 @@
    "end": 64.8
   },
   {
-   "text": "Gold",
-   "src": "entweder-kk/t1",
-   "start": 66.11,
-   "end": 66.37
-  },
-  {
-   "text": "oder",
-   "src": "entweder-kk/t1",
-   "start": 66.51,
-   "end": 66.67
-  },
-  {
-   "text": "Ruhm?",
-   "src": "entweder-kk/t1",
-   "start": 66.73,
-   "end": 66.95
-  },
-  {
-   "text": "Bisschen",
-   "src": "entweder-kk/t1",
-   "start": 68.62,
-   "end": 68.92
-  },
-  {
-   "text": "Gold",
-   "src": "entweder-kk/t1",
-   "start": 69.0,
-   "end": 69.16
-  },
-  {
-   "text": "ist",
-   "src": "entweder-kk/t1",
-   "start": 69.2,
-   "end": 69.26
-  },
-  {
-   "text": "schon",
-   "src": "entweder-kk/t1",
-   "start": 69.28,
-   "end": 69.4
-  },
-  {
-   "text": "ganz",
-   "src": "entweder-kk/t1",
-   "start": 69.44,
-   "end": 69.62
-  },
-  {
-   "text": "gut!",
-   "src": "entweder-kk/t1",
-   "start": 69.66,
-   "end": 69.9
-  },
-  {
    "text": "Mut",
    "src": "entweder-kk/t1",
    "start": 70.7,
@@ -1018,14 +812,6 @@
   1,
   2,
   3,
-  1,
-  3,
-  1,
-  3,
-  2,
-  2,
-  1,
-  3,
   3,
   2,
   2,
@@ -1043,9 +829,6 @@
   2,
   1,
   3,
-  2,
-  3,
-  4,
   2,
   3,
   1,
