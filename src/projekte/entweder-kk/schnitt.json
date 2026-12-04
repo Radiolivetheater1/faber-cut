@@ -2,28 +2,117 @@
  "projekt": "entweder-kk",
  "sprache": "de",
  "fps": 30,
- "pausen": {"min_gap": 0.3, "pre": 0.25, "post": 0.28},
+ "pausen": {
+  "min_gap": 0.25,
+  "pre": 0.12,
+  "post": 0.15
+ },
  "saetze": [
-  {"take": "t2", "ab": 12.7, "text": "Winnetou oder Old Shatterhand?"},
-  {"take": "t2", "ab": 15.0, "text": "Mein bester Buddy, Old Shatterhand."},
-  {"take": "t1", "ab": 0.5, "text": "Entweder oder mit Klaus Krückemeyer,"},
-  {"take": "t1", "ab": 3.5, "text": "Saloon oder Lagerfeuer? Lagerfeuer."},
-  {"take": "t1", "ab": 8.2, "text": "Pferd oder Eisenbahn? Eisenbahn mag ich schon ganz gern."},
-  {"take": "t1", "ab": 12.7, "text": "Winnetou oder Old Shatterhand? Mein bester Buddy, Old Shatterhand."},
-  {"take": "t1", "ab": 17.5, "text": "Abenteuer oder Sicherheit? Abenteuer."},
-  {"take": "t1", "ab": 21.9, "text": "Duell bei Sonnenaufgang oder Showdown bei Sonnenuntergang? Showdown bei Sonnenuntergang."},
-  {"take": "t1", "ab": 28.3, "text": "Revolver oder Lasso? Revolver."},
-  {"take": "t1", "ab": 32.4, "text": "Revolver oder Gewehr? Gewehr."},
-  {"take": "t1", "ab": 35.2, "text": "Gewehr oder Messer? Kann man gut verstecken, Messer."},
-  {"take": "t1", "ab": 40.8, "text": "Messer oder Faust? Ich eher Messer und Shatterhand eher Faust."},
-  {"take": "t1", "ab": 45.3, "text": "Rache oder Gerechtigkeit? Gerechtigkeit."},
-  {"take": "t1", "ab": 48.4, "text": "Verstand oder Bauchgefühl? Ich glaube, Bauchgefühl darf man nicht unterschätzen."},
-  {"take": "t1", "ab": 61.0, "text": "Plan oder Improvisieren? Improvisieren, das ist der beste Plan."},
-  {"take": "t1", "ab": 65.8, "text": "Gold oder Ruhm? Bisschen Gold ist schon ganz gut!"},
-  {"take": "t1", "ab": 70.4, "text": "Mut oder Köpfchen? Köpfchen!"},
-  {"take": "t1", "ab": 74.7, "text": "Yeehaw oder Peng Peng? Yeehaw!"},
-  {"take": "t1", "ab": 79.6, "text": "Held oder Schucke? Held!"}
+  {
+   "take": "t2",
+   "ab": 12.7,
+   "text": "Winnetou oder Old Shatterhand?"
+  },
+  {
+   "take": "t2",
+   "ab": 15.0,
+   "text": "Mein bester Buddy, Old Shatterhand."
+  },
+  {
+   "take": "t1",
+   "ab": 0.5,
+   "text": "Entweder oder mit Klaus Krückemeyer,"
+  },
+  {
+   "take": "t1",
+   "ab": 3.5,
+   "text": "Saloon oder Lagerfeuer? Lagerfeuer."
+  },
+  {
+   "take": "t1",
+   "ab": 8.2,
+   "text": "Pferd oder Eisenbahn? Eisenbahn mag ich schon ganz gern."
+  },
+  {
+   "take": "t1",
+   "ab": 12.7,
+   "text": "Winnetou oder Old Shatterhand? Mein bester Buddy, Old Shatterhand."
+  },
+  {
+   "take": "t1",
+   "ab": 17.5,
+   "text": "Abenteuer oder Sicherheit? Abenteuer."
+  },
+  {
+   "take": "t1",
+   "ab": 21.9,
+   "text": "Duell bei Sonnenaufgang oder Showdown bei Sonnenuntergang? Showdown bei Sonnenuntergang."
+  },
+  {
+   "take": "t1",
+   "ab": 28.3,
+   "text": "Revolver oder Lasso? Revolver."
+  },
+  {
+   "take": "t1",
+   "ab": 32.4,
+   "text": "Revolver oder Gewehr? Gewehr."
+  },
+  {
+   "take": "t1",
+   "ab": 35.2,
+   "text": "Gewehr oder Messer? Kann man gut verstecken, Messer."
+  },
+  {
+   "take": "t1",
+   "ab": 40.8,
+   "text": "Messer oder Faust? Ich eher Messer und Shatterhand eher Faust."
+  },
+  {
+   "take": "t1",
+   "ab": 45.3,
+   "text": "Rache oder Gerechtigkeit? Gerechtigkeit."
+  },
+  {
+   "take": "t1",
+   "ab": 79.6,
+   "text": "Held oder Schucke? Held!"
+  },
+  {
+   "take": "t1",
+   "ab": 48.4,
+   "text": "Verstand oder Bauchgefühl? Ich glaube, Bauchgefühl darf man nicht unterschätzen."
+  },
+  {
+   "take": "t1",
+   "ab": 61.0,
+   "text": "Plan oder Improvisieren? Improvisieren, das ist der beste Plan."
+  },
+  {
+   "take": "t1",
+   "ab": 65.8,
+   "text": "Gold oder Ruhm? Bisschen Gold ist schon ganz gut!"
+  },
+  {
+   "take": "t1",
+   "ab": 70.4,
+   "text": "Mut oder Köpfchen? Köpfchen!"
+  },
+  {
+   "take": "t1",
+   "ab": 74.7,
+   "text": "Yeehaw oder Peng Peng? Yeehaw!"
+  }
  ],
- "ende": {"bis": 83.0},
- "korrekturen": [["t1", 80.9, "Schucke?", "Schurke?"]]
+ "ende": {
+  "bis": 79.45
+ },
+ "korrekturen": [
+  [
+   "t1",
+   80.9,
+   "Schucke?",
+   "Schurke?"
+  ]
+ ]
 }

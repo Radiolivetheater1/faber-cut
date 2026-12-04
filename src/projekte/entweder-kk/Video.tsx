@@ -38,12 +38,12 @@ const QS: Q[] = [
   { wa: "Gewehr", wb: "Messer", la: "Gewehr", lb: "Messer", ia: "gewehr", ib: "messer", ans: [["Messer", 1]] },
   { wa: "Messer", wb: "Faust", la: "Messer", lb: "Faust", ia: "messer", ib: "faust", ans: [["Messer", 0]] },
   { wa: "Rache", wb: "Gerechtigkeit", la: "Rache", lb: "Gerechtigkeit", ia: "rache", ib: "gerechtigkeit", ans: [["Gerechtigkeit", 1]] },
+  { wa: "Held", wb: "Schurke", la: "Held", lb: "Schurke", ia: "held", ib: "schurke", ans: [["Held", 0]] },
   { wa: "Verstand", wb: "Bauchgefühl", la: "Verstand", lb: "Bauchgefühl", ia: "verstand", ib: "bauchgefuehl", ans: [["Bauchgefühl", 1]] },
   { wa: "Plan", wb: "Improvisieren", la: "Plan", lb: "Improvisieren", ia: "plan", ib: "improvisieren", ans: [["Improvisieren", 1]] },
   { wa: "Gold", wb: "Ruhm", la: "Gold", lb: "Ruhm", ia: "gold", ib: "ruhm", ans: [["Gold", 0]] },
   { wa: "Mut", wb: "Köpfchen", la: "Mut", lb: "Köpfchen", ia: "mut", ib: "koepfchen", ans: [["Köpfchen", 1]] },
   { wa: "Yeehaw", wb: "Peng", la: "Yeehaw", lb: "Peng Peng", ia: "yeehaw", ib: "peng", ans: [["Yeehaw", 0]] },
-  { wa: "Held", wb: "Schurke", la: "Held", lb: "Schurke", ia: "held", ib: "schurke", ans: [["Held", 0]] },
 ];
 
 /* Zeitpunkte: jede Karte auf ihrem Wort, jede Wahl auf dem Wort der Antwort */
