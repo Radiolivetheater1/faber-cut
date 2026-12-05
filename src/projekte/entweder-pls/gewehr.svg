@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="20 40 470 470">
+  <g transform="rotate(-35 256 256)">
+    <!-- Lauf und Röhrenmagazin -->
+    <rect x="200" y="226" width="290" height="20" rx="6" fill="#5f6b73"/>
+    <rect x="215" y="248" width="250" height="14" rx="6" fill="#7d8a93"/>
+    <rect x="474" y="216" width="8" height="12" rx="2" fill="#5f6b73"/>
+    <!-- Vorderschaft -->
+    <rect x="215" y="244" width="95" height="24" rx="10" fill="#a0612b"/>
+    <!-- Systemkasten -->
+    <path d="M150 218 h70 v58 h-70 z" fill="#c9a24a"/>
+    <path d="M150 218 h70 v12 h-70 z" fill="#e0bd62"/>
+    <!-- Unterhebel -->
+    <path d="M158 276 q-6 40 30 40 q36 0 30 -40" fill="none" stroke="#5f6b73" stroke-width="10" stroke-linecap="round"/>
+    <path d="M178 276 q6 18 20 0" fill="none" stroke="#3e464b" stroke-width="6" stroke-linecap="round"/>
+    <!-- Kolben -->
+    <path d="M152 224 L40 236 Q26 238 26 252 L30 318 Q32 330 46 328 L152 272 Z" fill="#8a4b1f"/>
+    <path d="M152 224 L40 236 Q26 238 26 252 L27 262 L152 240 Z" fill="#a8622c"/>
+    <rect x="22" y="246" width="14" height="80" rx="5" fill="#3e2a1a" transform="rotate(-3 29 286)"/>
+  </g>
+</svg>

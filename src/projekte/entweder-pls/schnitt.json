@@ -51,12 +51,12 @@
   {
    "take": "t1",
    "ab": 25.0,
-   "text": "Winnetou oder Old Shatterhand? Unzertrennlich."
+   "text": "Winnetou oder Old Shatterhand?"
   },
   {
    "take": "t1",
-   "ab": 30.3,
-   "text": "Abenteuer oder Sicherheit? Abenteuer"
+   "ab": 28.85,
+   "text": "Unzertrennlich."
   },
   {
    "take": "t1",
@@ -105,28 +105,8 @@
   },
   {
    "take": "t1",
-   "ab": 59.3,
-   "text": "Planen oder Improvisieren?"
-  },
-  {
-   "take": "t1",
-   "ab": 62.2,
-   "text": "Improvisieren"
-  },
-  {
-   "take": "t1",
    "ab": 63.4,
    "text": "Gold oder Ruhm? Gold!"
-  },
-  {
-   "take": "t1",
-   "ab": 67.2,
-   "text": "Mut oder Köpfchen?"
-  },
-  {
-   "take": "t1",
-   "ab": 69.9,
-   "text": "Beides."
   },
   {
    "take": "t3",
@@ -146,12 +126,6 @@
   ],
   [
    "t1",
-   32.55,
-   "Abenteuer",
-   "Abenteuer."
-  ],
-  [
-   "t1",
    50.58,
    "Faust",
    "Faust."
@@ -167,12 +141,6 @@
    57.67,
    "Bauchgefühl",
    "Bauchgefühl."
-  ],
-  [
-   "t1",
-   62.44,
-   "Improvisieren",
-   "Improvisieren."
   ],
   [
    "t3",
