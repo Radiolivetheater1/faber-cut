@@ -25,33 +25,56 @@
   },
   {
    "take": "t1",
-   "ab": 2.9,
-   "text": "Saloon oder Lagerfeuer. Geht auch beides."
-  },
-  {
-   "take": "t1",
    "ab": 8.4,
-   "text": "Pferd oder Eisenbahn? Pferd."
+   "text": "Pferd oder Eisenbahn? Pferd.",
+   "pausen": {
+    "pre": 0.08,
+    "post": 0.08
+   }
   },
   {
    "take": "t1",
    "ab": 11.9,
-   "text": "Pferd oder Postkutsche? Pferd."
+   "text": "Pferd oder Postkutsche?",
+   "pausen": {
+    "pre": 0.08,
+    "post": 0.08
+   }
+  },
+  {
+   "take": "t1",
+   "ab": 14.5,
+   "text": "Pferd.",
+   "pausen": {
+    "pre": 0.08,
+    "post": 0.08
+   }
   },
   {
    "take": "t1",
    "ab": 15.4,
-   "text": "Pferd oder Planwagen? Pferd vor dem Planwagen."
+   "text": "Pferd oder Planwagen? Pferd vor dem Planwagen.",
+   "pausen": {
+    "pre": 0.2,
+    "post": 0.32
+   }
   },
   {
    "take": "t1",
    "ab": 20.9,
-   "text": "Pferd vor dem Planwagen oder Laufen? Pferd vor dem Planwagen."
+   "text": "Pferd vor dem Planwagen oder Laufen? Pferd vor dem Planwagen.",
+   "pausen": {
+    "pre": 0.2,
+    "post": 0.32
+   }
   },
   {
    "take": "t1",
    "ab": 25.0,
-   "text": "Winnetou oder Old Shatterhand?"
+   "text": "Winnetou oder Old Shatterhand?",
+   "pausen": {
+    "post": 0.35
+   }
   },
   {
    "take": "t1",
@@ -61,37 +84,64 @@
   {
    "take": "t1",
    "ab": 34.4,
-   "text": "Duell bei Sonnenaufgang oder Showdown bei Sonnenuntergang? Erst das eine, dann das andere."
+   "text": "Duell bei Sonnenaufgang oder Showdown bei Sonnenuntergang? Erst das eine, dann das andere.",
+   "pausen": {
+    "pre": 0.2,
+    "post": 0.32
+   }
   },
   {
    "take": "t1",
    "ab": 40.7,
-   "text": "Revolver oder Lasso?"
+   "text": "Revolver oder Lasso?",
+   "pausen": {
+    "post": 0.08
+   }
   },
   {
    "take": "t1",
    "ab": 43.2,
-   "text": "Revolver"
+   "text": "Revolver",
+   "pausen": {
+    "pre": 0.08,
+    "post": 0.08
+   }
   },
   {
    "take": "t1",
    "ab": 44.1,
-   "text": "Revolver oder Gewehr? Gewehr"
+   "text": "Revolver oder Gewehr? Gewehr",
+   "pausen": {
+    "pre": 0.08,
+    "post": 0.08
+   }
   },
   {
    "take": "t1",
    "ab": 46.8,
-   "text": "Gewehr oder Messer? Messer"
+   "text": "Gewehr oder Messer? Messer",
+   "pausen": {
+    "pre": 0.08,
+    "post": 0.08
+   }
   },
   {
    "take": "t1",
    "ab": 49.2,
-   "text": "Messer oder Faust? Faust"
+   "text": "Messer oder Faust? Faust",
+   "pausen": {
+    "pre": 0.08,
+    "post": 0.08
+   }
   },
   {
    "take": "t1",
    "ab": 51.6,
-   "text": "Rache oder Gerechtigkeit? Gerechtigkeit"
+   "text": "Rache oder Gerechtigkeit? Gerechtigkeit",
+   "pausen": {
+    "pre": 0.08,
+    "post": 0.08
+   }
   },
   {
    "take": "t1",
@@ -101,12 +151,29 @@
   {
    "take": "t1",
    "ab": 54.2,
-   "text": "Verstand oder Bauchgefühl? Bauchgefühl"
+   "text": "Verstand oder Bauchgefühl?",
+   "pausen": {
+    "pre": 0.08,
+    "post": 0.08
+   }
+  },
+  {
+   "take": "t1",
+   "ab": 57.4,
+   "text": "Bauchgefühl",
+   "pausen": {
+    "pre": 0.08,
+    "post": 0.08
+   }
   },
   {
    "take": "t1",
    "ab": 63.4,
-   "text": "Gold oder Ruhm? Gold!"
+   "text": "Gold oder Ruhm? Gold!",
+   "pausen": {
+    "pre": 0.2,
+    "post": 0.32
+   }
   },
   {
    "take": "t3",
@@ -118,12 +185,6 @@
   "bis": 75.3
  },
  "korrekturen": [
-  [
-   "t1",
-   4.21,
-   "Lagerfeuer.",
-   "Lagerfeuer?"
-  ],
   [
    "t1",
    50.58,

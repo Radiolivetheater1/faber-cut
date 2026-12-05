@@ -28,7 +28,6 @@ type Q = { wa: string; wb: string; la: string; lb: string; ia: string; ib: strin
 const QS: Q[] = [
   // Hook: dieselbe Frage wie später, vorgezogen. Seite 2 = beide gewählt ("beides", "unzertrennlich")
   { wa: "Held", wb: "Schurke", la: "Held", lb: "Schurke", ia: "held", ib: "schurke", ans: [["Held", 0], ["Schurke", 2]] },
-  { wa: "Saloon", wb: "Lagerfeuer", la: "Saloon", lb: "Lagerfeuer", ia: "saloon", ib: "lagerfeuer", ans: [["beides", 2]] },
   { wa: "Pferd", wb: "Eisenbahn", la: "Pferd", lb: "Eisenbahn", ia: "pferd", ib: "eisenbahn", ans: [["Pferd", 0]] },
   { wa: "Pferd", wb: "Postkutsche", la: "Pferd", lb: "Postkutsche", ia: "pferd", ib: "postkutsche", ans: [["Pferd", 0]] },
   { wa: "Pferd", wb: "Planwagen", la: "Pferd", lb: "Planwagen", ia: "pferd", ib: "kutsche", ans: [["Pferd", 2]] },
@@ -68,6 +67,17 @@ const TITLE_A = (() => {
   return C.KEEPS.find((k) => w >= k.at && w < k.at + k.len)?.at ?? w - 6;
 })();
 const TITLE_B = T[1].a;
+/* K.-o.-Runde: ist Option A der Gewinner der Frage davor, bleibt seine Karte stehen und rutscht nach links,
+   der Verlierer fliegt raus, der neue Herausforderer kommt rechts rein */
+const KO = QS.map((q, k) => {
+  if (k < 2) return null; // Hook und erste Frage nach dem Titel
+  const p = QS[k - 1];
+  const last = p.ans[p.ans.length - 1][1];
+  if (last === 2) return null;
+  const win = last === 0 ? p.la : p.lb;
+  return win === q.la ? { from: last === 0 ? 60 : 520, loser: last === 0 ? 1 : 0 } : null;
+});
+const KO_LEN = 7;
 const until = (i: number) => (i === 0 ? TITLE_A : i + 1 < T.length ? T[i + 1].a : ENDE_BILD ? ENDE_AT : meta.durationInFrames);
 const PUNCH = autoPunch(C);
 
@@ -77,8 +87,10 @@ const CY_EMOJI = 1010; // Emoji-Fassung etwas tiefer, Untertitel dann darunter (
 const IH = 250; // Bildhöhe
 const LH = 92; // Beschriftung
 
-const OptionCard: React.FC<{ fr: number; x: number; at: number; label: string; img: string; state: number; until: number; emoji?: boolean }> = ({
+const OptionCard: React.FC<{ fr: number; x: number; at: number; label: string; img: string; state: number; until: number; emoji?: boolean; noPop?: boolean; exit?: number }> = ({
   fr,
+  noPop = false,
+  exit = 0,
   emoji = false,
   x,
   at,
@@ -105,8 +117,8 @@ const OptionCard: React.FC<{ fr: number; x: number; at: number; label: string; i
         borderRadius: 26,
         overflow: "hidden",
         boxShadow: `0 16px 40px rgb(0 0 0 / ${0.35 + 0.15 * chosen})`,
-        transform: `scale(${popS(fr, at) * (1 + 0.05 * chosen - 0.04 * lost)})`,
-        opacity: 1 - 0.55 * lost,
+        transform: `translateY(${exit * 140}px) scale(${(noPop ? 1 : popS(fr, at)) * (1 + 0.05 * chosen - 0.04 * lost) * (1 - 0.25 * exit)})`,
+        opacity: (1 - 0.55 * lost) * (1 - exit),
         filter: `grayscale(${lost})`,
         outline: chosen > 0 ? `${Math.round(7 * chosen)}px solid #fff` : "none",
         fontFamily: STIL.font,
@@ -236,7 +248,33 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean;
 
       {q && t && (
         <>
-          <OptionCard key={`a${i}`} fr={fr} x={60} at={t.a} label={q.la} img={q.ia} state={sideState(fr, t.ans, 0)} until={until(i)} emoji={emoji} />
+          {KO[i] && fr < t.a + KO_LEN && (
+            <OptionCard
+              key={`x${i}`}
+              fr={fr}
+              x={KO[i]!.loser === 0 ? 60 : 520}
+              at={T[i - 1].a}
+              label={KO[i]!.loser === 0 ? QS[i - 1].la : QS[i - 1].lb}
+              img={KO[i]!.loser === 0 ? QS[i - 1].ia : QS[i - 1].ib}
+              state={-1}
+              until={t.a + KO_LEN}
+              emoji={emoji}
+              noPop
+              exit={interpolate(fr, [t.a, t.a + KO_LEN], [0, 1], clamp)}
+            />
+          )}
+          <OptionCard
+            key={`a${i}`}
+            fr={fr}
+            x={KO[i] ? interpolate(fr, [t.a, t.a + KO_LEN], [KO[i]!.from, 60], { ...clamp, easing: (v) => 1 - (1 - v) ** 3 }) : 60}
+            at={t.a}
+            label={q.la}
+            img={q.ia}
+            state={sideState(fr, t.ans, 0)}
+            until={until(i)}
+            emoji={emoji}
+            noPop={!!KO[i]}
+          />
           <OptionCard key={`b${i}`} fr={fr} x={520} at={t.b} label={q.lb} img={q.ib} state={sideState(fr, t.ans, 1)} until={until(i)} emoji={emoji} />
           {fr >= t.b && (
             <div
