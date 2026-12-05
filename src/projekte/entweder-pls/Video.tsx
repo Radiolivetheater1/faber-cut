@@ -1,5 +1,5 @@
 /**
- * Entweder oder mit Patrick L. Schmitz, nach dem Schema von "entweder-kk" (Klaus Krückemeyer), nur Emoji-Karten. Hook (Winnetou oder Old Shatterhand), Titelkarte, dann pro Frage zwei Fotokarten vor der Brust (Option A auf ihrem Wort, Option B auf
+ * Entweder oder mit Patrick L. Schmitz, nach dem Schema von "entweder-kk" (Klaus Krückemeyer), nur Emoji-Karten. Hook (Held oder Schurke), Titelkarte, dann pro Frage zwei Fotokarten vor der Brust (Option A auf ihrem Wort, Option B auf
  * ihrem Wort), auf seiner Antwort bekommt die gewählte Karte einen Haken, die andere wird blass. Am Ende das Plakat.
  * Emojis, Logo und Plakat liegen bei "entweder" (public/projekte/entweder/), das Pfeifen in public/musik/.
  */
@@ -27,7 +27,7 @@ export const meta = { id: "EntwederPLS", durationInFrames: C.DURATION + (ENDE_BI
 type Q = { wa: string; wb: string; la: string; lb: string; ia: string; ib: string; ans: [string, 0 | 1 | 2][] };
 const QS: Q[] = [
   // Hook: dieselbe Frage wie später, vorgezogen. Seite 2 = beide gewählt ("beides", "unzertrennlich")
-  { wa: "Winnetou", wb: "Old", la: "Winnetou", lb: "Old Shatterhand", ia: "winnetou", ib: "shatterhand", ans: [["Unzertrennlich", 2]] },
+  { wa: "Held", wb: "Schurke", la: "Held", lb: "Schurke", ia: "held", ib: "schurke", ans: [["Held", 0], ["Schurke", 2]] },
   { wa: "Saloon", wb: "Lagerfeuer", la: "Saloon", lb: "Lagerfeuer", ia: "saloon", ib: "lagerfeuer", ans: [["beides", 2]] },
   { wa: "Pferd", wb: "Eisenbahn", la: "Pferd", lb: "Eisenbahn", ia: "pferd", ib: "eisenbahn", ans: [["Pferd", 0]] },
   { wa: "Pferd", wb: "Postkutsche", la: "Pferd", lb: "Postkutsche", ia: "pferd", ib: "postkutsche", ans: [["Pferd", 0]] },
@@ -36,11 +36,15 @@ const QS: Q[] = [
   { wa: "Winnetou", wb: "Old", la: "Winnetou", lb: "Old Shatterhand", ia: "winnetou", ib: "shatterhand", ans: [["Unzertrennlich", 2]] },
   { wa: "Abenteuer", wb: "Sicherheit", la: "Abenteuer", lb: "Sicherheit", ia: "abenteuer", ib: "sicherheit", ans: [["Abenteuer", 0]] },
   { wa: "Duell", wb: "Showdown", la: "Duell bei Sonnenaufgang", lb: "Showdown bei Sonnenuntergang", ia: "sonnenuntergang", ib: "aufgang", ans: [["eine", 0], ["andere", 2]] },
+  { wa: "Revolver", wb: "Lasso", la: "Revolver", lb: "Lasso", ia: "revolver", ib: "lasso", ans: [["Revolver", 0]] },
+  { wa: "Revolver", wb: "Gewehr", la: "Revolver", lb: "Gewehr", ia: "revolver", ib: "gewehr", ans: [["Gewehr", 1]] },
+  { wa: "Gewehr", wb: "Messer", la: "Gewehr", lb: "Messer", ia: "gewehr", ib: "messer", ans: [["Messer", 1]] },
   { wa: "Messer", wb: "Faust", la: "Messer", lb: "Faust", ia: "messer", ib: "faust", ans: [["Faust", 1]] },
   { wa: "Rache", wb: "Gerechtigkeit", la: "Rache", lb: "Gerechtigkeit", ia: "rache", ib: "gerechtigkeit", ans: [["Gerechtigkeit", 1]] },
   { wa: "Held", wb: "Schurke", la: "Held", lb: "Schurke", ia: "held", ib: "schurke", ans: [["Held", 0], ["Schurke", 2]] },
   { wa: "Verstand", wb: "Bauchgefühl", la: "Verstand", lb: "Bauchgefühl", ia: "verstand", ib: "bauchgefuehl", ans: [["Bauchgefühl", 1]] },
   { wa: "Planen", wb: "Improvisieren", la: "Planen", lb: "Improvisieren", ia: "plan", ib: "improvisieren", ans: [["Improvisieren", 1]] },
+  { wa: "Gold", wb: "Ruhm", la: "Gold", lb: "Ruhm", ia: "gold", ib: "ruhm", ans: [["Gold", 0]] },
   { wa: "Mut", wb: "Köpfchen", la: "Mut", lb: "Köpfchen", ia: "mut", ib: "koepfchen", ans: [["Beides", 2]] },
   { wa: "Yeehaw", wb: "Peng", la: "Yeehaw", lb: "Peng Peng", ia: "yeehaw", ib: "peng", ans: [["Yeehaw", 0], ["Peng", 2]] },
 ];

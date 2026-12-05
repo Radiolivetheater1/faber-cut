@@ -10,13 +10,13 @@
  "saetze": [
   {
    "take": "t2",
-   "ab": 25.0,
-   "text": "Winnetou oder Old Shatterhand?"
+   "ab": 75.6,
+   "text": "Held oder Schurke?"
   },
   {
    "take": "t2",
-   "ab": 28.5,
-   "text": "Unzertrennlich."
+   "ab": 77.9,
+   "text": "Held! Manchmal auch Schurke."
   },
   {
    "take": "t1",
@@ -65,6 +65,26 @@
   },
   {
    "take": "t1",
+   "ab": 40.7,
+   "text": "Revolver oder Lasso?"
+  },
+  {
+   "take": "t1",
+   "ab": 43.2,
+   "text": "Revolver"
+  },
+  {
+   "take": "t1",
+   "ab": 44.1,
+   "text": "Revolver oder Gewehr? Gewehr"
+  },
+  {
+   "take": "t1",
+   "ab": 46.8,
+   "text": "Gewehr oder Messer? Messer"
+  },
+  {
+   "take": "t1",
    "ab": 49.2,
    "text": "Messer oder Faust? Faust"
   },
@@ -95,6 +115,11 @@
   },
   {
    "take": "t1",
+   "ab": 63.4,
+   "text": "Gold oder Ruhm? Gold!"
+  },
+  {
+   "take": "t1",
    "ab": 67.2,
    "text": "Mut oder Köpfchen?"
   },
@@ -104,7 +129,7 @@
    "text": "Beides."
   },
   {
-   "take": "t1",
+   "take": "t3",
    "ab": 71.1,
    "text": "Yeehaw oder Peng Peng? Yeehaw Peng Peng!"
   }
@@ -150,10 +175,28 @@
    "Improvisieren."
   ],
   [
-   "t1",
+   "t3",
    72.82,
    "Yeehaw",
    "Yeehaw,"
+  ],
+  [
+   "t1",
+   43.48,
+   "Revolver",
+   "Revolver."
+  ],
+  [
+   "t1",
+   46.24,
+   "Gewehr",
+   "Gewehr."
+  ],
+  [
+   "t1",
+   48.48,
+   "Messer",
+   "Messer."
   ]
  ]
 }
