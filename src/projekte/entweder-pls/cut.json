@@ -26,13 +26,6 @@
   },
   {
    "src": "entweder-pls/t1",
-   "from": 8.605,
-   "to": 10.965,
-   "nach": 0.0,
-   "vor": 0.09
-  },
-  {
-   "src": "entweder-pls/t1",
    "from": 12.045,
    "to": 13.385,
    "nach": 0.09,
@@ -166,7 +159,7 @@
   },
   {
    "src": "entweder-pls/t3",
-   "from": 71.265,
+   "from": 71.255,
    "to": 75.3,
    "nach": 0.09,
    "vor": 0.09
@@ -250,30 +243,6 @@
    "src": "entweder-pls/t1",
    "start": 2.17,
    "end": 2.53
-  },
-  {
-   "text": "Pferd",
-   "src": "entweder-pls/t1",
-   "start": 8.64,
-   "end": 8.96
-  },
-  {
-   "text": "oder",
-   "src": "entweder-pls/t1",
-   "start": 9.1,
-   "end": 9.24
-  },
-  {
-   "text": "Eisenbahn?",
-   "src": "entweder-pls/t1",
-   "start": 9.34,
-   "end": 9.84
-  },
-  {
-   "text": "Pferd.",
-   "src": "entweder-pls/t1",
-   "start": 10.76,
-   "end": 10.965
   },
   {
    "text": "Pferd",
@@ -769,10 +738,7 @@
   2,
   1,
   4,
-  1,
-  3,
-  1,
-  1,
+  2,
   2,
   1,
   3,

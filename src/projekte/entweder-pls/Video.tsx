@@ -28,7 +28,6 @@ type Q = { wa: string; wb: string; la: string; lb: string; ia: string; ib: strin
 const QS: Q[] = [
   // Hook: dieselbe Frage wie später, vorgezogen. Seite 2 = beide gewählt ("beides", "unzertrennlich")
   { wa: "Held", wb: "Schurke", la: "Held", lb: "Schurke", ia: "held", ib: "schurke", ans: [["Held", 0], ["Schurke", 2]] },
-  { wa: "Pferd", wb: "Eisenbahn", la: "Pferd", lb: "Eisenbahn", ia: "pferd", ib: "eisenbahn", ans: [["Pferd", 0]] },
   { wa: "Pferd", wb: "Postkutsche", la: "Pferd", lb: "Postkutsche", ia: "pferd", ib: "postkutsche", ans: [["Pferd", 0]] },
   { wa: "Pferd", wb: "Planwagen", la: "Pferd", lb: "Planwagen", ia: "pferd", ib: "kutsche", ans: [["Pferd", 2]] },
   { wa: "Pferd", wb: "Laufen", la: "Pferd vor dem Planwagen", lb: "Laufen", ia: "pferd", ib: "laufen", ans: [["Pferd", 0]] },

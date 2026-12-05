@@ -25,15 +25,6 @@
   },
   {
    "take": "t1",
-   "ab": 8.4,
-   "text": "Pferd oder Eisenbahn? Pferd.",
-   "pausen": {
-    "pre": 0.08,
-    "post": 0.08
-   }
-  },
-  {
-   "take": "t1",
    "ab": 11.9,
    "text": "Pferd oder Postkutsche?",
    "pausen": {
