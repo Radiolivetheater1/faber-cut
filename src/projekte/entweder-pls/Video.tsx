@@ -323,7 +323,7 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean;
       )}
       {/* Pfeifen unter dem Plakat (eigene Komposition, gemafrei: public/musik/western-entweder.wav), kein O-Ton */}
       {sfx && ENDE_BILD && (
-        <Sequence from={ENDE_AT - 1} durationInFrames={ENDE_LEN + 1} layout="none" name="Musik Plakat">
+        <Sequence from={ENDE_AT - 3} durationInFrames={ENDE_LEN + 3} layout="none" name="Musik Plakat">
           <Audio
             src={staticFile("musik/western-entweder.wav")}
             volume={MUSIK_VOL}
