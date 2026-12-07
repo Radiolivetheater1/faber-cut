@@ -15,6 +15,10 @@ Schnitt-Datei (JSON):
   "saetze": [ {"take": "t1", "ab": 10.4, "text": "So lässt du jedes Video von Claude schneiden."}, ... ],
      pro Satz optional: "pausen": {"pre": 0.06, "post": 0.08}   eigene Pausen für diesen Satz (z. B. kürzer vor einer
                                        schnellen Antwort, länger vor einer Pointe)
+                        "bis": 12.3   der Satz läuft bis zu dieser Sekunde im Take weiter (stilles Bild für
+                                       Geräusche oder eine Grafik nach dem letzten Wort)
+                        "halt": {"take": "t4", "ab": 11.3, "bis": 12.3}   nach dem Satz ein stilles Stück (Platz für
+                                       Geräusche oder eine Grafik; ein anderer Take wirkt wie ein Kamerawechsel)
                         "ganz": true   keine Pausen herausschneiden (der Satz bleibt, wie er gesprochen ist)
                         "stumm": [[114.42, 114.65]]   Quell-Sekunden leise machen statt schneiden (ein "äh" in
                                        einem ganzen Satz: das Bild läuft weiter, kein Sprung)
@@ -58,6 +62,11 @@ for si, s in enumerate(spec["saetze"]):
             if stumm:
                 k["stumm"] = stumm
             keeps.append(k)
+    if "bis" in s:                            # der Satz läuft bis zu dieser Quell-Sekunde (Platz für Geräusche, Grafik)
+        keeps[-1]["to"] = s["bis"]
+    if "halt" in s:                           # danach ein stilles Stück (anderer Take = Kamerawechsel), Platz für Geräusche
+        h = s["halt"]
+        keeps.append({"src": tid(h["take"]), "from": h["ab"], "to": h["bis"], "satz": si, "jcut": False})
 if "start" in spec:
     k0 = keeps[0]
     if spec["start"]["ab"] >= k0["from"]:

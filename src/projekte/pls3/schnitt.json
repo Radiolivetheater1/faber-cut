@@ -1,0 +1,122 @@
+{
+ "projekt": "pls3",
+ "sprache": "de",
+ "fps": 30,
+ "pausen": {
+  "min_gap": 0.25,
+  "pre": 0.12,
+  "post": 0.15
+ },
+ "saetze": [
+  {
+   "take": "t3",
+   "ab": 26.2,
+   "text": "Was?"
+  },
+  {
+   "take": "t3",
+   "ab": 27.8,
+   "text": "Seid ihr verrückt?"
+  },
+  {
+   "take": "t1",
+   "ab": 0.4,
+   "text": "Drei Fragen an Patrick L. Schmitz."
+  },
+  {
+   "take": "t4",
+   "ab": 2.8,
+   "text": "Welche Szene aus dem Livehörspiel macht dir persönlich am meisten Spaß?"
+  },
+  {
+   "take": "t2",
+   "ab": 7.4,
+   "text": "Die Szene, wo alle Geräusche gemacht werden."
+  },
+  {
+   "take": "t1",
+   "ab": 9.3,
+   "text": "Die Geräusche machen mir am meisten Spaß.",
+   "bis": 12.35,
+   "halt": {
+    "take": "t4",
+    "ab": 11.3,
+    "bis": 12.3
+   }
+  },
+  {
+   "take": "t1",
+   "ab": 12.3,
+   "text": "Wärst du im Wilden Westen eher ein Held, ein Abenteuer oder ein Gesetzloser oder jemand ganz anderes?"
+  },
+  {
+   "take": "t4",
+   "ab": 18.7,
+   "text": "Entweder ein Abenteurer oder jemand ganz anderes."
+  },
+  {
+   "take": "t2",
+   "ab": 20.8,
+   "text": "Was lustiges."
+  },
+  {
+   "take": "t4",
+   "ab": 23.0,
+   "text": "Was würdest du jemandem sagen, der noch nie ein Livehörspiel besucht hat?"
+  },
+  {
+   "take": "t2",
+   "ab": 26.2,
+   "text": "Was? Du bist verrückt? Seid ihr verrückt?"
+  },
+  {
+   "take": "t4",
+   "ab": 28.9,
+   "text": "Ihr müsst ein Live-Hörspiel besuchen."
+  },
+  {
+   "take": "t1",
+   "ab": 30.6,
+   "text": "Das muss man einmal gesehen haben."
+  },
+  {
+   "take": "t4",
+   "ab": 32.2,
+   "text": "Oder zweimal. Oder fünfmal."
+  },
+  {
+   "take": "t2",
+   "ab": 33.45,
+   "text": "Oder hundertmal."
+  }
+ ],
+ "ende": {
+  "bis": 34.6
+ },
+ "korrekturen": [
+  [
+   "t1",
+   14.87,
+   "Abenteuer",
+   "Abenteurer"
+  ],
+  [
+   "t4",
+   4.34,
+   "Livehörspiel",
+   "Live-Hörspiel"
+  ],
+  [
+   "t4",
+   25.15,
+   "Livehörspiel",
+   "Live-Hörspiel"
+  ],
+  [
+   "t2",
+   21.13,
+   "lustiges.",
+   "Lustiges."
+  ]
+ ]
+}
