@@ -19,8 +19,8 @@ export const STIL = {
   paper: "#F4F1EA",
   line: "#D9D4CA",
   muted: "#6B675F",
-  /** ein Grade für alle Takes (CSS-Filter); kein Angleichen pro Schnitt */
-  grade: "contrast(1.05) saturate(1.08) brightness(1.02)",
+  /** kein Filter auf den Takes: das Bild bleibt wie gedreht ("Keine Filter verwenden! Lass die Datei im Original", 2026-12-07) */
+  grade: "none",
   /** sichere Fläche (1080x1920): alles, was etwas bedeutet, liegt hier, frei von den Knöpfen von TikTok und Instagram
    * (die Zonen stehen in zonen.json; npm run raster und <Raster /> zeichnen sie ein) */
   safe: { left: sx0, top: sy0, width: sx1 - sx0, bottom: sy1 },
