@@ -1,0 +1,21 @@
+{
+ "projekt": "hardy3",
+ "sprache": "de",
+ "fps": 30,
+ "pausen": {"min_gap": 0.25, "pre": 0.12, "post": 0.15},
+ "saetze": [
+  {"take": "t3", "ab": 24.55, "text": "Sowas habt ihr noch nie erlebt.", "halt": {"take": "t2", "ab": 0.15, "bis": 1.05}},
+  {"take": "t2", "ab": 1.1, "text": "Welche Szene aus dem Stück macht dir persönlich am meisten Spaß?"},
+  {"take": "t5", "ab": 4.6, "text": "Es ist ganz klar, wenn ich mit dem alten Westmann Sam Hawkins durch die Wildnis reite."},
+  {"take": "t6", "ab": 11.9, "text": "Das habe ich am liebsten."},
+  {"take": "t1", "ab": 0.75, "text": "Hardy, wärst du im Wilden Westen eher der Held, der Abenteurer oder der Gesetzlose?"},
+  {"take": "t3", "ab": 6.8, "text": "Ach, der Held? Na klar.", "ganz": true},
+  {"take": "t1", "ab": 10.95, "text": "Was würdest du jemandem sagen, der noch nie ein Live-Hörspiel besucht hat?"},
+  {"take": "t4", "ab": 15.6, "text": "Ey Leute, ihr müsst unbedingt einfach kommen und euch das mal anschauen."},
+  {"take": "t3", "ab": 19.8, "text": "Sowas habt ihr noch nicht gesehen."},
+  {"take": "t1", "ab": 21.05, "text": "Ich meine, einige von euch kennen Theater, einige von euch gehen ins Kino,"},
+  {"take": "t7", "ab": 24.3, "text": "aber sowas habt ihr noch nie erlebt."}
+ ],
+ "ende": {"bis": 26.5},
+ "korrekturen": [["t3", 24.61, "sowas", "Sowas"]]
+}

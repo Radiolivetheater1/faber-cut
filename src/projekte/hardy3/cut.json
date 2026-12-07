@@ -1,0 +1,777 @@
+{
+ "projekt": "hardy3",
+ "fps": 30,
+ "sprache": "de",
+ "keeps": [
+  {
+   "src": "hardy3/t3",
+   "from": 24.565,
+   "to": 25.955,
+   "nach": 0.09,
+   "vor": 0.0
+  },
+  {
+   "src": "hardy3/t2",
+   "from": 0.15,
+   "to": 1.05,
+   "jcut": false,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "hardy3/t2",
+   "from": 1.05,
+   "to": 4.295,
+   "nach": 0.01,
+   "vor": 0.09
+  },
+  {
+   "src": "hardy3/t5",
+   "from": 4.685,
+   "to": 10.625,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "hardy3/t6",
+   "from": 11.935,
+   "to": 13.035,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "hardy3/t1",
+   "from": 0.805,
+   "to": 6.605,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "hardy3/t3",
+   "from": 6.705,
+   "to": 9.265,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "hardy3/t1",
+   "from": 10.965,
+   "to": 14.995,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "hardy3/t4",
+   "from": 15.715,
+   "to": 19.815,
+   "nach": 0.065,
+   "vor": 0.09
+  },
+  {
+   "src": "hardy3/t3",
+   "from": 19.895,
+   "to": 21.125,
+   "nach": 0.0,
+   "vor": 0.09
+  },
+  {
+   "src": "hardy3/t1",
+   "from": 21.125,
+   "to": 24.145,
+   "nach": 0.01,
+   "vor": 0.02
+  },
+  {
+   "src": "hardy3/t7",
+   "from": 24.345,
+   "to": 26.5,
+   "nach": 0.09,
+   "vor": 0.05
+  }
+ ],
+ "words": [
+  {
+   "text": "Sowas",
+   "src": "hardy3/t3",
+   "start": 24.61,
+   "end": 24.93
+  },
+  {
+   "text": "habt",
+   "src": "hardy3/t3",
+   "start": 24.99,
+   "end": 25.13
+  },
+  {
+   "text": "ihr",
+   "src": "hardy3/t3",
+   "start": 25.17,
+   "end": 25.23
+  },
+  {
+   "text": "noch",
+   "src": "hardy3/t3",
+   "start": 25.27,
+   "end": 25.37
+  },
+  {
+   "text": "nie",
+   "src": "hardy3/t3",
+   "start": 25.45,
+   "end": 25.55
+  },
+  {
+   "text": "erlebt.",
+   "src": "hardy3/t3",
+   "start": 25.61,
+   "end": 25.89
+  },
+  {
+   "text": "Welche",
+   "src": "hardy3/t2",
+   "start": 1.24,
+   "end": 1.52
+  },
+  {
+   "text": "Szene",
+   "src": "hardy3/t2",
+   "start": 1.6,
+   "end": 1.94
+  },
+  {
+   "text": "aus",
+   "src": "hardy3/t2",
+   "start": 2.02,
+   "end": 2.12
+  },
+  {
+   "text": "dem",
+   "src": "hardy3/t2",
+   "start": 2.16,
+   "end": 2.26
+  },
+  {
+   "text": "Stück",
+   "src": "hardy3/t2",
+   "start": 2.32,
+   "end": 2.5
+  },
+  {
+   "text": "macht",
+   "src": "hardy3/t2",
+   "start": 2.56,
+   "end": 2.7
+  },
+  {
+   "text": "dir",
+   "src": "hardy3/t2",
+   "start": 2.74,
+   "end": 2.82
+  },
+  {
+   "text": "persönlich",
+   "src": "hardy3/t2",
+   "start": 2.88,
+   "end": 3.38
+  },
+  {
+   "text": "am",
+   "src": "hardy3/t2",
+   "start": 3.44,
+   "end": 3.5
+  },
+  {
+   "text": "meisten",
+   "src": "hardy3/t2",
+   "start": 3.54,
+   "end": 3.88
+  },
+  {
+   "text": "Spaß?",
+   "src": "hardy3/t2",
+   "start": 3.96,
+   "end": 4.16
+  },
+  {
+   "text": "Es",
+   "src": "hardy3/t5",
+   "start": 4.78,
+   "end": 4.86
+  },
+  {
+   "text": "ist",
+   "src": "hardy3/t5",
+   "start": 4.94,
+   "end": 5.04
+  },
+  {
+   "text": "ganz",
+   "src": "hardy3/t5",
+   "start": 5.06,
+   "end": 5.24
+  },
+  {
+   "text": "klar,",
+   "src": "hardy3/t5",
+   "start": 5.3,
+   "end": 5.54
+  },
+  {
+   "text": "wenn",
+   "src": "hardy3/t5",
+   "start": 6.22,
+   "end": 6.34
+  },
+  {
+   "text": "ich",
+   "src": "hardy3/t5",
+   "start": 6.38,
+   "end": 6.46
+  },
+  {
+   "text": "mit",
+   "src": "hardy3/t5",
+   "start": 6.54,
+   "end": 6.64
+  },
+  {
+   "text": "dem",
+   "src": "hardy3/t5",
+   "start": 6.7,
+   "end": 6.8
+  },
+  {
+   "text": "alten",
+   "src": "hardy3/t5",
+   "start": 7.0,
+   "end": 7.26
+  },
+  {
+   "text": "Westmann",
+   "src": "hardy3/t5",
+   "start": 7.36,
+   "end": 7.86
+  },
+  {
+   "text": "Sam",
+   "src": "hardy3/t5",
+   "start": 8.16,
+   "end": 8.34
+  },
+  {
+   "text": "Hawkins",
+   "src": "hardy3/t5",
+   "start": 8.44,
+   "end": 8.94
+  },
+  {
+   "text": "durch",
+   "src": "hardy3/t5",
+   "start": 9.44,
+   "end": 9.58
+  },
+  {
+   "text": "die",
+   "src": "hardy3/t5",
+   "start": 9.6,
+   "end": 9.68
+  },
+  {
+   "text": "Wildnis",
+   "src": "hardy3/t5",
+   "start": 9.74,
+   "end": 10.1
+  },
+  {
+   "text": "reite.",
+   "src": "hardy3/t5",
+   "start": 10.16,
+   "end": 10.42
+  },
+  {
+   "text": "Das",
+   "src": "hardy3/t6",
+   "start": 12.03,
+   "end": 12.19
+  },
+  {
+   "text": "habe",
+   "src": "hardy3/t6",
+   "start": 12.27,
+   "end": 12.41
+  },
+  {
+   "text": "ich",
+   "src": "hardy3/t6",
+   "start": 12.45,
+   "end": 12.51
+  },
+  {
+   "text": "am",
+   "src": "hardy3/t6",
+   "start": 12.53,
+   "end": 12.61
+  },
+  {
+   "text": "liebsten.",
+   "src": "hardy3/t6",
+   "start": 12.65,
+   "end": 12.99
+  },
+  {
+   "text": "Hardy,",
+   "src": "hardy3/t1",
+   "start": 0.89,
+   "end": 1.15
+  },
+  {
+   "text": "wärst",
+   "src": "hardy3/t1",
+   "start": 1.35,
+   "end": 1.61
+  },
+  {
+   "text": "du",
+   "src": "hardy3/t1",
+   "start": 1.67,
+   "end": 1.73
+  },
+  {
+   "text": "im",
+   "src": "hardy3/t1",
+   "start": 1.81,
+   "end": 1.87
+  },
+  {
+   "text": "Wilden",
+   "src": "hardy3/t1",
+   "start": 1.93,
+   "end": 2.15
+  },
+  {
+   "text": "Westen",
+   "src": "hardy3/t1",
+   "start": 2.21,
+   "end": 2.53
+  },
+  {
+   "text": "eher",
+   "src": "hardy3/t1",
+   "start": 2.63,
+   "end": 2.83
+  },
+  {
+   "text": "der",
+   "src": "hardy3/t1",
+   "start": 3.07,
+   "end": 3.17
+  },
+  {
+   "text": "Held,",
+   "src": "hardy3/t1",
+   "start": 3.25,
+   "end": 3.53
+  },
+  {
+   "text": "der",
+   "src": "hardy3/t1",
+   "start": 4.01,
+   "end": 4.11
+  },
+  {
+   "text": "Abenteurer",
+   "src": "hardy3/t1",
+   "start": 4.23,
+   "end": 4.81
+  },
+  {
+   "text": "oder",
+   "src": "hardy3/t1",
+   "start": 5.23,
+   "end": 5.35
+  },
+  {
+   "text": "der",
+   "src": "hardy3/t1",
+   "start": 5.41,
+   "end": 5.49
+  },
+  {
+   "text": "Gesetzlose?",
+   "src": "hardy3/t1",
+   "start": 5.57,
+   "end": 6.33
+  },
+  {
+   "text": "Ach,",
+   "src": "hardy3/t3",
+   "start": 6.93,
+   "end": 7.05
+  },
+  {
+   "text": "der",
+   "src": "hardy3/t3",
+   "start": 7.65,
+   "end": 7.75
+  },
+  {
+   "text": "Held?",
+   "src": "hardy3/t3",
+   "start": 7.81,
+   "end": 8.03
+  },
+  {
+   "text": "Na",
+   "src": "hardy3/t3",
+   "start": 8.65,
+   "end": 8.69
+  },
+  {
+   "text": "klar.",
+   "src": "hardy3/t3",
+   "start": 8.77,
+   "end": 9.01
+  },
+  {
+   "text": "Was",
+   "src": "hardy3/t1",
+   "start": 11.11,
+   "end": 11.29
+  },
+  {
+   "text": "würdest",
+   "src": "hardy3/t1",
+   "start": 11.37,
+   "end": 11.59
+  },
+  {
+   "text": "du",
+   "src": "hardy3/t1",
+   "start": 11.63,
+   "end": 11.67
+  },
+  {
+   "text": "jemandem",
+   "src": "hardy3/t1",
+   "start": 11.73,
+   "end": 12.03
+  },
+  {
+   "text": "sagen,",
+   "src": "hardy3/t1",
+   "start": 12.17,
+   "end": 12.57
+  },
+  {
+   "text": "der",
+   "src": "hardy3/t1",
+   "start": 12.83,
+   "end": 12.91
+  },
+  {
+   "text": "noch",
+   "src": "hardy3/t1",
+   "start": 12.97,
+   "end": 13.05
+  },
+  {
+   "text": "nie",
+   "src": "hardy3/t1",
+   "start": 13.15,
+   "end": 13.25
+  },
+  {
+   "text": "ein",
+   "src": "hardy3/t1",
+   "start": 13.41,
+   "end": 13.51
+  },
+  {
+   "text": "Live-Hörspiel",
+   "src": "hardy3/t1",
+   "start": 13.63,
+   "end": 14.27
+  },
+  {
+   "text": "besucht",
+   "src": "hardy3/t1",
+   "start": 14.33,
+   "end": 14.65
+  },
+  {
+   "text": "hat?",
+   "src": "hardy3/t1",
+   "start": 14.71,
+   "end": 14.85
+  },
+  {
+   "text": "Ey",
+   "src": "hardy3/t4",
+   "start": 15.73,
+   "end": 15.79
+  },
+  {
+   "text": "Leute,",
+   "src": "hardy3/t4",
+   "start": 15.87,
+   "end": 16.11
+  },
+  {
+   "text": "ihr",
+   "src": "hardy3/t4",
+   "start": 16.41,
+   "end": 16.51
+  },
+  {
+   "text": "müsst",
+   "src": "hardy3/t4",
+   "start": 16.55,
+   "end": 16.73
+  },
+  {
+   "text": "unbedingt",
+   "src": "hardy3/t4",
+   "start": 16.85,
+   "end": 17.29
+  },
+  {
+   "text": "einfach",
+   "src": "hardy3/t4",
+   "start": 17.67,
+   "end": 17.91
+  },
+  {
+   "text": "kommen",
+   "src": "hardy3/t4",
+   "start": 18.01,
+   "end": 18.27
+  },
+  {
+   "text": "und",
+   "src": "hardy3/t4",
+   "start": 18.43,
+   "end": 18.53
+  },
+  {
+   "text": "euch",
+   "src": "hardy3/t4",
+   "start": 18.69,
+   "end": 18.79
+  },
+  {
+   "text": "das",
+   "src": "hardy3/t4",
+   "start": 18.83,
+   "end": 18.93
+  },
+  {
+   "text": "mal",
+   "src": "hardy3/t4",
+   "start": 18.99,
+   "end": 19.11
+  },
+  {
+   "text": "anschauen.",
+   "src": "hardy3/t4",
+   "start": 19.21,
+   "end": 19.59
+  },
+  {
+   "text": "Sowas",
+   "src": "hardy3/t3",
+   "start": 19.91,
+   "end": 20.11
+  },
+  {
+   "text": "habt",
+   "src": "hardy3/t3",
+   "start": 20.17,
+   "end": 20.31
+  },
+  {
+   "text": "ihr",
+   "src": "hardy3/t3",
+   "start": 20.33,
+   "end": 20.41
+  },
+  {
+   "text": "noch",
+   "src": "hardy3/t3",
+   "start": 20.45,
+   "end": 20.55
+  },
+  {
+   "text": "nicht",
+   "src": "hardy3/t3",
+   "start": 20.57,
+   "end": 20.69
+  },
+  {
+   "text": "gesehen.",
+   "src": "hardy3/t3",
+   "start": 20.73,
+   "end": 21.01
+  },
+  {
+   "text": "Ich",
+   "src": "hardy3/t1",
+   "start": 21.15,
+   "end": 21.23
+  },
+  {
+   "text": "meine,",
+   "src": "hardy3/t1",
+   "start": 21.25,
+   "end": 21.39
+  },
+  {
+   "text": "einige",
+   "src": "hardy3/t1",
+   "start": 21.45,
+   "end": 21.65
+  },
+  {
+   "text": "von",
+   "src": "hardy3/t1",
+   "start": 21.71,
+   "end": 21.81
+  },
+  {
+   "text": "euch",
+   "src": "hardy3/t1",
+   "start": 21.85,
+   "end": 21.95
+  },
+  {
+   "text": "kennen",
+   "src": "hardy3/t1",
+   "start": 21.99,
+   "end": 22.17
+  },
+  {
+   "text": "Theater,",
+   "src": "hardy3/t1",
+   "start": 22.21,
+   "end": 22.51
+  },
+  {
+   "text": "einige",
+   "src": "hardy3/t1",
+   "start": 22.55,
+   "end": 22.79
+  },
+  {
+   "text": "von",
+   "src": "hardy3/t1",
+   "start": 23.11,
+   "end": 23.19
+  },
+  {
+   "text": "euch",
+   "src": "hardy3/t1",
+   "start": 23.29,
+   "end": 23.39
+  },
+  {
+   "text": "gehen",
+   "src": "hardy3/t1",
+   "start": 23.41,
+   "end": 23.55
+  },
+  {
+   "text": "ins",
+   "src": "hardy3/t1",
+   "start": 23.59,
+   "end": 23.71
+  },
+  {
+   "text": "Kino,",
+   "src": "hardy3/t1",
+   "start": 23.77,
+   "end": 23.97
+  },
+  {
+   "text": "aber",
+   "src": "hardy3/t7",
+   "start": 24.39,
+   "end": 24.53
+  },
+  {
+   "text": "sowas",
+   "src": "hardy3/t7",
+   "start": 24.61,
+   "end": 24.93
+  },
+  {
+   "text": "habt",
+   "src": "hardy3/t7",
+   "start": 24.99,
+   "end": 25.13
+  },
+  {
+   "text": "ihr",
+   "src": "hardy3/t7",
+   "start": 25.17,
+   "end": 25.23
+  },
+  {
+   "text": "noch",
+   "src": "hardy3/t7",
+   "start": 25.27,
+   "end": 25.37
+  },
+  {
+   "text": "nie",
+   "src": "hardy3/t7",
+   "start": 25.45,
+   "end": 25.55
+  },
+  {
+   "text": "erlebt.",
+   "src": "hardy3/t7",
+   "start": 25.61,
+   "end": 25.89
+  }
+ ],
+ "pages": [
+  4,
+  2,
+  3,
+  3,
+  3,
+  2,
+  4,
+  3,
+  3,
+  2,
+  4,
+  3,
+  2,
+  1,
+  4,
+  4,
+  2,
+  3,
+  3,
+  2,
+  2,
+  3,
+  3,
+  2,
+  2,
+  2,
+  3,
+  2,
+  2,
+  3,
+  4,
+  2,
+  2,
+  3,
+  2,
+  3,
+  3,
+  3,
+  4
+ ]
+}
