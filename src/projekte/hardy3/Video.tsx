@@ -2,8 +2,9 @@
  * 3 Fragen an Hardy, im selben Schema wie "3 Fragen an Patrick L. Schmitz":
  * - Hook: "Sowas habt ihr noch nie erlebt." (nah), aufgelöst erst bei Frage 3;
  * - Titelkarte über einem stillen Moment, dann "FRAGE 1/3" als Fortschritt;
- * - drei Einstellungen aus dem 4K-Original (t1/t2 halbtotal, t4/t6/t7 halbnah, t3/t5 nah), Wechsel an jedem Schnitt;
- * - Frage 1: Sam Hawkins, Wildnis, Reiten als Emojis auf ihren Wörtern, Galopp auf "reite";
+ * - drei Einstellungen aus dem 4K-Original (t1/t2 halbtotal, t4/t6/t7 1,2-fach, t3/t5 1,4-fach), Wechsel an jedem Schnitt;
+ *   Farbe: das iPhone filmt HDR (HLG); die Takes sind als BT.709 markiert, sonst färbt der Browser die Haut zu rot;
+ * - Frage 1: ohne Emojis, nur das Namensschild "Sam Hawkins" und der Galopp auf "reite";
  * - Frage 2: Held, Abenteurer, Gesetzloser erscheinen auf ihren Wörtern, "der Held? Na klar." wählt den Helden;
  * - Frage 3: Theater und Kino erscheinen, auf "noch nie erlebt" fallen sie weg und das Logo kommt. Am Ende das Plakat mit Pfeifen.
  * Emojis: Noto Emoji (Apache 2.0) in public/projekte/entweder/emoji/. Galopp: seine eigene Aufnahme (privat, public/projekte/pls3/sfx/).
@@ -35,15 +36,10 @@ const Q2 = C.cue("Hardy");
 const Q3 = C.cue("würdest", Q2) - 6; // "Was würdest …"
 const TITLE_B = Q1;
 
-// Frage 1: Sam Hawkins, Wildnis, reiten
-const F1 = [
-  { img: "cowboy", at: C.cue("Sam", Q1), x: 90 },
-  { img: "kaktus", at: C.cue("Wildnis", Q1), x: 400 },
-  { img: "pferd", at: C.cue("reite", Q1), x: 710 },
-];
-const SAM = F1[0].at;
+// Frage 1: keine Emojis (sein Wunsch), nur das Namensschild und der Galopp auf "reite"
+const SAM = C.cue("Sam", Q1);
 const SAM_END = C.cue("durch", SAM);
-const LIEBSTEN = C.cue("liebsten", Q1);
+const REITE = C.cue("reite", SAM);
 
 // Frage 2: drei Möglichkeiten, dann die Antwort
 const OPTS = [
@@ -174,8 +170,8 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean 
             }}
           >
             <div style={{ fontWeight: 900, fontSize: 170, letterSpacing: "-0.02em", lineHeight: 0.95 }}>3 Fragen</div>
-            <div style={{ fontWeight: 800, fontSize: Math.min(62, fitSize("AN HARDY", 880, 62, 800, 0)), lineHeight: 1.1, marginTop: 36, whiteSpace: "nowrap" }}>
-              an Hardy
+            <div style={{ fontWeight: 800, fontSize: Math.min(62, fitSize("AN HARDY KRÜGER JR.", 880, 62, 800, 0)), lineHeight: 1.1, marginTop: 36, whiteSpace: "nowrap" }}>
+              an Hardy Krüger jr.
             </div>
           </div>
         </AbsoluteFill>
@@ -186,7 +182,6 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean 
       <Badge fr={fr} n={3} a={Q3} b={ENDE_AT} />
 
       {/* Frage 1: Sam Hawkins, Wildnis, reiten */}
-      {fr >= SAM && fr < Q2 && F1.map((f) => <Emoji key={f.img} fr={fr} img={f.img} at={f.at} x={f.x} y={1100} size={260} state={fr >= LIEBSTEN ? ramp(fr, LIEBSTEN, 1) * (f.img === "pferd" ? 1 : 0) : 0} />)}
       {fr >= SAM && fr < SAM_END + 20 && (
         <div
           style={{
@@ -242,10 +237,7 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean 
           {[Q1, Q2, Q3].map((q) => (
             <Sfx key={`q${q}`} file="pop.mp3" at={q} volume={STIL.sfx * 0.6} />
           ))}
-          {F1.slice(0, 2).map((f) => (
-            <Sfx key={f.img} file="pop.mp3" at={f.at} volume={STIL.sfx * 0.5} />
-          ))}
-          <Fx file="hufe.wav" at={F1[2].at} volume={0.13} />
+          <Fx file="hufe.wav" at={REITE} volume={0.13} />
           {OPTS.map((o) => (
             <Sfx key={`o${o.img}`} file="pop.mp3" at={o.at} volume={STIL.sfx * 0.5} />
           ))}
