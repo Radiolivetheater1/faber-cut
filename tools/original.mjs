@@ -74,10 +74,13 @@ const x265 = "colorprim=bt2020:transfer=arib-std-b67:colormatrix=bt2020nc:hdr10=
 const tags = ["-color_primaries", "bt2020", "-color_trc", "arib-std-b67", "-colorspace", "bt2020nc", "-tag:v", "hvc1"];
 const mix = `${dir}/mix.mkv`;
 run("ffmpeg", ["-v", "error", "-y", "-i", base, "-i", ov, "-filter_complex",
-  // sRGB -> linear (SDR-Weiß = 203 nits, BT.2408) -> BT.2020 -> HLG; die Durchsichtigkeit läuft getrennt mit
+  // sRGB -> linear -> BT.2020 -> HLG; die Durchsichtigkeit läuft getrennt mit. Helligkeit: Weiß der Grafiken auf
+  // HLG 0,92, so hell wie die hellen Stellen im iPhone-Bild (mit dem Normwert 203 nits = 0,75 wirkten Untertitel,
+  // Emojis und Endbild neben dem HDR-Bild grau und blass, 2026-12-08). Änderbar mit ORIGINAL_NPL (600 = 0,92).
   "[1:v]format=gbrap16le,split[c][a];[a]alphaextract,format=gray10le[al];" +
   "[c]format=gbrp16le,zscale=tin=iec61966-2-1:pin=bt709:min=gbr:rin=full:t=linear:p=bt2020:m=gbr:r=full:npl=203,format=gbrpf32le," +
-  "zscale=tin=linear:pin=bt2020:min=gbr:rin=full:t=arib-std-b67:p=bt2020:m=bt2020nc:r=tv:npl=203,format=yuv444p10le[cc];[cc][al]alphamerge[g];" +
+  `zscale=tin=linear:pin=bt2020:min=gbr:rin=full:t=arib-std-b67:p=bt2020:m=bt2020nc:r=tv:npl=${process.env.ORIGINAL_NPL ?? 600},format=yuv444p10le[cc];` +
+  "[cc][al]alphamerge[g];" +
   "[0:v][g]overlay=format=yuv444p10:shortest=1,format=yuv420p10le[v]",
   "-map", "[v]", "-c:v", "libx265", "-preset", "medium", "-crf", "16", "-x265-params", x265, ...tags, mix]);
 
