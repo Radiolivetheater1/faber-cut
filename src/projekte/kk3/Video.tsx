@@ -1,12 +1,12 @@
 /**
  * 3 Fragen an Klaus Krückemeyer, im selben Schema wie bei Hardy und Patrick:
- * - Hook: "Da fliegen Fäuste, da wird gehauen, gestochen, geschossen." (nah), aufgelöst bei Frage 1;
+ * - Hook: "Da fliegen Fäuste, da wird gehauen, gestochen, geschossen." (nah, ohne Schuss-Geräusch), aufgelöst bei Frage 1;
  * - Titelkarte über "Drei Fragen an Klaus Krückemeyer", dann "FRAGE 1/3" als Fortschritt;
  * - Einstellungen aus dem 4K-Original (t1/t2 halbtotal, t4 1,2-fach, t3/t5 1,4-fach), Wechsel an jedem Schnitt;
- * - Frage 1: keine Emojis, kein Schuss (nur im Hook, mit einem stillen Moment vor der Titelkarte);
+ * - Frage 1: keine Emojis, kein Schuss; die Titelkarte folgt direkt auf "geschossen" im Hook;
  * - Frage 2: Held, Abenteurer, Gesetzloser erscheinen auf ihren Wörtern, "Ein Abenteurer!" wählt den Abenteurer;
  * - Frage 3: Musik, Geräusche, Spiel, Sprecher erscheinen auf ihren Wörtern; auf "Spaß" das Logo. Am Ende das Plakat mit Pfeifen.
- * Emojis: Noto Emoji (Apache 2.0) in public/projekte/entweder/emoji/. Schuss: seine eigene Aufnahme (privat, public/projekte/pls3/sfx/).
+ * Emojis: Noto Emoji (Apache 2.0) in public/projekte/entweder/emoji/.
  */
 import type React from "react";
 import { Audio } from "@remotion/media";
@@ -36,8 +36,6 @@ const Q2 = C.cue("Wärst");
 const Q3 = C.cue("würdest", Q2) - 6; // "Was würdest …"
 const TITLE_B = Q1;
 
-// Hook: ein Schuss auf "geschossen", danach ein stiller Moment bis zur Titelkarte
-const SCHUSS_HOOK = C.cue("geschossen");
 
 // Frage 2: drei Möglichkeiten, dann die Antwort
 const OPTS = [
@@ -111,13 +109,6 @@ const Badge: React.FC<{ fr: number; n: number; a: number; b: number }> = ({ fr, 
     </div>
   );
 };
-
-/** seine eigene Schuss-Aufnahme (aus seinem Drive): privat in public/projekte/pls3/sfx/, nicht im Repo */
-const Fx: React.FC<{ file: string; at: number; volume: number }> = ({ file, at, volume }) => (
-  <Sequence from={Math.max(0, Math.round(at))} durationInFrames={60} layout="none">
-    <Audio src={staticFile(`projekte/pls3/sfx/${file}`)} volume={volume} />
-  </Sequence>
-);
 
 const Raum: React.FC<{ at: number; len: number }> = ({ at, len }) => (
   <Sequence from={Math.round(at)} durationInFrames={Math.round(len)} layout="none" name="Raumklang">
@@ -217,7 +208,6 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean 
           {[Q1, Q2, Q3].map((q) => (
             <Sfx key={`q${q}`} file="pop.mp3" at={q} volume={STIL.sfx * 0.6} />
           ))}
-          <Fx file="schuss.wav" at={SCHUSS_HOOK} volume={0.1} />
           {OPTS.map((o) => (
             <Sfx key={`o${o.img}`} file="pop.mp3" at={o.at} volume={STIL.sfx * 0.5} />
           ))}

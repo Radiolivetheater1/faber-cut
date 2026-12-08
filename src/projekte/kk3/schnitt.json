@@ -12,11 +12,7 @@
    "take": "t5",
    "ab": 5.8,
    "text": "Da fliegen Fäuste, da wird gehauen, gestochen, geschossen.",
-   "halt": {
-    "take": "t5",
-    "ab": 2.65,
-    "bis": 3.25
-   }
+   "bis": 8.88
   },
   {
    "take": "t1",
@@ -130,6 +126,12 @@
    1.9,
    "Krückemeyer.",
    ""
+  ],
+  [
+   "t4",
+   10.54,
+   "den",
+   "dem"
   ]
  ]
 }
