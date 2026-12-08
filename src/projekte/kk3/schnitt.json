@@ -1,0 +1,100 @@
+{
+ "projekt": "kk3",
+ "sprache": "de",
+ "fps": 30,
+ "pausen": {
+  "min_gap": 0.25,
+  "pre": 0.12,
+  "post": 0.15
+ },
+ "saetze": [
+  {
+   "take": "t5",
+   "ab": 5.8,
+   "text": "Da fliegen Fäuste, da wird gehauen, gestochen, geschossen."
+  },
+  {
+   "take": "t1",
+   "ab": 0.55,
+   "text": "Drei Fragen an Klaus Krückemeyer."
+  },
+  {
+   "take": "t2",
+   "ab": 0.0,
+   "text": "Welche Szene aus dem Stück macht dir persönlich am meisten Spaß?"
+  },
+  {
+   "take": "t3",
+   "ab": 3.2,
+   "text": "Wir haben eine wilde Schießerei und Klopperei."
+  },
+  {
+   "take": "t2",
+   "ab": 5.8,
+   "text": "Da fliegen Fäuste, da wird gehauen, gestochen, geschossen"
+  },
+  {
+   "take": "t4",
+   "ab": 8.9,
+   "text": "und da wird uns auf der Bühne und vor allem den Geräuschemacher ganz schön was abverlangt."
+  },
+  {
+   "take": "t2",
+   "ab": 15.4,
+   "text": "Wärst du im Wilden Westen eher ein Held, ein Abenteurer oder ein Gesetzesloser?"
+  },
+  {
+   "take": "t3",
+   "ab": 20.3,
+   "text": "Ein Abenteurer!"
+  },
+  {
+   "take": "t2",
+   "ab": 23.1,
+   "text": "Was würdest du jemanden sagen, der noch nie ein Live-Hörspiel besucht hat?"
+  },
+  {
+   "take": "t3",
+   "ab": 26.6,
+   "text": "Das ist einfach bombastisch."
+  },
+  {
+   "take": "t4",
+   "ab": 28.5,
+   "text": "Die perfekte Mischung. Musik, Geräusche, Spiel, Sprecher."
+  },
+  {
+   "take": "t3",
+   "ab": 32.7,
+   "text": "Da ist was los."
+  },
+  {
+   "take": "t4",
+   "ab": 34.45,
+   "text": "einmal hinter die Kulissen gucken, wie so ein Hörspiel entsteht und dabei eine Menge Spaß haben."
+  }
+ ],
+ "ende": {
+  "bis": 39.4
+ },
+ "korrekturen": [
+  [
+   "t2",
+   23.76,
+   "jemanden",
+   "jemandem"
+  ],
+  [
+   "t2",
+   19.07,
+   "Gesetzesloser?",
+   "Gesetzloser?"
+  ],
+  [
+   "t4",
+   34.56,
+   "einmal",
+   "Einmal"
+  ]
+ ]
+}

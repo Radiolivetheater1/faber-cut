@@ -1,0 +1,830 @@
+{
+ "projekt": "kk3",
+ "fps": 30,
+ "sprache": "de",
+ "keeps": [
+  {
+   "src": "kk3/t5",
+   "from": 5.905,
+   "to": 9.045,
+   "nach": 0.02,
+   "vor": 0.09
+  },
+  {
+   "src": "kk3/t1",
+   "from": 0.735,
+   "to": 2.605,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "kk3/t2",
+   "from": 0.095,
+   "to": 2.825,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "kk3/t3",
+   "from": 3.345,
+   "to": 5.655,
+   "nach": 0.08,
+   "vor": 0.0
+  },
+  {
+   "src": "kk3/t2",
+   "from": 5.905,
+   "to": 9.045,
+   "nach": 0.02,
+   "vor": 0.09
+  },
+  {
+   "src": "kk3/t4",
+   "from": 9.015,
+   "to": 12.575,
+   "nach": 0.09,
+   "vor": 0.0
+  },
+  {
+   "src": "kk3/t2",
+   "from": 15.525,
+   "to": 20.265,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "kk3/t3",
+   "from": 20.465,
+   "to": 21.805,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "kk3/t2",
+   "from": 23.265,
+   "to": 26.125,
+   "nach": 0.04,
+   "vor": 0.01
+  },
+  {
+   "src": "kk3/t3",
+   "from": 26.675,
+   "to": 28.455,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "kk3/t4",
+   "from": 28.555,
+   "to": 29.915,
+   "nach": 0.09,
+   "vor": 0.09
+  },
+  {
+   "src": "kk3/t4",
+   "from": 30.045,
+   "to": 32.465,
+   "nach": 0.01,
+   "vor": 0.09
+  },
+  {
+   "src": "kk3/t3",
+   "from": 32.675,
+   "to": 33.545,
+   "nach": 0.0,
+   "vor": 0.03
+  },
+  {
+   "src": "kk3/t4",
+   "from": 34.525,
+   "to": 39.4,
+   "nach": 0.09,
+   "vor": 0.0
+  }
+ ],
+ "words": [
+  {
+   "text": "Da",
+   "src": "kk3/t5",
+   "start": 5.92,
+   "end": 5.98
+  },
+  {
+   "text": "fliegen",
+   "src": "kk3/t5",
+   "start": 6.14,
+   "end": 6.4
+  },
+  {
+   "text": "Fäuste,",
+   "src": "kk3/t5",
+   "start": 6.5,
+   "end": 6.88
+  },
+  {
+   "text": "da",
+   "src": "kk3/t5",
+   "start": 7.2,
+   "end": 7.26
+  },
+  {
+   "text": "wird",
+   "src": "kk3/t5",
+   "start": 7.36,
+   "end": 7.48
+  },
+  {
+   "text": "gehauen,",
+   "src": "kk3/t5",
+   "start": 7.52,
+   "end": 7.88
+  },
+  {
+   "text": "gestochen,",
+   "src": "kk3/t5",
+   "start": 7.94,
+   "end": 8.32
+  },
+  {
+   "text": "geschossen",
+   "src": "kk3/t5",
+   "start": 8.38,
+   "end": 8.8
+  },
+  {
+   "text": "Drei",
+   "src": "kk3/t1",
+   "start": 0.74,
+   "end": 0.92
+  },
+  {
+   "text": "Fragen",
+   "src": "kk3/t1",
+   "start": 1.02,
+   "end": 1.36
+  },
+  {
+   "text": "an",
+   "src": "kk3/t1",
+   "start": 1.42,
+   "end": 1.52
+  },
+  {
+   "text": "Klaus",
+   "src": "kk3/t1",
+   "start": 1.6,
+   "end": 1.84
+  },
+  {
+   "text": "Krückemeyer.",
+   "src": "kk3/t1",
+   "start": 1.9,
+   "end": 2.4
+  },
+  {
+   "text": "Welche",
+   "src": "kk3/t2",
+   "start": 0.12,
+   "end": 0.32
+  },
+  {
+   "text": "Szene",
+   "src": "kk3/t2",
+   "start": 0.38,
+   "end": 0.6
+  },
+  {
+   "text": "aus",
+   "src": "kk3/t2",
+   "start": 0.66,
+   "end": 0.74
+  },
+  {
+   "text": "dem",
+   "src": "kk3/t2",
+   "start": 0.76,
+   "end": 0.86
+  },
+  {
+   "text": "Stück",
+   "src": "kk3/t2",
+   "start": 0.9,
+   "end": 1.08
+  },
+  {
+   "text": "macht",
+   "src": "kk3/t2",
+   "start": 1.22,
+   "end": 1.36
+  },
+  {
+   "text": "dir",
+   "src": "kk3/t2",
+   "start": 1.4,
+   "end": 1.48
+  },
+  {
+   "text": "persönlich",
+   "src": "kk3/t2",
+   "start": 1.52,
+   "end": 1.92
+  },
+  {
+   "text": "am",
+   "src": "kk3/t2",
+   "start": 2.02,
+   "end": 2.08
+  },
+  {
+   "text": "meisten",
+   "src": "kk3/t2",
+   "start": 2.12,
+   "end": 2.4
+  },
+  {
+   "text": "Spaß?",
+   "src": "kk3/t2",
+   "start": 2.44,
+   "end": 2.56
+  },
+  {
+   "text": "Wir",
+   "src": "kk3/t3",
+   "start": 3.36,
+   "end": 3.44
+  },
+  {
+   "text": "haben",
+   "src": "kk3/t3",
+   "start": 3.46,
+   "end": 3.56
+  },
+  {
+   "text": "eine",
+   "src": "kk3/t3",
+   "start": 3.6,
+   "end": 3.7
+  },
+  {
+   "text": "wilde",
+   "src": "kk3/t3",
+   "start": 3.8,
+   "end": 4.04
+  },
+  {
+   "text": "Schießerei",
+   "src": "kk3/t3",
+   "start": 4.14,
+   "end": 4.66
+  },
+  {
+   "text": "und",
+   "src": "kk3/t3",
+   "start": 4.84,
+   "end": 4.92
+  },
+  {
+   "text": "Klopperei.",
+   "src": "kk3/t3",
+   "start": 5.02,
+   "end": 5.54
+  },
+  {
+   "text": "Da",
+   "src": "kk3/t2",
+   "start": 5.92,
+   "end": 5.98
+  },
+  {
+   "text": "fliegen",
+   "src": "kk3/t2",
+   "start": 6.14,
+   "end": 6.4
+  },
+  {
+   "text": "Fäuste,",
+   "src": "kk3/t2",
+   "start": 6.5,
+   "end": 6.88
+  },
+  {
+   "text": "da",
+   "src": "kk3/t2",
+   "start": 7.2,
+   "end": 7.26
+  },
+  {
+   "text": "wird",
+   "src": "kk3/t2",
+   "start": 7.36,
+   "end": 7.48
+  },
+  {
+   "text": "gehauen,",
+   "src": "kk3/t2",
+   "start": 7.52,
+   "end": 7.88
+  },
+  {
+   "text": "gestochen,",
+   "src": "kk3/t2",
+   "start": 7.94,
+   "end": 8.32
+  },
+  {
+   "text": "geschossen",
+   "src": "kk3/t2",
+   "start": 8.38,
+   "end": 8.8
+  },
+  {
+   "text": "und",
+   "src": "kk3/t4",
+   "start": 9.0,
+   "end": 9.08
+  },
+  {
+   "text": "da",
+   "src": "kk3/t4",
+   "start": 9.1,
+   "end": 9.14
+  },
+  {
+   "text": "wird",
+   "src": "kk3/t4",
+   "start": 9.18,
+   "end": 9.28
+  },
+  {
+   "text": "uns",
+   "src": "kk3/t4",
+   "start": 9.4,
+   "end": 9.58
+  },
+  {
+   "text": "auf",
+   "src": "kk3/t4",
+   "start": 9.64,
+   "end": 9.72
+  },
+  {
+   "text": "der",
+   "src": "kk3/t4",
+   "start": 9.76,
+   "end": 9.86
+  },
+  {
+   "text": "Bühne",
+   "src": "kk3/t4",
+   "start": 9.92,
+   "end": 10.08
+  },
+  {
+   "text": "und",
+   "src": "kk3/t4",
+   "start": 10.12,
+   "end": 10.2
+  },
+  {
+   "text": "vor",
+   "src": "kk3/t4",
+   "start": 10.24,
+   "end": 10.32
+  },
+  {
+   "text": "allem",
+   "src": "kk3/t4",
+   "start": 10.36,
+   "end": 10.52
+  },
+  {
+   "text": "den",
+   "src": "kk3/t4",
+   "start": 10.54,
+   "end": 10.64
+  },
+  {
+   "text": "Geräuschemacher",
+   "src": "kk3/t4",
+   "start": 10.66,
+   "end": 11.28
+  },
+  {
+   "text": "ganz",
+   "src": "kk3/t4",
+   "start": 11.4,
+   "end": 11.58
+  },
+  {
+   "text": "schön",
+   "src": "kk3/t4",
+   "start": 11.62,
+   "end": 11.74
+  },
+  {
+   "text": "was",
+   "src": "kk3/t4",
+   "start": 11.78,
+   "end": 11.9
+  },
+  {
+   "text": "abverlangt.",
+   "src": "kk3/t4",
+   "start": 11.96,
+   "end": 12.46
+  },
+  {
+   "text": "Wärst",
+   "src": "kk3/t2",
+   "start": 15.63,
+   "end": 15.85
+  },
+  {
+   "text": "du",
+   "src": "kk3/t2",
+   "start": 15.89,
+   "end": 15.95
+  },
+  {
+   "text": "im",
+   "src": "kk3/t2",
+   "start": 16.01,
+   "end": 16.05
+  },
+  {
+   "text": "Wilden",
+   "src": "kk3/t2",
+   "start": 16.11,
+   "end": 16.35
+  },
+  {
+   "text": "Westen",
+   "src": "kk3/t2",
+   "start": 16.41,
+   "end": 16.73
+  },
+  {
+   "text": "eher",
+   "src": "kk3/t2",
+   "start": 16.83,
+   "end": 17.01
+  },
+  {
+   "text": "ein",
+   "src": "kk3/t2",
+   "start": 17.07,
+   "end": 17.19
+  },
+  {
+   "text": "Held,",
+   "src": "kk3/t2",
+   "start": 17.25,
+   "end": 17.53
+  },
+  {
+   "text": "ein",
+   "src": "kk3/t2",
+   "start": 17.95,
+   "end": 18.03
+  },
+  {
+   "text": "Abenteurer",
+   "src": "kk3/t2",
+   "start": 18.11,
+   "end": 18.63
+  },
+  {
+   "text": "oder",
+   "src": "kk3/t2",
+   "start": 18.79,
+   "end": 18.91
+  },
+  {
+   "text": "ein",
+   "src": "kk3/t2",
+   "start": 18.95,
+   "end": 19.01
+  },
+  {
+   "text": "Gesetzloser?",
+   "src": "kk3/t2",
+   "start": 19.07,
+   "end": 19.91
+  },
+  {
+   "text": "Ein",
+   "src": "kk3/t3",
+   "start": 20.53,
+   "end": 20.63
+  },
+  {
+   "text": "Abenteurer!",
+   "src": "kk3/t3",
+   "start": 20.85,
+   "end": 21.57
+  },
+  {
+   "text": "Was",
+   "src": "kk3/t2",
+   "start": 23.3,
+   "end": 23.4
+  },
+  {
+   "text": "würdest",
+   "src": "kk3/t2",
+   "start": 23.44,
+   "end": 23.64
+  },
+  {
+   "text": "du",
+   "src": "kk3/t2",
+   "start": 23.66,
+   "end": 23.72
+  },
+  {
+   "text": "jemandem",
+   "src": "kk3/t2",
+   "start": 23.76,
+   "end": 24.02
+  },
+  {
+   "text": "sagen,",
+   "src": "kk3/t2",
+   "start": 24.06,
+   "end": 24.3
+  },
+  {
+   "text": "der",
+   "src": "kk3/t2",
+   "start": 24.34,
+   "end": 24.42
+  },
+  {
+   "text": "noch",
+   "src": "kk3/t2",
+   "start": 24.48,
+   "end": 24.56
+  },
+  {
+   "text": "nie",
+   "src": "kk3/t2",
+   "start": 24.62,
+   "end": 24.72
+  },
+  {
+   "text": "ein",
+   "src": "kk3/t2",
+   "start": 24.78,
+   "end": 24.88
+  },
+  {
+   "text": "Live-Hörspiel",
+   "src": "kk3/t2",
+   "start": 24.92,
+   "end": 25.5
+  },
+  {
+   "text": "besucht",
+   "src": "kk3/t2",
+   "start": 25.54,
+   "end": 25.82
+  },
+  {
+   "text": "hat?",
+   "src": "kk3/t2",
+   "start": 25.84,
+   "end": 25.98
+  },
+  {
+   "text": "Das",
+   "src": "kk3/t3",
+   "start": 26.76,
+   "end": 26.9
+  },
+  {
+   "text": "ist",
+   "src": "kk3/t3",
+   "start": 26.98,
+   "end": 27.1
+  },
+  {
+   "text": "einfach",
+   "src": "kk3/t3",
+   "start": 27.28,
+   "end": 27.62
+  },
+  {
+   "text": "bombastisch.",
+   "src": "kk3/t3",
+   "start": 27.74,
+   "end": 28.4
+  },
+  {
+   "text": "Die",
+   "src": "kk3/t4",
+   "start": 28.68,
+   "end": 28.76
+  },
+  {
+   "text": "perfekte",
+   "src": "kk3/t4",
+   "start": 28.8,
+   "end": 29.26
+  },
+  {
+   "text": "Mischung.",
+   "src": "kk3/t4",
+   "start": 29.36,
+   "end": 29.7
+  },
+  {
+   "text": "Musik,",
+   "src": "kk3/t4",
+   "start": 30.2,
+   "end": 30.58
+  },
+  {
+   "text": "Geräusche,",
+   "src": "kk3/t4",
+   "start": 30.84,
+   "end": 31.3
+  },
+  {
+   "text": "Spiel,",
+   "src": "kk3/t4",
+   "start": 31.46,
+   "end": 31.76
+  },
+  {
+   "text": "Sprecher.",
+   "src": "kk3/t4",
+   "start": 31.9,
+   "end": 32.38
+  },
+  {
+   "text": "Da",
+   "src": "kk3/t3",
+   "start": 32.86,
+   "end": 32.92
+  },
+  {
+   "text": "ist",
+   "src": "kk3/t3",
+   "start": 33.02,
+   "end": 33.1
+  },
+  {
+   "text": "was",
+   "src": "kk3/t3",
+   "start": 33.14,
+   "end": 33.26
+  },
+  {
+   "text": "los.",
+   "src": "kk3/t3",
+   "start": 33.34,
+   "end": 33.545
+  },
+  {
+   "text": "Einmal",
+   "src": "kk3/t4",
+   "start": 34.56,
+   "end": 34.78
+  },
+  {
+   "text": "hinter",
+   "src": "kk3/t4",
+   "start": 34.9,
+   "end": 35.1
+  },
+  {
+   "text": "die",
+   "src": "kk3/t4",
+   "start": 35.14,
+   "end": 35.2
+  },
+  {
+   "text": "Kulissen",
+   "src": "kk3/t4",
+   "start": 35.24,
+   "end": 35.58
+  },
+  {
+   "text": "gucken,",
+   "src": "kk3/t4",
+   "start": 35.62,
+   "end": 35.86
+  },
+  {
+   "text": "wie",
+   "src": "kk3/t4",
+   "start": 36.12,
+   "end": 36.22
+  },
+  {
+   "text": "so",
+   "src": "kk3/t4",
+   "start": 36.28,
+   "end": 36.34
+  },
+  {
+   "text": "ein",
+   "src": "kk3/t4",
+   "start": 36.36,
+   "end": 36.42
+  },
+  {
+   "text": "Hörspiel",
+   "src": "kk3/t4",
+   "start": 36.5,
+   "end": 36.8
+  },
+  {
+   "text": "entsteht",
+   "src": "kk3/t4",
+   "start": 36.82,
+   "end": 37.16
+  },
+  {
+   "text": "und",
+   "src": "kk3/t4",
+   "start": 37.5,
+   "end": 37.58
+  },
+  {
+   "text": "dabei",
+   "src": "kk3/t4",
+   "start": 37.62,
+   "end": 37.84
+  },
+  {
+   "text": "eine",
+   "src": "kk3/t4",
+   "start": 37.88,
+   "end": 37.98
+  },
+  {
+   "text": "Menge",
+   "src": "kk3/t4",
+   "start": 38.08,
+   "end": 38.26
+  },
+  {
+   "text": "Spaß",
+   "src": "kk3/t4",
+   "start": 38.36,
+   "end": 38.52
+  },
+  {
+   "text": "haben.",
+   "src": "kk3/t4",
+   "start": 38.74,
+   "end": 38.98
+  }
+ ],
+ "pages": [
+  3,
+  3,
+  1,
+  3,
+  3,
+  3,
+  3,
+  3,
+  2,
+  2,
+  3,
+  2,
+  3,
+  3,
+  1,
+  3,
+  2,
+  3,
+  3,
+  2,
+  2,
+  2,
+  4,
+  4,
+  2,
+  3,
+  2,
+  2,
+  3,
+  3,
+  2,
+  2,
+  2,
+  2,
+  3,
+  2,
+  2,
+  4,
+  2,
+  3,
+  4,
+  3,
+  4
+ ]
+}
