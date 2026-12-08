@@ -3,7 +3,7 @@
  * - Hook: "Da fliegen Fäuste, da wird gehauen, gestochen, geschossen." (nah), aufgelöst bei Frage 1;
  * - Titelkarte über "Drei Fragen an Klaus Krückemeyer", dann "FRAGE 1/3" als Fortschritt;
  * - Einstellungen aus dem 4K-Original (t1/t2 halbtotal, t4 1,2-fach, t3/t5 1,4-fach), Wechsel an jedem Schnitt;
- * - Frage 1: keine Emojis, nur der Schuss auf "geschossen";
+ * - Frage 1: keine Emojis, kein Schuss (nur im Hook, mit einem stillen Moment vor der Titelkarte);
  * - Frage 2: Held, Abenteurer, Gesetzloser erscheinen auf ihren Wörtern, "Ein Abenteurer!" wählt den Abenteurer;
  * - Frage 3: Musik, Geräusche, Spiel, Sprecher erscheinen auf ihren Wörtern; auf "Spaß" das Logo. Am Ende das Plakat mit Pfeifen.
  * Emojis: Noto Emoji (Apache 2.0) in public/projekte/entweder/emoji/. Schuss: seine eigene Aufnahme (privat, public/projekte/pls3/sfx/).
@@ -29,18 +29,15 @@ const EMO = (n: string) => staticFile(`projekte/entweder/emoji/${n}.png`);
 export const meta = { id: "Kk3Fragen", durationInFrames: C.DURATION + ENDE_LEN, fps: C.FPS };
 
 /* Zeitpunkte, alle auf ihren Wörtern */
-const TITLE_A = (() => {
-  const w = C.W("Drei");
-  return C.KEEPS.find((k) => w >= k.at && w < k.at + k.len)?.at ?? w - 6;
-})();
+// "Drei Fragen an Klaus Krückemeyer" (t1) steht nicht in den Untertiteln, die Titelkarte zeigt es
+const TITLE_A = C.KEEPS.find((k) => k.src.endsWith("/t1"))?.at ?? 0;
 const Q1 = C.cue("Welche");
 const Q2 = C.cue("Wärst");
 const Q3 = C.cue("würdest", Q2) - 6; // "Was würdest …"
 const TITLE_B = Q1;
 
-// Hook und Frage 1: der Schuss auf "geschossen"
+// Hook: ein Schuss auf "geschossen", danach ein stiller Moment bis zur Titelkarte
 const SCHUSS_HOOK = C.cue("geschossen");
-const SCHUSS_Q1 = C.cue("geschossen", Q1);
 
 // Frage 2: drei Möglichkeiten, dann die Antwort
 const OPTS = [
@@ -221,7 +218,6 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean 
             <Sfx key={`q${q}`} file="pop.mp3" at={q} volume={STIL.sfx * 0.6} />
           ))}
           <Fx file="schuss.wav" at={SCHUSS_HOOK} volume={0.1} />
-          <Fx file="schuss.wav" at={SCHUSS_Q1} volume={0.1} />
           {OPTS.map((o) => (
             <Sfx key={`o${o.img}`} file="pop.mp3" at={o.at} volume={STIL.sfx * 0.5} />
           ))}
