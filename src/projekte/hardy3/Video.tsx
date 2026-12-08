@@ -3,7 +3,8 @@
  * - Hook: "Sowas habt ihr noch nie erlebt." (nah), aufgelöst erst bei Frage 3;
  * - Titelkarte über einem stillen Moment, dann "FRAGE 1/3" als Fortschritt;
  * - drei Einstellungen aus dem 4K-Original (t1/t2 halbtotal, t4/t6/t7 1,2-fach, t3/t5 1,4-fach), Wechsel an jedem Schnitt;
- * - Frage 1: ohne Emojis; auf "Sam Hawkins" sein Foto (freigestellt, public/projekte/hardy3/bilder/sam.png) mit Namensschild,
+ * - Frage 1: ohne Emojis; auf "Sam Hawkins" gleitet sein Foto (freigestellt, public/projekte/hardy3/bilder/sam.png) ohne Text
+ *   von rechts unten herein,
  *   Galopp auf "reite";
  * - Frage 2: Held, Abenteurer, Gesetzloser erscheinen auf ihren Wörtern, "der Held? Na klar." wählt den Helden;
  * - Frage 3: Theater und Kino erscheinen, auf "noch nie erlebt" fallen sie weg und das Logo kommt. Am Ende das Plakat mit Pfeifen.
@@ -11,7 +12,7 @@
  */
 import type React from "react";
 import { Audio } from "@remotion/media";
-import { AbsoluteFill, Img, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { Captions, clamp, onVideo, popS, Sfx, SplitPerson, Takes } from "../../lib/bausteine";
 import { fitSize } from "../../lib/messen";
 import { Raster } from "../../lib/raster";
@@ -38,7 +39,7 @@ const TITLE_B = Q1;
 
 // Frage 1: keine Emojis (sein Wunsch), nur das Namensschild und der Galopp auf "reite"
 const SAM = C.cue("Sam", Q1);
-const SAM_END = C.cue("durch", SAM);
+const SAM_OUT = C.cue("durch", SAM) + 20;
 const REITE = C.cue("reite", SAM);
 
 // Frage 2: drei Möglichkeiten, dann die Antwort
@@ -182,32 +183,18 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean 
       <Badge fr={fr} n={3} a={Q3} b={ENDE_AT} />
 
       {/* Frage 1: Sam Hawkins, Wildnis, reiten */}
-      {/* Frage 1: Sam Hawkins als freigestelltes Foto mit Namensschild (Foto aus seinem Drive, privat) */}
-      {fr >= SAM && fr < SAM_END + 20 && (
-        <div style={{ position: "absolute", left: 60, top: 880, width: 380, transform: `scale(${popS(fr, SAM)})`, transformOrigin: "50% 100%" }}>
-          <Img
-            src={staticFile("projekte/hardy3/bilder/sam.png")}
-            style={{ display: "block", width: 380, filter: "drop-shadow(0 14px 26px rgb(0 0 0 / 0.5))" }}
-          />
-          <div
-            style={{
-              position: "absolute",
-              left: 0,
-              top: 395,
-              padding: "12px 26px",
-              borderRadius: 40,
-              background: "#fff",
-              color: STIL.ink,
-              fontFamily: STIL.font,
-              fontWeight: 800,
-              fontSize: 48,
-              whiteSpace: "nowrap",
-              boxShadow: "0 10px 26px rgb(0 0 0 / 0.35)",
-            }}
-          >
-            SAM HAWKINS
-          </div>
-        </div>
+      {/* Frage 1: Sam Hawkins gleitet ohne Text von rechts unten ins Bild, wie die Personen im Beispielvideo (Zauberpark) */}
+      {fr >= SAM && fr < SAM_OUT + 5 && (
+        <Img
+          src={staticFile("projekte/hardy3/bilder/sam.png")}
+          style={{
+            position: "absolute",
+            left: 200,
+            top: 1920 - 905,
+            width: 760,
+            transform: `translateX(${interpolate(fr, [SAM, SAM + 5], [900, 0], { ...clamp, easing: Easing.out(Easing.cubic) }) + interpolate(fr, [SAM_OUT, SAM_OUT + 5], [0, 900], { ...clamp, easing: Easing.in(Easing.cubic) })}px)`,
+          }}
+        />
       )}
 
       {/* Frage 2: die drei Möglichkeiten, dann die Antwort */}
