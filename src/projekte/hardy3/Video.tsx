@@ -25,7 +25,7 @@ const C = createCut(cut);
 const ENDE_BILD = "projekte/entweder/bilder/ende.png";
 const ENDE_LEN = 180;
 const ENDE_AT = C.DURATION;
-const MUSIK_VOL = 0.085;
+const MUSIK_VOL = 0.075;
 const EMO = (n: string) => staticFile(`projekte/entweder/emoji/${n}.png`);
 
 export const meta = { id: "Hardy3Fragen", durationInFrames: C.DURATION + ENDE_LEN, fps: C.FPS };
@@ -120,6 +120,12 @@ const Badge: React.FC<{ fr: number; n: number; a: number; b: number }> = ({ fr, 
 const Fx: React.FC<{ file: string; at: number; volume: number }> = ({ file, at, volume }) => (
   <Sequence from={Math.max(0, Math.round(at))} durationInFrames={60} layout="none">
     <Audio src={staticFile(`projekte/pls3/sfx/${file}`)} volume={volume} />
+  </Sequence>
+);
+
+const Raum: React.FC<{ at: number; len: number }> = ({ at, len }) => (
+  <Sequence from={Math.round(at)} durationInFrames={Math.round(len)} layout="none" name="Raumklang">
+    <Audio src={staticFile("projekte/hardy3/sfx/raum.wav")} volume={1} />
   </Sequence>
 );
 
@@ -230,7 +236,7 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean 
           {[Q1, Q2, Q3].map((q) => (
             <Sfx key={`q${q}`} file="pop.mp3" at={q} volume={STIL.sfx * 0.6} />
           ))}
-          <Fx file="hufe.wav" at={REITE} volume={0.13} />
+          <Fx file="hufe.wav" at={REITE} volume={0.1} />
           {OPTS.map((o) => (
             <Sfx key={`o${o.img}`} file="pop.mp3" at={o.at} volume={STIL.sfx * 0.5} />
           ))}
@@ -238,7 +244,10 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean 
           {F3.map((f) => (
             <Sfx key={f.img} file="pop.mp3" at={f.at} volume={STIL.sfx * 0.5} />
           ))}
-          <Sfx file="impact.mp3" at={ERLEBT} volume={STIL.sfx * 0.6} />
+          {/* leiser Raumklang in den Pausen, die das Entrauschen ganz still gemacht hat (sonst Tonloch) */}
+          <Raum at={ACH - 12} len={C.cue("klar", ACH) - ACH + 14} />
+          <Raum at={ENDE_AT - 16} len={20} />
+          <Sfx file="impact.mp3" at={ERLEBT} volume={STIL.sfx * 0.3} />
         </>
       )}
       {sfx && (
