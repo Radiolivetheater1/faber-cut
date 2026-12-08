@@ -26,7 +26,8 @@
     "studio": "remotion studio",
     "still": "remotion still",
     "kompositionen": "remotion compositions",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "original": "node tools/original.mjs"
   },
   "dependencies": {
     "@remotion/cli": "4.0.527",

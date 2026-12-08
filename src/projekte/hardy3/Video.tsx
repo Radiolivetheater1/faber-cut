@@ -131,7 +131,8 @@ const Raum: React.FC<{ at: number; len: number }> = ({ at, len }) => (
 
 const ramp = (fr: number, at: number, target: number) => interpolate(fr, [at, at + 3], [0, target], clamp);
 
-export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean }> = ({ voice = true, sfx = true, raster = false }) => {
+/** bild=false: nur die Grafiken auf durchsichtigem Grund (für npm run original: das Bild kommt unverändert aus dem Original) */
+export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean; bild?: boolean }> = ({ voice = true, sfx = true, raster = false, bild = true }) => {
   const fr = useCurrentFrame();
   const title = fr >= TITLE_A && fr < TITLE_B ? interpolate(fr, [TITLE_B - 4, TITLE_B], [1, 0], clamp) : 0;
   const endIn = interpolate(fr, [ENDE_AT, ENDE_AT + 6], [0, 1], clamp);
@@ -140,10 +141,12 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean 
   // Frage 3: Theater und Kino fallen auf "aber" weg
   const q3State = fr < ABER ? 0 : -ramp(fr, ABER, 1);
   return (
-    <AbsoluteFill style={{ backgroundColor: STIL.ink }}>
-      <SplitPerson split={0} zoom={1}>
-        <Takes C={C} voice={voice} />
-      </SplitPerson>
+    <AbsoluteFill style={{ backgroundColor: bild ? STIL.ink : "transparent" }}>
+      {bild && (
+        <SplitPerson split={0} zoom={1}>
+          <Takes C={C} voice={voice} />
+        </SplitPerson>
+      )}
 
       {/* Titelkarte wie bei "Entweder oder" */}
       {title > 0 && (

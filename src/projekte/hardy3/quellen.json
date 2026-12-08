@@ -1,0 +1,10 @@
+{
+ "_info": "Woher jeder Take sein Bild hat (für npm run original): Originaldatei und Ausschnitt im hochkant gedrehten 4K-Bild (2160x3840).",
+ "t1": {"datei": "eingang/hardy3/IMG_8987.MOV", "crop": null},
+ "t2": {"datei": "eingang/hardy3/IMG_8988.MOV", "crop": null},
+ "t3": {"datei": "eingang/hardy3/IMG_8987.MOV", "crop": [1544, 2744, 268, 260]},
+ "t4": {"datei": "eingang/hardy3/IMG_8987.MOV", "crop": [1800, 3200, 140, 180]},
+ "t5": {"datei": "eingang/hardy3/IMG_8988.MOV", "crop": [1544, 2744, 278, 330]},
+ "t6": {"datei": "eingang/hardy3/IMG_8988.MOV", "crop": [1800, 3200, 150, 250]},
+ "t7": {"datei": "eingang/hardy3/IMG_8987.MOV", "crop": [1800, 3200, 140, 180]}
+}
