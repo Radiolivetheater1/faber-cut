@@ -67,3 +67,8 @@ Die Zahlen dazu (Farben, Schrift, Maße, Lautstärke der Effekte) stehen in `src
 - 2026-12-03: Fotos nur gemeinfrei (Public Domain/CC0), "klar erkennbar" und so zugeschnitten, dass das Ganze zu sehen
   ist (Gegenstände komplett, Personen mit Kopf). Bei Quiz-Videos gefiel die Emoji-Fassung besser als Fotos.
 - 2026-12-03: Nachfragen und angefangene Wörter nach der letzten Antwort rausschneiden: "lass ihn direkt antworten".
+- 2026-12-08 (3 Fragen an Hardy): "Nimm das Originalvideo ... verzichte auf Veränderungen am Bild und Aussehen des
+  Looks": die Vollversion mit `npm run original -- <Komposition> <projekt>` bauen (Bild unverändert aus den
+  iPhone-Originalen in HDR/HLG, Grafiken darüber; braucht `quellen.json` und die Prop `bild` im Video). Grafiken
+  dabei so hell wie die hellen Stellen im Bild, nicht grau: "Die Emojis, die Bilder, das endbild und die Untertitel
+  sind sehr grau und blass im vergleich zum Video".
