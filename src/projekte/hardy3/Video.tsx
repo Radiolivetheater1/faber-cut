@@ -3,8 +3,8 @@
  * - Hook: "Sowas habt ihr noch nie erlebt." (nah), aufgelöst erst bei Frage 3;
  * - Titelkarte über einem stillen Moment, dann "FRAGE 1/3" als Fortschritt;
  * - drei Einstellungen aus dem 4K-Original (t1/t2 halbtotal, t4/t6/t7 1,2-fach, t3/t5 1,4-fach), Wechsel an jedem Schnitt;
- *   Farbe: das iPhone filmt HDR (HLG); die Takes sind als BT.709 markiert, sonst färbt der Browser die Haut zu rot;
- * - Frage 1: ohne Emojis, nur das Namensschild "Sam Hawkins" und der Galopp auf "reite";
+ * - Frage 1: ohne Emojis; auf "Sam Hawkins" sein Foto (freigestellt, public/projekte/hardy3/bilder/sam.png) mit Namensschild,
+ *   Galopp auf "reite";
  * - Frage 2: Held, Abenteurer, Gesetzloser erscheinen auf ihren Wörtern, "der Held? Na klar." wählt den Helden;
  * - Frage 3: Theater und Kino erscheinen, auf "noch nie erlebt" fallen sie weg und das Logo kommt. Am Ende das Plakat mit Pfeifen.
  * Emojis: Noto Emoji (Apache 2.0) in public/projekte/entweder/emoji/. Galopp: seine eigene Aufnahme (privat, public/projekte/pls3/sfx/).
@@ -182,25 +182,31 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean 
       <Badge fr={fr} n={3} a={Q3} b={ENDE_AT} />
 
       {/* Frage 1: Sam Hawkins, Wildnis, reiten */}
+      {/* Frage 1: Sam Hawkins als freigestelltes Foto mit Namensschild (Foto aus seinem Drive, privat) */}
       {fr >= SAM && fr < SAM_END + 20 && (
-        <div
-          style={{
-            position: "absolute",
-            left: 60,
-            top: 960,
-            padding: "12px 26px",
-            borderRadius: 40,
-            background: "#fff",
-            color: STIL.ink,
-            fontFamily: STIL.font,
-            fontWeight: 800,
-            fontSize: 48,
-            boxShadow: "0 10px 26px rgb(0 0 0 / 0.35)",
-            transform: `scale(${popS(fr, SAM)})`,
-            transformOrigin: "0% 50%",
-          }}
-        >
-          SAM HAWKINS
+        <div style={{ position: "absolute", left: 60, top: 880, width: 380, transform: `scale(${popS(fr, SAM)})`, transformOrigin: "50% 100%" }}>
+          <Img
+            src={staticFile("projekte/hardy3/bilder/sam.png")}
+            style={{ display: "block", width: 380, filter: "drop-shadow(0 14px 26px rgb(0 0 0 / 0.5))" }}
+          />
+          <div
+            style={{
+              position: "absolute",
+              left: 0,
+              top: 395,
+              padding: "12px 26px",
+              borderRadius: 40,
+              background: "#fff",
+              color: STIL.ink,
+              fontFamily: STIL.font,
+              fontWeight: 800,
+              fontSize: 48,
+              whiteSpace: "nowrap",
+              boxShadow: "0 10px 26px rgb(0 0 0 / 0.35)",
+            }}
+          >
+            SAM HAWKINS
+          </div>
         </div>
       )}
 
