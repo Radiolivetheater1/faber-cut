@@ -67,6 +67,3 @@ Die Zahlen dazu (Farben, Schrift, Maße, Lautstärke der Effekte) stehen in `src
 - 2026-12-03: Fotos nur gemeinfrei (Public Domain/CC0), "klar erkennbar" und so zugeschnitten, dass das Ganze zu sehen
   ist (Gegenstände komplett, Personen mit Kopf). Bei Quiz-Videos gefiel die Emoji-Fassung besser als Fotos.
 - 2026-12-03: Nachfragen und angefangene Wörter nach der letzten Antwort rausschneiden: "lass ihn direkt antworten".
-- 2026-12-07 (3 Fragen an Hardy): "Keine Filter verwenden! Lass die Datei im Orginal": kein Farb-Grade, kein
-  Kontrast, keine Sättigung auf den Takes (STIL.grade = "none"). iPhone-HDR (HLG) wird nur als normales Video
-  markiert, die Bildpunkte bleiben unverändert (sonst färbt der Browser die Haut rot).
