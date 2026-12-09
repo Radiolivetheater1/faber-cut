@@ -1,10 +1,56 @@
 {
  "_info": "Woher jeder Take sein Bild hat (für npm run original): Originaldatei und Ausschnitt im hochkant gedrehten 4K-Bild (2160x3840).",
- "t1": {"datei": "eingang/entweder-hardy/IMG_8990.MOV", "crop": null},
- "t2": {"datei": "eingang/entweder-hardy/IMG_8991.MOV", "crop": null},
- "t3": {"datei": "eingang/entweder-hardy/IMG_8991.MOV", "crop": [1544, 2744, 300, 260]},
- "t4": {"datei": "eingang/entweder-hardy/IMG_8991.MOV", "crop": [1800, 3200, 170, 180]},
- "t5": {"datei": "eingang/entweder-hardy/IMG_8990.MOV", "crop": [1544, 2744, 290, 410]},
- "t6": {"datei": "eingang/entweder-hardy/IMG_8990.MOV", "crop": [1800, 3200, 160, 330]},
- "t7": {"datei": "eingang/entweder-hardy/IMG_8991.MOV", "crop": [1544, 2744, 300, 260]}
+ "t1": {
+  "datei": "eingang/entweder-hardy/IMG_8990.MOV",
+  "crop": null
+ },
+ "t2": {
+  "datei": "eingang/entweder-hardy/IMG_8991.MOV",
+  "crop": null
+ },
+ "t3": {
+  "datei": "eingang/entweder-hardy/IMG_8991.MOV",
+  "crop": [
+   1544,
+   2744,
+   300,
+   260
+  ]
+ },
+ "t4": {
+  "datei": "eingang/entweder-hardy/IMG_8991.MOV",
+  "crop": [
+   1800,
+   3200,
+   170,
+   180
+  ]
+ },
+ "t5": {
+  "datei": "eingang/entweder-hardy/IMG_8990.MOV",
+  "crop": [
+   1544,
+   2744,
+   290,
+   410
+  ]
+ },
+ "t6": {
+  "datei": "eingang/entweder-hardy/IMG_8990.MOV",
+  "crop": [
+   1800,
+   3200,
+   160,
+   330
+  ]
+ },
+ "t8": {
+  "datei": "eingang/entweder-hardy/IMG_8991.MOV",
+  "crop": [
+   1544,
+   2744,
+   300,
+   260
+  ]
+ }
 }

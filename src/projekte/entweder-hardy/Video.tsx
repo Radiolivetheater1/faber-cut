@@ -1,6 +1,6 @@
 /**
- * Entweder oder mit Hardy Krüger Jr., nach dem Schema von "Entweder oder" mit Klaus Krückemeyer, nur Emoji-Karten. Hook (Winnetou oder
- * Old Shatterhand), Titelkarte, dann pro Frage zwei Karten vor der Brust (Option A auf ihrem Wort, Option B auf ihrem Wort), auf
+ * Entweder oder mit Hardy Krüger Jr., nach dem Schema von "Entweder oder" mit Klaus Krückemeyer, nur Emoji-Karten. Hook ("Winnetou oder
+ * Old Shatterhand?" - "Na, Old Shatterhand, den spiele ich ja sogar."), Titelkarte, dann pro Frage zwei Karten vor der Brust (Option A auf ihrem Wort, Option B auf ihrem Wort), auf
  * seiner Antwort bekommt die gewählte Karte einen Haken, die andere wird blass. Zum Schluss sein Aufruf (er spielt Old Shatterhand
  * im Live-Hörspiel), dann das Plakat mit Pfeifen. Statt Zoom-Sprüngen wechseln die Einstellungen (Ausschnitte aus dem 4K-Original,
  * quellen.json), damit die Vollversion mit npm run original das Bild unverändert aus den Originalen nehmen kann.
@@ -276,6 +276,10 @@ export const Video: React.FC<{ voice?: boolean; sfx?: boolean; raster?: boolean;
             <Sfx key={`s${k}`} file="tick.mp3" at={x.ans[x.ans.length - 1].at} />
           ))}
           <Sfx file="whoosh.mp3" at={TITLE_A - 2} volume={STIL.sfx * 0.55} />
+          {/* ganz leiser Raumklang unter allem: das Entrauschen macht Pausen digital still (sonst Tonlöcher) */}
+          <Sequence from={0} durationInFrames={ENDE_AT + 6} layout="none" name="Raumklang">
+            <Audio src={staticFile("projekte/entweder-hardy/sfx/raum.wav")} volume={1} />
+          </Sequence>
         </>
       )}
       {/* Pfeifen unter dem Plakat (eigene Komposition, gemafrei: public/musik/western-entweder.wav), kein O-Ton */}

@@ -89,7 +89,7 @@ const probe = spawnSync("ffmpeg", ["-hide_banner", "-nostats", "-i", wav, "-af",
 const m = JSON.parse(probe.stderr.match(/\{[^{}]*"input_i"[^{}]*\}/g).pop());
 const master = `out/final/${id}.mp4`;
 run("ffmpeg", ["-v", "error", "-y", "-i", mix, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
-  "-af", `loudnorm=I=-14:TP=-1:LRA=11:measured_I=${m.input_i}:measured_TP=${m.input_tp}:measured_LRA=${m.input_lra}:measured_thresh=${m.input_thresh}:offset=${m.target_offset}:linear=true`,
+  "-af", `loudnorm=I=-14:TP=-1:LRA=11:measured_I=${m.input_i}:measured_TP=${m.input_tp}:measured_LRA=${m.input_lra}:measured_thresh=${m.input_thresh}:offset=${m.target_offset}:linear=true,alimiter=limit=0.87:level=false`,
   "-ar", "48000", "-c:a", "aac", "-b:a", "320k", "-shortest", "-movflags", "+faststart", master]);
 console.log(`Lautheit: ${m.input_i} LUFS -> -14 LUFS`);
 
