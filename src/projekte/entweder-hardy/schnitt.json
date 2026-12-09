@@ -1,0 +1,20 @@
+{
+ "projekt": "entweder-hardy",
+ "sprache": "de",
+ "fps": 30,
+ "pausen": {"min_gap": 0.25, "pre": 0.12, "post": 0.15},
+ "saetze": [
+  {"take": "t7", "ab": 14.2, "text": "Winnetou oder Old Shatterhand?"},
+  {"take": "t5", "ab": 15.2, "text": "Old Shatterhand natürlich."},
+  {"take": "t2", "ab": 0.7, "text": "Entweder oder mit Hardy Krüger Jr."},
+  {"take": "t4", "ab": 3.8, "text": "Saloon oder Lagerfeuer? Lagerfeuer."},
+  {"take": "t1", "ab": 7.45, "text": "Pferd oder Eisenbahn? Pferd."},
+  {"take": "t6", "ab": 10.4, "text": "Abenteuer oder Sicherheit? Abenteuer."},
+  {"take": "t2", "ab": 14.2, "text": "Winnetou oder Old Shatterhand?"},
+  {"take": "t3", "ab": 16.7, "text": "Na, Old Shatterhand, den spiele ich ja sogar, den Old Shatterhand im Live-Hörspiel."},
+  {"take": "t4", "ab": 21.3, "text": "Old Shatterhand unter den Coyoten."},
+  {"take": "t3", "ab": 23.9, "text": "Ihr seid dabei, oder? Ganz sicher seid ihr das."}
+ ],
+ "ende": {"bis": 26.95},
+ "korrekturen": [["t4", 22.81, "Coyoten.", "Kojoten."]]
+}
