@@ -9,14 +9,12 @@
  },
  "saetze": [
   {
-   "take": "t4",
-   "ab": 14.2,
-   "text": "Winnetou oder Old Shatterhand?"
-  },
-  {
    "take": "t8",
-   "ab": 16.7,
-   "text": "Na, Old Shatterhand, den spiele ich ja sogar."
+   "ab": 17.55,
+   "text": "den spiele ich ja sogar.",
+   "pausen": {
+    "pre": 0.02
+   }
   },
   {
    "take": "t2",
@@ -77,6 +75,15 @@
    22.81,
    "Coyoten.",
    "Kojoten."
+  ],
+  [
+   "t8",
+   17.61,
+   "den",
+   "Den"
   ]
- ]
+ ],
+ "start": {
+  "ab": 17.59
+ }
 }

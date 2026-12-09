@@ -1,6 +1,6 @@
 /**
- * Entweder oder mit Hardy Krüger Jr., nach dem Schema von "Entweder oder" mit Klaus Krückemeyer, nur Emoji-Karten. Hook ("Winnetou oder
- * Old Shatterhand?" - "Na, Old Shatterhand, den spiele ich ja sogar."), Titelkarte, dann pro Frage zwei Karten vor der Brust (Option A auf ihrem Wort, Option B auf ihrem Wort), auf
+ * Entweder oder mit Hardy Krüger Jr., nach dem Schema von "Entweder oder" mit Klaus Krückemeyer, nur Emoji-Karten. Hook (nur "den spiele
+ * ich ja sogar.", ohne Frage und Karten), Titelkarte, dann pro Frage zwei Karten vor der Brust (Option A auf ihrem Wort, Option B auf ihrem Wort), auf
  * seiner Antwort bekommt die gewählte Karte einen Haken, die andere wird blass. Zum Schluss sein Aufruf (er spielt Old Shatterhand
  * im Live-Hörspiel), dann das Plakat mit Pfeifen. Statt Zoom-Sprüngen wechseln die Einstellungen (Ausschnitte aus dem 4K-Original,
  * quellen.json), damit die Vollversion mit npm run original das Bild unverändert aus den Originalen nehmen kann.
@@ -28,8 +28,6 @@ export const meta = { id: "EntwederHardy", durationInFrames: C.DURATION + (ENDE_
 
 type Q = { wa: string; wb: string; la: string; lb: string; ia: string; ib: string; ans: [string, 0 | 1][] };
 const QS: Q[] = [
-  // Hook: dieselbe Frage wie später, vorgezogen
-  { wa: "Winnetou", wb: "Old", la: "Winnetou", lb: "Old Shatterhand", ia: "winnetou", ib: "shatterhand", ans: [["Old", 1]] },
   { wa: "Saloon", wb: "Lagerfeuer", la: "Saloon", lb: "Lagerfeuer", ia: "saloon", ib: "lagerfeuer", ans: [["Lagerfeuer", 1]] },
   { wa: "Pferd", wb: "Eisenbahn", la: "Pferd", lb: "Eisenbahn", ia: "pferd", ib: "eisenbahn", ans: [["Pferd", 0]] },
   { wa: "Abenteuer", wb: "Sicherheit", la: "Abenteuer", lb: "Sicherheit", ia: "abenteuer", ib: "sicherheit", ans: [["Abenteuer", 0]] },
@@ -57,10 +55,10 @@ const TITLE_A = (() => {
   const w = C.W("Entweder");
   return C.KEEPS.find((k) => w >= k.at && w < k.at + k.len)?.at ?? w - 6;
 })();
-const TITLE_B = T[1].a;
+const TITLE_B = T[0].a;
 // die letzten Karten bleiben bis "Live-Hörspiel" stehen, danach gehört das Bild seinem Aufruf
 const KARTEN_ENDE = C.cue("Kojoten", T[T.length - 1].a) - 2;
-const until = (i: number) => (i === 0 ? TITLE_A : i + 1 < T.length ? T[i + 1].a : KARTEN_ENDE);
+const until = (i: number) => (i + 1 < T.length ? T[i + 1].a : KARTEN_ENDE);
 
 const CW = 430; // Kartenbreite
 const CY_FOTO = 950; // Oberkante der Karten (Brustzone, unter dem Kopf)
